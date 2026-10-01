@@ -53,7 +53,28 @@ The earlier search found the pieces exist separately, and this project combines 
   learned adapter, B-cubed F1 (Bagga & Baldwin 1998), WordNet lexicographer classes, the NLTK
   averaged-perceptron POS tagger, WikiText-2 (Merity et al., 2016).
 
-RESULTS_PLACEHOLDER
+## Results so far (knowledge base after the first reading, before self-correction rounds)
+
+Full numbers: [`output/report.md`](output/report.md). Readings and question examples: [`output/demo.md`](output/demo.md).
+
+Human gold meanings (STREUSLE, test half; the other half was used for design choices):
+
+| measure | Sarah | base only | k-means | one cluster/word | gold most-frequent label | supervised BERT+kNN |
+|---|---|---|---|---|---|---|
+| meaning label accuracy | 0.476 | 0.490 | - | - | 0.378 | 0.710 |
+| grouping B-cubed F1 | **0.514** | 0.510 | 0.462 | 0.373 | - | - |
+| given the meaning, write the preposition | **0.805** (BERT alone 0.764) | | | | | |
+
+Unseen test sentences (329 words, 6,438 uses): given a use's meaning, writing the right word back:
+0.600 with Sarah's map vs 0.423 for BERT alone. Restoring removed function words is weak
+(F1 0.235) because the insertion threshold is not tuned yet and it over-inserts.
+
+Honest reading of these numbers: Sarah's grouping of uses beats every unsupervised baseline,
+including the one-cluster-per-word baseline that a 2025 study found hard to beat, and its meaning
+map makes writing clearly better than BERT alone. Its meaning labels are not yet better than the
+base meanings on their own (reading the corpus has not added label accuracy), and they stay far
+below a supervised classifier trained on the gold labels.
+
 
 ## Run it
 

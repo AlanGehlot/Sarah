@@ -22,7 +22,7 @@ from collections import Counter, defaultdict
 import numpy as np
 
 from .features import pos_tags
-from .learn import (Memory, encode_occurrences, expected_tags, find_occurrences, finalize, fit_words,
+from .learn import (CONTENT_TAGS, Memory, encode_occurrences, expected_tags, find_occurrences, finalize, fit_words,
                     gen_profile, cos_dict, learn_word_rules, log, represent, sense_profiles)
 from .meta import objective
 from .rules import predict
@@ -241,6 +241,10 @@ def check_labels(kb, memory, batch=None):
     for (w, k), (prof, wgt, lab, n) in contrib.items():
         if n < p["relabel_min_support"] or lab == "ContentUse":
             continue
+        # cross-word profiles are a weak signal: by default only labels the AI
+        # borrowed for meanings it discovered itself are revisited
+        if kb.data["words"][w]["senses"][k]["origin"] == "seed" and not p["relabel_base"]:
+            continue
         # only judge a label that several other words also use
         if len(members[lab] - {w}) < 2:
             continue
@@ -277,14 +281,19 @@ def audit_lexicon(kb, memory, batch):
         it = memory.items.get(w)
         if not it or len(it["labels"]) < p["lexicon_min_uses"]:
             continue
-        func = sum(1 for l in it["labels"]
-                   if l is not None and e["senses"].get(l, {}).get("label") != "ContentUse")
-        ratio = func / len(it["labels"])
+        # a use counts as content only if the vectors (ContentUse meaning) AND the
+        # POS tagger (noun/verb/adjective) both say so
+        content = 0
+        for f, l in zip(it["feats"], it["labels"]):
+            tag = next((x[5:] for x in f if x.startswith("self=")), "")
+            if l is not None and e["senses"].get(l, {}).get("label") == "ContentUse" and tag in CONTENT_TAGS:
+                content += 1
+        ratio = 1 - content / len(it["labels"])
         e["function_ratio"] = round(ratio, 3)
         if ratio < p["lexicon_function_ratio_min"]:
             e["active"] = False
-            kb.edit("remove_word", w, f"only {ratio:.0%} of its {len(it['labels'])} remembered uses fall in "
-                    "function meanings; the rest are content uses", actor="self-correction")
+            kb.edit("remove_word", w, f"{1 - ratio:.0%} of its {len(it['labels'])} remembered uses are content "
+                    "uses by both its vectors and the POS tagger", actor="self-correction")
             changed = True
     # candidates: frequent closed-class words that are not in the lexicon
     forms = set(kb.form_map())

@@ -41,6 +41,7 @@ def cmd_refit(args):
         for w, e in kb.data["words"].items():
             e["freq"] = old.data["words"].get(w, {}).get("freq", 0)
         kb.data["stats"] = old.data.get("stats", {})
+        kb.data["stream_pos"] = old.data.get("stream_pos", 0)  # sentences already read stay read
         for it in memory.items.values():
             it["labels"] = [None] * len(it["labels"])
     words = sorted(kb.words())

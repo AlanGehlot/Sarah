@@ -1,0 +1,16 @@
+[
+ {
+  "round": 0,
+  "objective": 0.5033,
+  "acc_ours": 0.484,
+  "b3_ours": 0.5169,
+  "kept": null
+ },
+ {
+  "round": 1,
+  "objective": 0.5295,
+  "acc_ours": 0.486,
+  "b3_ours": 0.533,
+  "kept": "encoder.adapter: learn a projection from its own meanings (LDA)"
+ }
+]

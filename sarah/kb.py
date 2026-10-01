@@ -59,6 +59,7 @@ DEFAULT_POLICY = {
     "novel_quantile": 0.02,         # occurrences less similar than this quantile are "novel"
     "novel_min_points": 25,
     "relabel_margin": 0.3,
+    "relabel_base": False,          # may the label check relabel meanings that came from the base?
     "relabel_min_similarity": 0.5,
     "relabel_min_support": 40,
     "max_relabels_per_round": 5,

@@ -1,1425 +1,1585 @@
 # What the AI changed about itself
 
-Every edit the AI made to its own knowledge or machinery, with its reason. Counts: new_sense 523, name_sense 523, deactivate_sense 187, merge 186, create 1, refit 1
+Every edit the AI made to its own knowledge or machinery, with its reason. Counts: new_sense 601, name_sense 601, deactivate_sense 189, merge 188, create 1, refit 1
 
 - r0 [base] **create** `kb`: started from the seed base
-- r0 [learner] **merge** `'s:has_perfect->'s:is_progressive`: too few uses to show they differ (centre similarity 0.768)
-- r0 [learner] **deactivate_sense** `'s:has_perfect`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `about:new1`: the uses of 'about:approximator' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.689); silhouette 0.28, stability 0.989
-- r0 [learner] **merge** `about:adverb_around->about:around_place`: too few uses to show they differ (centre similarity 0.621)
-- r0 [learner] **merge** `about:particle->about:about_to`: too few uses to show they differ (centre similarity 0.241)
-- r0 [learner] **deactivate_sense** `about:adverb_around`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `about:particle`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `above:new1`: the uses of 'above:higher_rank' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.735); silhouette 0.297, stability 0.977
-- r0 [learner] **new_sense** `according to:new1`: the uses of 'according to:accordance' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.682); silhouette 0.167, stability 0.66
-- r0 [learner] **new_sense** `according to:new2`: the uses of 'according to:source_info' form two groups that a context feature tells apart (first, accuracy 0.799); silhouette 0.21, stability 0.853
-- r0 [learner] **new_sense** `according to:new3`: the uses of 'according to:new1' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.726); silhouette 0.162, stability 0.711
-- r0 [learner] **new_sense** `according to:new4`: the uses of 'according to:new2' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.684); silhouette 0.159, stability 0.756
-- r0 [learner] **new_sense** `according to:new5`: the uses of 'according to:new4' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.949); silhouette 0.215, stability 0.857
-- r0 [learner] **new_sense** `according to:new6`: the uses of 'according to:new3' form two groups that a context feature tells apart (obj=noun.communication, accuracy 0.768); silhouette 0.139, stability 0.552
-- r0 [learner] **new_sense** `according to:new7`: the uses of 'according to:new1' form two groups that a context feature tells apart (R1pos=POSS, accuracy 0.754); silhouette 0.199, stability 0.561
-- r0 [learner] **new_sense** `according to:new8`: the uses of 'according to:new2' form two groups that a context feature tells apart (first, accuracy 0.864); silhouette 0.206, stability 0.757
-- r0 [learner] **new_sense** `according to:new9`: the uses of 'according to:new3' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.887); silhouette 0.203, stability 0.721
-- r0 [learner] **new_sense** `according to:new10`: the uses of 'according to:new1' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.735); silhouette 0.15, stability 0.599
-- r0 [learner] **merge** `according to:new2->according to:new5`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.652)
-- r0 [learner] **merge** `according to:new8->according to:source_info`: too few uses to show they differ (centre similarity 0.583)
-- r0 [learner] **merge** `according to:new4->according to:source_info`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.539)
-- r0 [learner] **merge** `according to:new7->according to:new1`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.493)
-- r0 [learner] **merge** `according to:new1->according to:new10`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.64)
-- r0 [learner] **deactivate_sense** `according to:new1`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `according to:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `according to:new4`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `according to:new7`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `according to:new8`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `across:new1`: the uses of 'across:adverb_path' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.842); silhouette 0.321, stability 0.772
-- r0 [learner] **new_sense** `across:new2`: the uses of 'across:spread_throughout' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.778); silhouette 0.235, stability 0.702
-- r0 [learner] **merge** `across:width->across:particle`: too few uses to show they differ (centre similarity 0.237)
-- r0 [learner] **deactivate_sense** `across:width`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `after:new1`: the uses of 'after:explanation' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.753); silhouette 0.216, stability 0.855
-- r0 [learner] **new_sense** `after:new2`: the uses of 'after:new1' form two groups that a context feature tells apart (Rclause, accuracy 0.688); silhouette 0.171, stability 0.741
-- r0 [learner] **new_sense** `after:new3`: the uses of 'after:new1' form two groups that a context feature tells apart (Rclause, accuracy 0.708); silhouette 0.227, stability 0.919
-- r0 [learner] **merge** `after:repetition->after:pursuit`: too few uses to show they differ (centre similarity 0.169)
-- r0 [learner] **deactivate_sense** `after:repetition`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `against:new1`: the uses of 'against:opposition' form two groups that a context feature tells apart (objpos=PRON, accuracy 0.735); silhouette 0.19, stability 0.984
-- r0 [learner] **new_sense** `against:new2`: the uses of 'against:comparison' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.876); silhouette 0.343, stability 0.934
-- r0 [learner] **merge** `against:background->against:counter_direction`: too few uses to show they differ (centre similarity 0.507)
-- r0 [learner] **deactivate_sense** `against:background`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `ahead of:new1`: the uses of 'ahead of:time' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.746); silhouette 0.191, stability 0.933
-- r0 [learner] **merge** `ahead of:new1->ahead of:time`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.332)
-- r0 [learner] **deactivate_sense** `ahead of:new1`: only 0 of 113 uses fit it
-- r0 [learner] **new_sense** `all:new1`: the uses of 'all:universal_determiner' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.714); silhouette 0.178, stability 0.738
-- r0 [learner] **new_sense** `along:new1`: the uses of 'along:path' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.773); silhouette 0.169, stability 0.922
-- r0 [learner] **new_sense** `along with:new1`: the uses of 'along with:accompaniment' form two groups that a context feature tells apart (objpos=PRON, accuracy 0.833); silhouette 0.239, stability 0.976
-- r0 [learner] **new_sense** `also:new1`: the uses of 'also:discourse' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.788); silhouette 0.152, stability 0.991
-- r0 [learner] **new_sense** `also:new2`: the uses of 'also:discourse' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.901); silhouette 0.356, stability 0.742
-- r0 [learner] **new_sense** `also:new3`: the uses of 'also:new2' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.77); silhouette 0.243, stability 0.692
-- r0 [learner] **new_sense** `always:new1`: the uses of 'always:frequency' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.831); silhouette 0.128, stability 0.803
-- r0 [learner] **new_sense** `always:new2`: the uses of 'always:new1' form two groups that a context feature tells apart (govpos=VERB_pres, accuracy 0.681); silhouette 0.102, stability 0.575
-- r0 [learner] **new_sense** `always:new3`: the uses of 'always:new2' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.839); silhouette 0.226, stability 0.963
-- r0 [learner] **new_sense** `always:new4`: the uses of 'always:new2' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.977); silhouette 0.188, stability 0.603
-- r0 [learner] **merge** `always:new4->always:frequency`: no general context feature tells them apart (best R1pos=ADP, 0.59) (centre similarity 0.118)
-- r0 [learner] **deactivate_sense** `always:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `am:new1`: the uses of 'am:locative' form two groups that a context feature tells apart (R1pos=ADJ, accuracy 0.761); silhouette 0.154, stability 0.733
-- r0 [learner] **new_sense** `am:new2`: the uses of 'am:time_abbreviation' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.905); silhouette 0.272, stability 0.908
-- r0 [learner] **new_sense** `am:new3`: the uses of 'am:passive' form two groups that a context feature tells apart (R1pos=ADJ, accuracy 0.745); silhouette 0.183, stability 0.712
-- r0 [learner] **merge** `am:progressive->am:copula`: too few uses to show they differ (centre similarity 0.483)
-- r0 [learner] **merge** `am:locative->am:copula`: too few uses to show they differ (centre similarity 0.509)
-- r0 [learner] **merge** `am:passive->am:copula`: too few uses to show they differ (centre similarity 0.451)
-- r0 [learner] **merge** `am:new1->am:copula`: no general context feature tells them apart (best R1pos=DET, 0.61) (centre similarity 0.096)
-- r0 [learner] **merge** `am:new3->am:copula`: no general context feature tells them apart (best obj=noun.person, 0.59) (centre similarity 0.133)
-- r0 [learner] **deactivate_sense** `am:locative`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `am:progressive`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `am:passive`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `am:new1`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `am:new3`: only 0 of 300 uses fit it
+- r0 [learner] **deactivate_sense** `'s:has_perfect`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `a:new1`: the uses of 'a:classifying' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.749); silhouette 0.113, stability 0.56
+- r0 [learner] **new_sense** `about:new1`: the uses of 'about:approximator' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.709); silhouette 0.273, stability 0.991
+- r0 [learner] **new_sense** `about:new2`: the uses of 'about:new1' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.692); silhouette 0.133, stability 0.815
+- r0 [learner] **merge** `about:new2->about:new1`: centres almost the same (centre similarity 0.816)
+- r0 [learner] **merge** `about:particle->about:adverb_around`: too few uses to show they differ (centre similarity 0.264)
+- r0 [learner] **deactivate_sense** `about:particle`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `about:new2`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `above:new1`: the uses of 'above:higher_rank' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.748); silhouette 0.303, stability 1.0
+- r0 [learner] **new_sense** `according to:new1`: the uses of 'according to:accordance' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.692); silhouette 0.164, stability 0.867
+- r0 [learner] **new_sense** `according to:new2`: the uses of 'according to:source_info' form two groups that a context feature tells apart (first, accuracy 0.804); silhouette 0.212, stability 0.805
+- r0 [learner] **new_sense** `according to:new3`: the uses of 'according to:new1' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.73); silhouette 0.161, stability 0.634
+- r0 [learner] **new_sense** `across:new1`: the uses of 'across:adverb_path' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.849); silhouette 0.325, stability 0.85
+- r0 [learner] **new_sense** `after:new1`: the uses of 'after:explanation' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.712); silhouette 0.243, stability 0.778
+- r0 [learner] **new_sense** `after:new2`: the uses of 'after:subordinator' form two groups that a context feature tells apart (first, accuracy 0.929); silhouette 0.185, stability 0.811
+- r0 [learner] **new_sense** `after:new3`: the uses of 'after:new1' form two groups that a context feature tells apart (Rclause, accuracy 0.694); silhouette 0.239, stability 0.775
+- r0 [learner] **new_sense** `after:new4`: the uses of 'after:new2' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.756); silhouette 0.141, stability 0.558
+- r0 [learner] **merge** `after:repetition->after:pursuit`: too few uses to show they differ (centre similarity 0.173)
+- r0 [learner] **deactivate_sense** `after:repetition`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `against:new1`: the uses of 'against:opposition' form two groups that a context feature tells apart (R1pos=PRON, accuracy 0.748); silhouette 0.19, stability 0.987
+- r0 [learner] **new_sense** `against:new2`: the uses of 'against:comparison' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.815); silhouette 0.35, stability 0.956
+- r0 [learner] **new_sense** `against:new3`: the uses of 'against:new2' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.736); silhouette 0.238, stability 0.691
+- r0 [learner] **merge** `against:background->against:counter_direction`: too few uses to show they differ (centre similarity 0.515)
+- r0 [learner] **merge** `against:counter_direction->against:protection`: too few uses to show they differ (centre similarity 0.428)
+- r0 [learner] **deactivate_sense** `against:background`: only 0 of 352 uses fit it
+- r0 [learner] **deactivate_sense** `against:counter_direction`: only 0 of 352 uses fit it
+- r0 [learner] **new_sense** `ahead of:new1`: the uses of 'ahead of:time' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.748); silhouette 0.198, stability 0.844
+- r0 [learner] **merge** `ahead of:new1->ahead of:time`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.316)
+- r0 [learner] **deactivate_sense** `ahead of:new1`: only 0 of 115 uses fit it
+- r0 [learner] **new_sense** `all:new1`: the uses of 'all:universal_determiner' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.778); silhouette 0.155, stability 0.62
+- r0 [learner] **new_sense** `along:new1`: the uses of 'along:path' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.768); silhouette 0.166, stability 0.951
+- r0 [learner] **new_sense** `along with:new1`: the uses of 'along with:accompaniment' form two groups that a context feature tells apart (obj=pronoun, accuracy 0.839); silhouette 0.24, stability 1.0
+- r0 [learner] **new_sense** `also:new1`: the uses of 'also:discourse' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.801); silhouette 0.148, stability 0.993
+- r0 [learner] **new_sense** `also:new2`: the uses of 'also:discourse' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.879); silhouette 0.309, stability 0.865
+- r0 [learner] **new_sense** `also:new3`: the uses of 'also:new2' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.771); silhouette 0.232, stability 0.963
+- r0 [learner] **new_sense** `also:new4`: the uses of 'also:new2' form two groups that a context feature tells apart (R2pos=VERB_past+PRON, accuracy 0.737); silhouette 0.189, stability 0.785
+- r0 [learner] **merge** `also:new4->also:new3`: no general context feature tells them apart (best Rclause, 0.62) (centre similarity 0.373)
+- r0 [learner] **deactivate_sense** `also:new4`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `always:new1`: the uses of 'always:frequency' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.826); silhouette 0.125, stability 0.598
+- r0 [learner] **new_sense** `always:new2`: the uses of 'always:new1' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.798); silhouette 0.195, stability 0.981
+- r0 [learner] **new_sense** `always:new3`: the uses of 'always:frequency' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.684); silhouette 0.109, stability 0.683
+- r0 [learner] **merge** `always:new3->always:frequency`: no general context feature tells them apart (best L1pos=PRON, 0.62) (centre similarity 0.137)
+- r0 [learner] **deactivate_sense** `always:new3`: only 0 of 322 uses fit it
+- r0 [learner] **new_sense** `am:new1`: the uses of 'am:time_abbreviation' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.908); silhouette 0.281, stability 0.658
+- r0 [learner] **new_sense** `am:new2`: the uses of 'am:time_abbreviation' form two groups that a context feature tells apart (last, accuracy 0.958); silhouette 0.46, stability 1.0
 - r0 [learner] **merge** `amidst:locus->amidst:circumstance`: too few uses to show they differ (centre similarity 0.184)
 - r0 [learner] **deactivate_sense** `amidst:locus`: only 0 of 19 uses fit it
-- r0 [learner] **new_sense** `among:new1`: the uses of 'among:whole' form two groups that a context feature tells apart (first, accuracy 0.81); silhouette 0.195, stability 0.808
-- r0 [learner] **new_sense** `among:new2`: the uses of 'among:new1' form two groups that a context feature tells apart (first, accuracy 0.78); silhouette 0.3, stability 0.641
-- r0 [learner] **new_sense** `another:new1`: the uses of 'another:alternative' form two groups that a context feature tells apart (first, accuracy 0.719); silhouette 0.172, stability 0.881
-- r0 [learner] **new_sense** `another:new2`: the uses of 'another:pronoun' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.684); silhouette 0.246, stability 0.871
-- r0 [learner] **new_sense** `anybody:new1`: the uses of 'anybody:free_choice' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.9); silhouette 0.171, stability 0.899
-- r0 [learner] **new_sense** `anything:new1`: the uses of 'anything:anything_but' form two groups that a context feature tells apart (last, accuracy 0.787); silhouette 0.142, stability 0.628
-- r0 [learner] **new_sense** `anything:new2`: the uses of 'anything:free_choice' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.704); silhouette 0.107, stability 0.659
-- r0 [learner] **new_sense** `are:new1`: the uses of 'are:progressive' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.868); silhouette 0.196, stability 0.938
-- r0 [learner] **new_sense** `are:new2`: the uses of 'are:progressive' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.907); silhouette 0.234, stability 0.705
-- r0 [learner] **new_sense** `are:new3`: the uses of 'are:new1' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.72); silhouette 0.124, stability 0.702
-- r0 [learner] **new_sense** `are:new4`: the uses of 'are:new3' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.857); silhouette 0.29, stability 0.735
-- r0 [learner] **new_sense** `around:new1`: the uses of 'around:approximator' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.737); silhouette 0.395, stability 1.0
-- r0 [learner] **merge** `around:nearby->around:surround`: too few uses to show they differ (centre similarity 0.331)
-- r0 [learner] **deactivate_sense** `around:nearby`: only 0 of 300 uses fit it
+- r0 [learner] **new_sense** `and:new1`: the uses of 'and:narrative' form two groups that a context feature tells apart (Rclause, accuracy 0.69); silhouette 0.225, stability 0.799
+- r0 [learner] **merge** `and:condition->and:contrast`: too few uses to show they differ (centre similarity 0.418)
+- r0 [learner] **deactivate_sense** `and:condition`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `another:new1`: the uses of 'another:alternative' form two groups that a context feature tells apart (first, accuracy 0.711); silhouette 0.173, stability 0.812
+- r0 [learner] **new_sense** `another:new2`: the uses of 'another:additional' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.878); silhouette 0.136, stability 0.59
+- r0 [learner] **new_sense** `another:new3`: the uses of 'another:new1' form two groups that a context feature tells apart (first, accuracy 0.822); silhouette 0.171, stability 0.733
+- r0 [learner] **new_sense** `another:new4`: the uses of 'another:new2' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.723); silhouette 0.109, stability 0.696
+- r0 [learner] **new_sense** `another:new5`: the uses of 'another:new3' form two groups that a context feature tells apart (obj=noun.person, accuracy 0.696); silhouette 0.222, stability 0.798
+- r0 [learner] **new_sense** `another:new6`: the uses of 'another:new3' form two groups that a context feature tells apart (first, accuracy 1.0); silhouette 0.169, stability 0.562
+- r0 [learner] **merge** `another:new3->another:alternative`: too few uses to show they differ (centre similarity 0.317)
+- r0 [learner] **merge** `another:new4->another:alternative`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.129)
+- r0 [learner] **deactivate_sense** `another:new3`: only 0 of 327 uses fit it
+- r0 [learner] **deactivate_sense** `another:new4`: only 0 of 327 uses fit it
+- r0 [learner] **new_sense** `any:new1`: the uses of 'any:degree' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.877); silhouette 0.223, stability 0.719
+- r0 [learner] **new_sense** `any:new2`: the uses of 'any:degree' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.877); silhouette 0.25, stability 0.62
+- r0 [learner] **merge** `any:new2->any:existential`: no general context feature tells them apart (best govpos=VERB_pres, 0.61) (centre similarity 0.394)
+- r0 [learner] **deactivate_sense** `any:new2`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `anybody:new1`: the uses of 'anybody:free_choice' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.884); silhouette 0.176, stability 0.95
+- r0 [learner] **new_sense** `anything:new1`: the uses of 'anything:existential' form two groups that a context feature tells apart (govpos=VERB_base, accuracy 0.693); silhouette 0.106, stability 0.688
+- r0 [learner] **new_sense** `are:new1`: the uses of 'are:existential' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.715); silhouette 0.124, stability 0.821
+- r0 [learner] **new_sense** `are:new2`: the uses of 'are:progressive' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.851); silhouette 0.242, stability 0.774
+- r0 [learner] **new_sense** `are:new3`: the uses of 'are:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.695); silhouette 0.114, stability 0.747
+- r0 [learner] **new_sense** `are:new4`: the uses of 'are:new2' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.7); silhouette 0.283, stability 0.844
+- r0 [learner] **new_sense** `are:new5`: the uses of 'are:new3' form two groups that a context feature tells apart (R1pos=PRON, accuracy 0.804); silhouette 0.233, stability 0.79
+- r0 [learner] **merge** `are:new2->are:new4`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.139)
+- r0 [learner] **deactivate_sense** `are:new2`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `around:new1`: the uses of 'around:approximator' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.741); silhouette 0.393, stability 1.0
+- r0 [learner] **merge** `around:nearby->around:adverb_present`: too few uses to show they differ (centre similarity 0.32)
+- r0 [learner] **deactivate_sense** `around:nearby`: only 0 of 336 uses fit it
+- r0 [learner] **new_sense** `as:new1`: the uses of 'as:concession' form two groups that a context feature tells apart (Rclause, accuracy 0.794); silhouette 0.185, stability 0.636
+- r0 [learner] **new_sense** `as:new2`: the uses of 'as:new1' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.736); silhouette 0.221, stability 0.66
+- r0 [learner] **new_sense** `as:new3`: the uses of 'as:new2' form two groups that a context feature tells apart (L1pos=ADV, accuracy 0.688); silhouette 0.159, stability 0.692
+- r0 [learner] **new_sense** `as:new4`: the uses of 'as:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.741); silhouette 0.125, stability 0.582
+- r0 [learner] **merge** `as:concession->as:manner`: too few uses to show they differ (centre similarity 0.405)
+- r0 [learner] **merge** `as:new3->as:new2`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.489)
+- r0 [learner] **merge** `as:new4->as:manner`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.31)
+- r0 [learner] **deactivate_sense** `as:concession`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `as:new3`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `as:new4`: only 0 of 360 uses fit it
 - r0 [learner] **new_sense** `as for:new1`: the uses of 'as for:topic' form two groups that a context feature tells apart (first, accuracy 0.79); silhouette 0.226, stability 0.643
 - r0 [learner] **new_sense** `as for:new2`: the uses of 'as for:new1' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.727); silhouette 0.24, stability 0.79
 - r0 [learner] **new_sense** `as for:new3`: the uses of 'as for:topic' form two groups that a context feature tells apart (first, accuracy 0.967); silhouette 0.162, stability 0.563
 - r0 [learner] **new_sense** `as for:new4`: the uses of 'as for:new1' form two groups that a context feature tells apart (R2pos=PRON+PUNCT, accuracy 0.803); silhouette 0.188, stability 0.725
-- r0 [learner] **new_sense** `as if:new1`: the uses of 'as if:manner' form two groups that a context feature tells apart (Rclause, accuracy 0.946); silhouette 0.187, stability 0.967
-- r0 [learner] **new_sense** `as if:new2`: the uses of 'as if:new1' form two groups that a context feature tells apart (Rclause, accuracy 0.852); silhouette 0.204, stability 0.917
-- r0 [learner] **new_sense** `as long as:new1`: the uses of 'as long as:condition' form two groups that a context feature tells apart (first, accuracy 0.695); silhouette 0.229, stability 1.0
-- r0 [learner] **new_sense** `as long as:new2`: the uses of 'as long as:new1' form two groups that a context feature tells apart (objpos=PRON, accuracy 0.817); silhouette 0.177, stability 0.659
-- r0 [learner] **merge** `as long as:new2->as long as:duration`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.043)
-- r0 [learner] **deactivate_sense** `as long as:new2`: only 0 of 136 uses fit it
-- r0 [learner] **new_sense** `as of:new1`: the uses of 'as of:point_in_time' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.758); silhouette 0.229, stability 0.976
+- r0 [learner] **new_sense** `as if:new1`: the uses of 'as if:manner' form two groups that a context feature tells apart (Rclause, accuracy 0.932); silhouette 0.189, stability 0.969
+- r0 [learner] **new_sense** `as if:new2`: the uses of 'as if:appearance' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.807); silhouette 0.172, stability 0.832
+- r0 [learner] **new_sense** `as if:new3`: the uses of 'as if:new2' form two groups that a context feature tells apart (R1pos=PRON, accuracy 0.693); silhouette 0.115, stability 0.62
+- r0 [learner] **new_sense** `as if:new4`: the uses of 'as if:appearance' form two groups that a context feature tells apart (R1pos=PRON, accuracy 0.762); silhouette 0.148, stability 0.698
+- r0 [learner] **merge** `as if:new3->as if:exclamation`: no general context feature tells them apart (best L1pos=POS, 0.58) (centre similarity 0.082)
+- r0 [learner] **merge** `as if:new4->as if:manner`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.14)
+- r0 [learner] **deactivate_sense** `as if:new3`: only 0 of 309 uses fit it
+- r0 [learner] **deactivate_sense** `as if:new4`: only 0 of 309 uses fit it
+- r0 [learner] **new_sense** `as long as:new1`: the uses of 'as long as:condition' form two groups that a context feature tells apart (first, accuracy 0.717); silhouette 0.23, stability 0.886
+- r0 [learner] **new_sense** `as of:new1`: the uses of 'as of:point_in_time' form two groups that a context feature tells apart (R2pos=NUM+PUNCT, accuracy 0.75); silhouette 0.227, stability 0.988
 - r0 [learner] **new_sense** `as of:new2`: the uses of 'as of:new1' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.71); silhouette 0.181, stability 0.708
-- r0 [learner] **new_sense** `as soon as:new1`: the uses of 'as soon as:time' form two groups that a context feature tells apart (R2pos=PRON+VERB_past, accuracy 0.734); silhouette 0.226, stability 0.818
-- r0 [learner] **new_sense** `as soon as:new2`: the uses of 'as soon as:time' form two groups that a context feature tells apart (R1pos=ADJ, accuracy 0.821); silhouette 0.254, stability 0.934
-- r0 [learner] **new_sense** `as soon as:new3`: the uses of 'as soon as:new2' form two groups that a context feature tells apart (Rclause, accuracy 0.897); silhouette 0.287, stability 0.617
-- r0 [learner] **new_sense** `as soon as:new4`: the uses of 'as soon as:new1' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.716); silhouette 0.154, stability 0.786
+- r0 [learner] **new_sense** `as soon as:new1`: the uses of 'as soon as:time' form two groups that a context feature tells apart (R2pos=PRON+VERB_past, accuracy 0.732); silhouette 0.224, stability 0.865
+- r0 [learner] **new_sense** `as soon as:new2`: the uses of 'as soon as:time' form two groups that a context feature tells apart (R1pos=ADJ, accuracy 0.811); silhouette 0.252, stability 0.983
+- r0 [learner] **new_sense** `as soon as:new3`: the uses of 'as soon as:new2' form two groups that a context feature tells apart (Rclause, accuracy 0.897); silhouette 0.291, stability 0.789
+- r0 [learner] **new_sense** `as soon as:new4`: the uses of 'as soon as:new1' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.716); silhouette 0.154, stability 0.774
 - r0 [learner] **new_sense** `as soon as:new5`: the uses of 'as soon as:new1' form two groups that a context feature tells apart (first, accuracy 0.895); silhouette 0.15, stability 0.642
-- r0 [learner] **new_sense** `as to:new1`: the uses of 'as to:topic' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.964); silhouette 0.373, stability 0.979
-- r0 [learner] **new_sense** `as to:new2`: the uses of 'as to:topic' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.773); silhouette 0.284, stability 0.985
-- r0 [learner] **new_sense** `as to:new3`: the uses of 'as to:topic' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.772); silhouette 0.146, stability 0.687
-- r0 [learner] **new_sense** `as to:new4`: the uses of 'as to:new2' form two groups that a context feature tells apart (first, accuracy 0.698); silhouette 0.282, stability 0.938
-- r0 [learner] **new_sense** `as well as:new1`: the uses of 'as well as:addition' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.943); silhouette 0.101, stability 0.606
-- r0 [learner] **merge** `at:emotion->at:target`: too few uses to show they differ (centre similarity 0.423)
-- r0 [learner] **merge** `at:skill->at:perception`: too few uses to show they differ (centre similarity 0.217)
-- r0 [learner] **deactivate_sense** `at:emotion`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `at:skill`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `away:new1`: the uses of 'away:departure' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.89); silhouette 0.145, stability 0.979
-- r0 [learner] **new_sense** `away:new2`: the uses of 'away:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.873); silhouette 0.148, stability 0.897
-- r0 [learner] **new_sense** `away:new3`: the uses of 'away:new2' form two groups that a context feature tells apart (last, accuracy 0.905); silhouette 0.144, stability 0.686
-- r0 [learner] **new_sense** `away:new4`: the uses of 'away:new3' form two groups that a context feature tells apart (gov=verb.social, accuracy 0.79); silhouette 0.133, stability 0.648
-- r0 [learner] **merge** `away:time_distance->away:distance`: too few uses to show they differ (centre similarity 0.426)
-- r0 [learner] **deactivate_sense** `away:time_distance`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `away from:new1`: the uses of 'away from:source' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.848); silhouette 0.122, stability 0.585
-- r0 [learner] **new_sense** `away from:new2`: the uses of 'away from:distance' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.76); silhouette 0.186, stability 0.734
-- r0 [learner] **new_sense** `away from:new3`: the uses of 'away from:source' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.701); silhouette 0.126, stability 0.681
-- r0 [learner] **new_sense** `be:new1`: the uses of 'be:subjunctive' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.85); silhouette 0.146, stability 0.551
-- r0 [learner] **new_sense** `been:new1`: the uses of 'been:passive' form two groups that a context feature tells apart (govpos=VERB_pres, accuracy 0.75); silhouette 0.114, stability 0.822
-- r0 [learner] **new_sense** `before:new1`: the uses of 'before:subordinator' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.862); silhouette 0.167, stability 0.807
-- r0 [learner] **new_sense** `before:new2`: the uses of 'before:in_front' form two groups that a context feature tells apart (R1pos=PRON, accuracy 0.8); silhouette 0.162, stability 0.781
-- r0 [learner] **new_sense** `before:new3`: the uses of 'before:new2' form two groups that a context feature tells apart (R1pos=PRON, accuracy 0.856); silhouette 0.17, stability 0.703
-- r0 [learner] **new_sense** `before:new4`: the uses of 'before:adverb' form two groups that a context feature tells apart (gov=noun.time, accuracy 0.759); silhouette 0.199, stability 0.814
-- r0 [learner] **new_sense** `before:new5`: the uses of 'before:subordinator' form two groups that a context feature tells apart (R2pos=PRON+VERB_pres, accuracy 0.705); silhouette 0.137, stability 0.9
-- r0 [learner] **merge** `before:new4->before:adverb`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.678)
-- r0 [learner] **merge** `before:new2->before:priority`: too few uses to show they differ (centre similarity 0.171)
-- r0 [learner] **merge** `before:new3->before:priority`: too few uses to show they differ (centre similarity 0.156)
-- r0 [learner] **merge** `before:priority->before:in_front`: too few uses to show they differ (centre similarity 0.139)
-- r0 [learner] **deactivate_sense** `before:priority`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `before:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `before:new3`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `before:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `behind:new1`: the uses of 'behind:locus' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.699); silhouette 0.123, stability 0.701
-- r0 [learner] **new_sense** `being:new1`: the uses of 'being:passive' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.861); silhouette 0.171, stability 0.961
-- r0 [learner] **new_sense** `below:new1`: the uses of 'below:less_than_quantity' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.863); silhouette 0.193, stability 0.899
-- r0 [learner] **new_sense** `below:new2`: the uses of 'below:less_than_quantity' form two groups that a context feature tells apart (gov=verb.motion, accuracy 0.707); silhouette 0.155, stability 0.651
-- r0 [learner] **new_sense** `below:new3`: the uses of 'below:new1' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.69); silhouette 0.189, stability 0.757
-- r0 [learner] **new_sense** `below:new4`: the uses of 'below:new1' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.895); silhouette 0.184, stability 0.964
-- r0 [learner] **new_sense** `below:new5`: the uses of 'below:new2' form two groups that a context feature tells apart (gov=verb.motion, accuracy 0.704); silhouette 0.147, stability 0.719
-- r0 [learner] **new_sense** `below:new6`: the uses of 'below:new4' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.766); silhouette 0.155, stability 0.559
-- r0 [learner] **merge** `below:new6->below:new4`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.632)
-- r0 [learner] **merge** `below:new2->below:less_than_quantity`: too few uses to show they differ (centre similarity 0.531)
-- r0 [learner] **merge** `below:new4->below:lower_rank`: too few uses to show they differ (centre similarity 0.372)
-- r0 [learner] **merge** `below:new5->below:less_than_quantity`: too few uses to show they differ (centre similarity 0.546)
-- r0 [learner] **merge** `below:new1->below:lower_rank`: too few uses to show they differ (centre similarity 0.325)
-- r0 [learner] **merge** `below:new3->below:lower_rank`: too few uses to show they differ (centre similarity 0.31)
-- r0 [learner] **deactivate_sense** `below:new1`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `below:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `below:new3`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `below:new4`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `below:new5`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `below:new6`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `beside:new1`: the uses of 'beside:locus' form two groups that a context feature tells apart (objpos=PRON, accuracy 0.866); silhouette 0.208, stability 0.838
+- r0 [learner] **new_sense** `as to:new1`: the uses of 'as to:topic' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.958); silhouette 0.374, stability 0.988
+- r0 [learner] **new_sense** `as to:new2`: the uses of 'as to:topic' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.775); silhouette 0.285, stability 0.937
+- r0 [learner] **new_sense** `as to:new3`: the uses of 'as to:topic' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.736); silhouette 0.148, stability 0.665
+- r0 [learner] **new_sense** `as to:new4`: the uses of 'as to:new2' form two groups that a context feature tells apart (first, accuracy 0.7); silhouette 0.284, stability 0.922
+- r0 [learner] **new_sense** `as well as:new1`: the uses of 'as well as:addition' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.944); silhouette 0.101, stability 0.73
+- r0 [learner] **new_sense** `as well as:new2`: the uses of 'as well as:new1' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.684); silhouette 0.106, stability 0.664
+- r0 [learner] **new_sense** `as well as:new3`: the uses of 'as well as:new2' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.703); silhouette 0.125, stability 0.758
+- r0 [learner] **merge** `at:emotion->at:target`: too few uses to show they differ (centre similarity 0.422)
+- r0 [learner] **merge** `at:skill->at:perception`: too few uses to show they differ (centre similarity 0.21)
+- r0 [learner] **deactivate_sense** `at:emotion`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `at:skill`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `away:new1`: the uses of 'away:departure' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.888); silhouette 0.138, stability 0.767
+- r0 [learner] **new_sense** `away:new2`: the uses of 'away:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.877); silhouette 0.133, stability 0.888
+- r0 [learner] **new_sense** `away:new3`: the uses of 'away:new2' form two groups that a context feature tells apart (last, accuracy 0.878); silhouette 0.139, stability 0.736
+- r0 [learner] **new_sense** `away:new4`: the uses of 'away:new3' form two groups that a context feature tells apart (gov=verb.social, accuracy 0.794); silhouette 0.128, stability 0.693
+- r0 [learner] **merge** `away:time_distance->away:distance`: too few uses to show they differ (centre similarity 0.432)
+- r0 [learner] **deactivate_sense** `away:time_distance`: only 0 of 317 uses fit it
+- r0 [learner] **new_sense** `away from:new1`: the uses of 'away from:source' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.714); silhouette 0.128, stability 0.653
+- r0 [learner] **new_sense** `away from:new2`: the uses of 'away from:distance' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.762); silhouette 0.183, stability 0.68
+- r0 [learner] **new_sense** `away from:new3`: the uses of 'away from:source' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.701); silhouette 0.125, stability 0.681
+- r0 [learner] **new_sense** `be:new1`: the uses of 'be:subjunctive' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.878); silhouette 0.147, stability 0.908
+- r0 [learner] **new_sense** `be:new2`: the uses of 'be:new1' form two groups that a context feature tells apart (L1pos=TO, accuracy 0.684); silhouette 0.162, stability 0.93
+- r0 [learner] **new_sense** `be:new3`: the uses of 'be:new1' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.919); silhouette 0.121, stability 0.596
+- r0 [learner] **new_sense** `be:new4`: the uses of 'be:copula' form two groups that a context feature tells apart (L1pos=MODAL, accuracy 0.722); silhouette 0.114, stability 0.583
+- r0 [learner] **merge** `be:new1->be:subjunctive`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.272)
+- r0 [learner] **deactivate_sense** `be:new1`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `been:new1`: the uses of 'been:passive' form two groups that a context feature tells apart (govpos=VERB_pres, accuracy 0.773); silhouette 0.114, stability 0.853
+- r0 [learner] **new_sense** `before:new1`: the uses of 'before:subordinator' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.874); silhouette 0.187, stability 0.853
+- r0 [learner] **new_sense** `before:new2`: the uses of 'before:in_front' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.818); silhouette 0.158, stability 0.717
+- r0 [learner] **new_sense** `before:new3`: the uses of 'before:new2' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.837); silhouette 0.155, stability 0.705
+- r0 [learner] **new_sense** `before:new4`: the uses of 'before:new1' form two groups that a context feature tells apart (gov=name, accuracy 0.688); silhouette 0.211, stability 1.0
+- r0 [learner] **new_sense** `before:new5`: the uses of 'before:time_earlier' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.772); silhouette 0.182, stability 0.694
+- r0 [learner] **merge** `before:new5->before:time_earlier`: too few uses to show they differ (centre similarity 0.601)
+- r0 [learner] **merge** `before:new2->before:priority`: too few uses to show they differ (centre similarity 0.177)
+- r0 [learner] **merge** `before:new3->before:in_front`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.543)
+- r0 [learner] **deactivate_sense** `before:new2`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `before:new3`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `before:new5`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `behind:new1`: the uses of 'behind:locus' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.684); silhouette 0.122, stability 0.609
+- r0 [learner] **new_sense** `behind:new2`: the uses of 'behind:new1' form two groups that a context feature tells apart (R1pos=PRON, accuracy 0.857); silhouette 0.151, stability 0.905
+- r0 [learner] **merge** `behind:new2->behind:in_past`: no general context feature tells them apart (best gov=noun.act, 0.60) (centre similarity 0.207)
+- r0 [learner] **merge** `behind:new1->behind:in_past`: no general context feature tells them apart (best gov=noun.act, 0.59) (centre similarity 0.127)
+- r0 [learner] **deactivate_sense** `behind:new1`: only 0 of 307 uses fit it
+- r0 [learner] **deactivate_sense** `behind:new2`: only 0 of 307 uses fit it
+- r0 [learner] **new_sense** `being:new1`: the uses of 'being:passive' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.864); silhouette 0.169, stability 0.954
+- r0 [learner] **new_sense** `being:new2`: the uses of 'being:reason' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.77); silhouette 0.117, stability 0.869
+- r0 [learner] **new_sense** `below:new1`: the uses of 'below:less_than_quantity' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.782); silhouette 0.198, stability 0.784
+- r0 [learner] **new_sense** `below:new2`: the uses of 'below:less_than_quantity' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.711); silhouette 0.158, stability 0.643
+- r0 [learner] **new_sense** `below:new3`: the uses of 'below:new1' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.694); silhouette 0.178, stability 0.858
+- r0 [learner] **new_sense** `below:new4`: the uses of 'below:new1' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.857); silhouette 0.174, stability 0.569
+- r0 [learner] **new_sense** `below:new5`: the uses of 'below:new3' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.887); silhouette 0.159, stability 0.891
+- r0 [learner] **new_sense** `below:new6`: the uses of 'below:new2' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.69); silhouette 0.162, stability 0.855
+- r0 [learner] **merge** `below:new2->below:less_than_quantity`: too few uses to show they differ (centre similarity 0.527)
+- r0 [learner] **merge** `below:new5->below:lower_rank`: too few uses to show they differ (centre similarity 0.352)
+- r0 [learner] **merge** `below:new1->below:lower_rank`: too few uses to show they differ (centre similarity 0.35)
+- r0 [learner] **merge** `below:new3->below:lower_rank`: too few uses to show they differ (centre similarity 0.328)
+- r0 [learner] **merge** `below:lower_rank->below:less_than_quantity`: too few uses to show they differ (centre similarity 0.308)
+- r0 [learner] **merge** `below:new6->below:less_than_quantity`: no general context feature tells them apart (best gov=verb.change, 0.61) (centre similarity 0.464)
+- r0 [learner] **deactivate_sense** `below:lower_rank`: only 0 of 310 uses fit it
+- r0 [learner] **deactivate_sense** `below:new1`: only 0 of 310 uses fit it
+- r0 [learner] **deactivate_sense** `below:new2`: only 0 of 310 uses fit it
+- r0 [learner] **deactivate_sense** `below:new3`: only 0 of 310 uses fit it
+- r0 [learner] **deactivate_sense** `below:new5`: only 0 of 310 uses fit it
+- r0 [learner] **deactivate_sense** `below:new6`: only 0 of 310 uses fit it
+- r0 [learner] **new_sense** `beside:new1`: the uses of 'beside:locus' form two groups that a context feature tells apart (R1pos=PRON, accuracy 0.867); silhouette 0.209, stability 0.854
 - r0 [learner] **merge** `beside:idioms->beside:comparison`: too few uses to show they differ (centre similarity 0.207)
-- r0 [learner] **deactivate_sense** `beside:idioms`: only 0 of 154 uses fit it
-- r0 [learner] **new_sense** `besides:new1`: the uses of 'besides:moreover' form two groups that a context feature tells apart (first, accuracy 0.971); silhouette 0.329, stability 0.916
-- r0 [learner] **new_sense** `both:new1`: the uses of 'both:correlative' form two groups that a context feature tells apart (objpos=PROPN, accuracy 0.75); silhouette 0.15, stability 0.726
-- r0 [learner] **new_sense** `both:new2`: the uses of 'both:correlative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.774); silhouette 0.137, stability 0.745
-- r0 [learner] **new_sense** `both:new3`: the uses of 'both:new2' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.819); silhouette 0.137, stability 0.63
-- r0 [learner] **new_sense** `but:new1`: the uses of 'but:only' form two groups that a context feature tells apart (first, accuracy 0.966); silhouette 0.22, stability 0.952
-- r0 [learner] **new_sense** `but:new2`: the uses of 'but:new1' form two groups that a context feature tells apart (first, accuracy 0.964); silhouette 0.218, stability 0.99
-- r0 [learner] **merge** `by:particle->by:adverb_past`: too few uses to show they differ (centre similarity 0.686)
-- r0 [learner] **merge** `by:adverb_past->by:path`: too few uses to show they differ (centre similarity 0.657)
+- r0 [learner] **deactivate_sense** `beside:idioms`: only 0 of 156 uses fit it
+- r0 [learner] **new_sense** `besides:new1`: the uses of 'besides:moreover' form two groups that a context feature tells apart (first, accuracy 0.974); silhouette 0.331, stability 0.96
+- r0 [learner] **new_sense** `both:new1`: the uses of 'both:correlative' form two groups that a context feature tells apart (obj=name, accuracy 0.712); silhouette 0.135, stability 0.618
+- r0 [learner] **new_sense** `both:new2`: the uses of 'both:correlative' form two groups that a context feature tells apart (obj=name, accuracy 0.696); silhouette 0.18, stability 0.95
+- r0 [learner] **new_sense** `both:new3`: the uses of 'both:new1' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.791); silhouette 0.155, stability 0.788
+- r0 [learner] **new_sense** `but:new1`: the uses of 'but:only' form two groups that a context feature tells apart (first, accuracy 0.967); silhouette 0.218, stability 0.976
+- r0 [learner] **new_sense** `but:new2`: the uses of 'but:new1' form two groups that a context feature tells apart (first, accuracy 0.963); silhouette 0.216, stability 0.95
+- r0 [learner] **new_sense** `but:new3`: the uses of 'but:correction' form two groups that a context feature tells apart (Rclause, accuracy 0.748); silhouette 0.21, stability 0.813
+- r0 [learner] **merge** `by:particle->by:adverb_past`: too few uses to show they differ (centre similarity 0.685)
+- r0 [learner] **merge** `by:adverb_past->by:path`: too few uses to show they differ (centre similarity 0.656)
 - r0 [learner] **merge** `by:near->by:path`: too few uses to show they differ (centre similarity 0.553)
-- r0 [learner] **merge** `by:dimension->by:iteration`: too few uses to show they differ (centre similarity 0.504)
-- r0 [learner] **merge** `by:alone->by:path`: too few uses to show they differ (centre similarity 0.366)
-- r0 [learner] **merge** `by:body_part->by:path`: too few uses to show they differ (centre similarity 0.358)
-- r0 [learner] **deactivate_sense** `by:near`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `by:dimension`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `by:body_part`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `by:alone`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `by:adverb_past`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `by:particle`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `can:new1`: the uses of 'can:ability' form two groups that a context feature tells apart (self=MD, accuracy 0.981); silhouette 0.216, stability 1.0
-- r0 [learner] **new_sense** `can:new2`: the uses of 'can:new1' form two groups that a context feature tells apart (self=MD, accuracy 0.984); silhouette 0.211, stability 0.732
-- r0 [learner] **new_sense** `close to:new1`: the uses of 'close to:approximately' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.917); silhouette 0.298, stability 0.867
+- r0 [learner] **merge** `by:dimension->by:iteration`: too few uses to show they differ (centre similarity 0.503)
+- r0 [learner] **merge** `by:alone->by:path`: too few uses to show they differ (centre similarity 0.361)
+- r0 [learner] **merge** `by:body_part->by:path`: too few uses to show they differ (centre similarity 0.357)
+- r0 [learner] **deactivate_sense** `by:near`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `by:dimension`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `by:body_part`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `by:alone`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `by:adverb_past`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `by:particle`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `can:new1`: the uses of 'can:ability' form two groups that a context feature tells apart (self=MD, accuracy 1.0); silhouette 0.239, stability 0.697
+- r0 [learner] **new_sense** `can:new2`: the uses of 'can:new1' form two groups that a context feature tells apart (self=VBP, accuracy 0.743); silhouette 0.113, stability 0.594
+- r0 [learner] **new_sense** `close to:new1`: the uses of 'close to:approximately' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.895); silhouette 0.289, stability 0.821
 - r0 [learner] **new_sense** `close to:new2`: the uses of 'close to:near' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.71); silhouette 0.126, stability 0.666
 - r0 [learner] **new_sense** `close to:new3`: the uses of 'close to:new2' form two groups that a context feature tells apart (R2pos=DET+NOUN, accuracy 0.779); silhouette 0.147, stability 0.762
-- r0 [learner] **merge** `close to:new3->close to:near`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.295)
-- r0 [learner] **merge** `close to:new2->close to:near`: no general context feature tells them apart (best Rclause, 0.61) (centre similarity 0.3)
-- r0 [learner] **deactivate_sense** `close to:new2`: only 0 of 170 uses fit it
-- r0 [learner] **deactivate_sense** `close to:new3`: only 0 of 170 uses fit it
+- r0 [learner] **merge** `close to:new3->close to:near`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.305)
+- r0 [learner] **merge** `close to:new2->close to:near`: no general context feature tells them apart (best Rclause, 0.61) (centre similarity 0.313)
+- r0 [learner] **deactivate_sense** `close to:new2`: only 0 of 173 uses fit it
+- r0 [learner] **deactivate_sense** `close to:new3`: only 0 of 173 uses fit it
 - r0 [learner] **new_sense** `consequently:new1`: the uses of 'consequently:result' form two groups that a context feature tells apart (first, accuracy 0.963); silhouette 0.345, stability 0.955
 - r0 [learner] **merge** `considering:subordinator->considering:given`: centres almost the same (centre similarity 0.844)
-- r0 [learner] **deactivate_sense** `considering:subordinator`: only 0 of 165 uses fit it
-- r0 [learner] **new_sense** `could:new1`: the uses of 'could:ability' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.925); silhouette 0.171, stability 0.955
-- r0 [learner] **new_sense** `could:new2`: the uses of 'could:possibility' form two groups that a context feature tells apart (R2pos=VERB_base+VERB_pp, accuracy 0.728); silhouette 0.218, stability 0.735
-- r0 [learner] **new_sense** `could:new3`: the uses of 'could:new1' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.943); silhouette 0.17, stability 0.984
-- r0 [learner] **merge** `could:suggestion->could:conditional`: too few uses to show they differ (centre similarity 0.715)
-- r0 [learner] **merge** `could:request->could:conditional`: too few uses to show they differ (centre similarity 0.327)
-- r0 [learner] **deactivate_sense** `could:request`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `could:suggestion`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `despite:new1`: the uses of 'despite:concession' form two groups that a context feature tells apart (first, accuracy 0.861); silhouette 0.219, stability 0.992
-- r0 [learner] **new_sense** `did:new1`: the uses of 'did:do_support' form two groups that a context feature tells apart (R2pos=ADV+VERB_base, accuracy 0.943); silhouette 0.186, stability 0.885
-- r0 [learner] **new_sense** `do:new1`: the uses of 'do:do_support' form two groups that a context feature tells apart (R2pos=ADV+VERB_base, accuracy 0.96); silhouette 0.241, stability 0.878
-- r0 [learner] **new_sense** `do:new2`: the uses of 'do:new1' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.685); silhouette 0.221, stability 0.947
-- r0 [learner] **new_sense** `do:new3`: the uses of 'do:do_support' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.948); silhouette 0.365, stability 0.979
-- r0 [learner] **new_sense** `does:new1`: the uses of 'does:do_support' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.957); silhouette 0.265, stability 1.0
-- r0 [learner] **new_sense** `does:new2`: the uses of 'does:pro_verb' form two groups that a context feature tells apart (self=VBZ, accuracy 0.919); silhouette 0.417, stability 1.0
-- r0 [learner] **new_sense** `down:new1`: the uses of 'down:adverb_direction' form two groups that a context feature tells apart (gov=verb.contact, accuracy 0.821); silhouette 0.194, stability 0.975
-- r0 [learner] **new_sense** `down:new2`: the uses of 'down:adverb_decrease' form two groups that a context feature tells apart (self=RB, accuracy 0.887); silhouette 0.315, stability 0.698
-- r0 [learner] **new_sense** `down:new3`: the uses of 'down:new1' form two groups that a context feature tells apart (self=RB, accuracy 0.716); silhouette 0.131, stability 0.631
-- r0 [learner] **new_sense** `down:new4`: the uses of 'down:particle' form two groups that a context feature tells apart (govpos=VERB_past, accuracy 0.741); silhouette 0.124, stability 0.618
-- r0 [learner] **merge** `down:new4->down:particle`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.375)
-- r0 [learner] **deactivate_sense** `down:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `during:new1`: the uses of 'during:point_within' form two groups that a context feature tells apart (first, accuracy 0.98); silhouette 0.142, stability 0.642
-- r0 [learner] **new_sense** `each:new1`: the uses of 'each:per_item' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.789); silhouette 0.297, stability 0.757
-- r0 [learner] **new_sense** `each:new2`: the uses of 'each:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.889); silhouette 0.192, stability 0.683
-- r0 [learner] **new_sense** `each:new3`: the uses of 'each:new1' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.906); silhouette 0.235, stability 1.0
-- r0 [learner] **new_sense** `each:new4`: the uses of 'each:determiner' form two groups that a context feature tells apart (first, accuracy 0.932); silhouette 0.183, stability 0.624
-- r0 [learner] **new_sense** `each:new5`: the uses of 'each:new2' form two groups that a context feature tells apart (obj=noun.possession, accuracy 0.691); silhouette 0.178, stability 0.84
-- r0 [learner] **new_sense** `each:new6`: the uses of 'each:new1' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.919); silhouette 0.231, stability 0.768
-- r0 [learner] **new_sense** `each:new7`: the uses of 'each:new3' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.875); silhouette 0.258, stability 1.0
-- r0 [learner] **new_sense** `eight:new1`: the uses of 'eight:pronoun' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.759); silhouette 0.214, stability 0.975
-- r0 [learner] **new_sense** `eight:new2`: the uses of 'eight:new1' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.887); silhouette 0.22, stability 0.882
-- r0 [learner] **new_sense** `eight:new3`: the uses of 'eight:new1' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.722); silhouette 0.129, stability 0.575
-- r0 [learner] **new_sense** `else:new1`: the uses of 'else:other' form two groups that a context feature tells apart (gov=noun.Tops, accuracy 0.923); silhouette 0.157, stability 1.0
-- r0 [learner] **new_sense** `else:new2`: the uses of 'else:additional' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.786); silhouette 0.127, stability 0.684
-- r0 [learner] **new_sense** `else:new3`: the uses of 'else:additional' form two groups that a context feature tells apart (R1pos=TO, accuracy 0.882); silhouette 0.178, stability 0.862
-- r0 [learner] **new_sense** `else:new4`: the uses of 'else:or_else' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.944); silhouette 0.165, stability 0.723
-- r0 [learner] **new_sense** `enough:new1`: the uses of 'enough:determiner' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.771); silhouette 0.166, stability 0.614
-- r0 [learner] **new_sense** `enough:new2`: the uses of 'enough:new1' form two groups that a context feature tells apart (L1pos=ADV, accuracy 0.821); silhouette 0.182, stability 0.862
-- r0 [learner] **new_sense** `enough:new3`: the uses of 'enough:new2' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.853); silhouette 0.227, stability 0.788
-- r0 [learner] **new_sense** `even:new1`: the uses of 'even:scalar' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.72); silhouette 0.205, stability 0.862
-- r0 [learner] **new_sense** `even:new2`: the uses of 'even:new1' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.689); silhouette 0.172, stability 0.903
-- r0 [learner] **new_sense** `even:new3`: the uses of 'even:new2' form two groups that a context feature tells apart (L1pos=ADV, accuracy 0.756); silhouette 0.238, stability 0.7
-- r0 [learner] **new_sense** `even:new4`: the uses of 'even:new3' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.744); silhouette 0.159, stability 0.904
-- r0 [learner] **new_sense** `even:new5`: the uses of 'even:new4' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.9); silhouette 0.193, stability 0.978
-- r0 [learner] **new_sense** `even:new6`: the uses of 'even:new1' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.891); silhouette 0.245, stability 0.907
-- r0 [learner] **new_sense** `even:new7`: the uses of 'even:new2' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.75); silhouette 0.216, stability 0.795
-- r0 [learner] **merge** `even:new2->even:scalar`: too few uses to show they differ (centre similarity 0.21)
-- r0 [learner] **merge** `even:new7->even:scalar`: too few uses to show they differ (centre similarity 0.194)
-- r0 [learner] **deactivate_sense** `even:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `even:new7`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `even if:new1`: the uses of 'even if:concession' form two groups that a context feature tells apart (first, accuracy 0.779); silhouette 0.268, stability 1.0
-- r0 [learner] **new_sense** `even though:new1`: the uses of 'even though:concession' form two groups that a context feature tells apart (first, accuracy 0.796); silhouette 0.196, stability 1.0
-- r0 [learner] **new_sense** `ever:new1`: the uses of 'ever:always' form two groups that a context feature tells apart (last, accuracy 0.797); silhouette 0.375, stability 0.934
-- r0 [learner] **new_sense** `ever:new2`: the uses of 'ever:comparative' form two groups that a context feature tells apart (L1pos=ADP, accuracy 1.0); silhouette 0.44, stability 1.0
-- r0 [learner] **new_sense** `everybody:new1`: the uses of 'everybody:universal' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.73); silhouette 0.116, stability 0.726
-- r0 [learner] **new_sense** `everybody:new2`: the uses of 'everybody:new1' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.681); silhouette 0.125, stability 0.781
-- r0 [learner] **new_sense** `everything:new1`: the uses of 'everything:universal' form two groups that a context feature tells apart (Rclause, accuracy 0.732); silhouette 0.139, stability 0.836
-- r0 [learner] **new_sense** `far from:new1`: the uses of 'far from:distant' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.746); silhouette 0.179, stability 0.606
-- r0 [learner] **merge** `far from:new1->far from:distant`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.085)
-- r0 [learner] **deactivate_sense** `far from:new1`: only 0 of 78 uses fit it
-- r0 [learner] **new_sense** `few:new1`: the uses of 'few:a_few' form two groups that a context feature tells apart (L1pos=ADJ, accuracy 0.957); silhouette 0.154, stability 0.849
-- r0 [learner] **new_sense** `few:new2`: the uses of 'few:new1' form two groups that a context feature tells apart (L1pos=ADJ, accuracy 0.995); silhouette 0.155, stability 0.703
-- r0 [learner] **new_sense** `few:new3`: the uses of 'few:not_many' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.806); silhouette 0.203, stability 0.827
-- r0 [learner] **merge** `few:a_few->few:quite_a_few`: too few uses to show they differ (centre similarity 0.504)
-- r0 [learner] **deactivate_sense** `few:a_few`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `first:new1`: the uses of 'first:noun' form two groups that a context feature tells apart (obj=noun.event, accuracy 0.971); silhouette 0.2, stability 0.578
-- r0 [learner] **new_sense** `first:new2`: the uses of 'first:new1' form two groups that a context feature tells apart (obj=noun.event, accuracy 0.972); silhouette 0.212, stability 0.744
-- r0 [learner] **new_sense** `first:new3`: the uses of 'first:adverb' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.812); silhouette 0.262, stability 0.9
-- r0 [learner] **new_sense** `first:new4`: the uses of 'first:at_first' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.89); silhouette 0.451, stability 0.969
-- r0 [learner] **new_sense** `first:new5`: the uses of 'first:new4' form two groups that a context feature tells apart (R2pos=NUM+NOUN, accuracy 0.717); silhouette 0.184, stability 0.754
-- r0 [learner] **merge** `first:ordinal->first:pronoun`: too few uses to show they differ (centre similarity 0.269)
-- r0 [learner] **deactivate_sense** `first:ordinal`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `five:new1`: the uses of 'five:pronoun' form two groups that a context feature tells apart (obj=noun.relation, accuracy 0.683); silhouette 0.206, stability 0.954
-- r0 [learner] **new_sense** `five:new2`: the uses of 'five:new1' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.742); silhouette 0.175, stability 0.764
-- r0 [learner] **new_sense** `five:new3`: the uses of 'five:new2' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.748); silhouette 0.203, stability 0.982
-- r0 [learner] **new_sense** `five:new4`: the uses of 'five:new2' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.806); silhouette 0.192, stability 0.921
-- r0 [learner] **new_sense** `five:new5`: the uses of 'five:new3' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.889); silhouette 0.234, stability 0.671
-- r0 [learner] **merge** `five:new4->five:cardinal`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.335)
-- r0 [learner] **merge** `five:new2->five:cardinal`: no general context feature tells them apart (best L1pos=NOUN, 0.58) (centre similarity 0.225)
-- r0 [learner] **merge** `five:new3->five:new5`: no general context feature tells them apart (best R1pos=VERB_past, 0.58) (centre similarity 0.235)
-- r0 [learner] **deactivate_sense** `five:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `five:new3`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `five:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `following:new1`: the uses of 'following:time_after' form two groups that a context feature tells apart (first, accuracy 0.865); silhouette 0.192, stability 0.983
-- r0 [learner] **new_sense** `following:new2`: the uses of 'following:content_adjective' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.963); silhouette 0.534, stability 0.988
-- r0 [learner] **merge** `for:extent->for:duration`: centres almost the same (centre similarity 0.804)
-- r0 [learner] **merge** `for:destination->for:sought`: too few uses to show they differ (centre similarity 0.216)
-- r0 [learner] **deactivate_sense** `for:extent`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `for:destination`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `four:new1`: the uses of 'four:time_age' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.779); silhouette 0.153, stability 0.824
-- r0 [learner] **new_sense** `four:new2`: the uses of 'four:time_age' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.739); silhouette 0.149, stability 0.863
-- r0 [learner] **new_sense** `four:new3`: the uses of 'four:pronoun' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.761); silhouette 0.141, stability 0.556
-- r0 [learner] **new_sense** `four:new4`: the uses of 'four:new1' form two groups that a context feature tells apart (obj=noun.quantity, accuracy 0.688); silhouette 0.161, stability 0.815
-- r0 [learner] **new_sense** `had:new1`: the uses of 'had:perfect' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.703); silhouette 0.102, stability 0.617
-- r0 [learner] **merge** `had:causative->had:activity`: too few uses to show they differ (centre similarity 0.52)
-- r0 [learner] **merge** `had:obligation->had:activity`: too few uses to show they differ (centre similarity 0.476)
-- r0 [learner] **merge** `had:had_better->had:activity`: too few uses to show they differ (centre similarity 0.226)
-- r0 [learner] **deactivate_sense** `had:obligation`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `had:causative`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `had:had_better`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `half:new1`: the uses of 'half:noun' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.757); silhouette 0.256, stability 1.0
-- r0 [learner] **new_sense** `half:new2`: the uses of 'half:degree' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.817); silhouette 0.184, stability 0.798
-- r0 [learner] **new_sense** `half:new3`: the uses of 'half:new2' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.925); silhouette 0.265, stability 0.635
-- r0 [learner] **new_sense** `half:new4`: the uses of 'half:pronoun' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.871); silhouette 0.199, stability 0.689
-- r0 [learner] **new_sense** `half:new5`: the uses of 'half:new2' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.931); silhouette 0.214, stability 0.651
-- r0 [learner] **new_sense** `half:new6`: the uses of 'half:pronoun' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.837); silhouette 0.203, stability 0.715
-- r0 [learner] **new_sense** `half:new7`: the uses of 'half:new4' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.776); silhouette 0.171, stability 0.725
-- r0 [learner] **merge** `half:proportion->half:pronoun`: too few uses to show they differ (centre similarity 0.549)
-- r0 [learner] **deactivate_sense** `half:proportion`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `has:new1`: the uses of 'has:perfect' form two groups that a context feature tells apart (self=VBZ, accuracy 0.871); silhouette 0.265, stability 1.0
-- r0 [learner] **new_sense** `has:new2`: the uses of 'has:new1' form two groups that a context feature tells apart (self=VBZ, accuracy 0.917); silhouette 0.393, stability 0.98
-- r0 [learner] **new_sense** `has:new3`: the uses of 'has:perfect' form two groups that a context feature tells apart (govpos=VERB_past, accuracy 0.741); silhouette 0.168, stability 0.868
-- r0 [learner] **new_sense** `has:new4`: the uses of 'has:new2' form two groups that a context feature tells apart (self=VBZ, accuracy 0.917); silhouette 0.488, stability 0.972
-- r0 [learner] **merge** `has:activity->has:causative`: too few uses to show they differ (centre similarity 0.644)
-- r0 [learner] **merge** `has:causative->has:obligation`: too few uses to show they differ (centre similarity 0.559)
-- r0 [learner] **merge** `has:obligation->has:possession`: too few uses to show they differ (centre similarity 0.44)
-- r0 [learner] **merge** `has:new3->has:perfect`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.114)
-- r0 [learner] **merge** `has:new4->has:perfect`: no general context feature tells them apart (best R2pos=VERB_pp+PRON, 0.61) (centre similarity 0.14)
-- r0 [learner] **deactivate_sense** `has:obligation`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `has:causative`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `has:activity`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `has:new3`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `has:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `have:new1`: the uses of 'have:perfect' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.717); silhouette 0.23, stability 0.876
-- r0 [learner] **new_sense** `have:new2`: the uses of 'have:possession' form two groups that a context feature tells apart (self=VB, accuracy 0.877); silhouette 0.11, stability 0.616
-- r0 [learner] **merge** `have:new2->have:activity`: no general context feature tells them apart (best L1pos=PUNCT, 0.60) (centre similarity 0.327)
-- r0 [learner] **deactivate_sense** `have:new2`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `having:new1`: the uses of 'having:perfect' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.742); silhouette 0.177, stability 0.857
-- r0 [learner] **new_sense** `having:new2`: the uses of 'having:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.813); silhouette 0.169, stability 0.985
-- r0 [learner] **new_sense** `having:new3`: the uses of 'having:perfect' form two groups that a context feature tells apart (first, accuracy 0.805); silhouette 0.203, stability 0.772
-- r0 [learner] **new_sense** `having:new4`: the uses of 'having:possession' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.697); silhouette 0.101, stability 0.583
-- r0 [learner] **merge** `having:new2->having:new3`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.16)
-- r0 [learner] **deactivate_sense** `having:new2`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `hence:new1`: the uses of 'hence:result' form two groups that a context feature tells apart (first, accuracy 1.0); silhouette 0.369, stability 1.0
-- r0 [learner] **new_sense** `here:new1`: the uses of 'here:point' form two groups that a context feature tells apart (first, accuracy 0.757); silhouette 0.169, stability 0.957
-- r0 [learner] **new_sense** `herself:new1`: the uses of 'herself:emphatic' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.703); silhouette 0.127, stability 0.688
-- r0 [learner] **new_sense** `how:new1`: the uses of 'how:indirect' form two groups that a context feature tells apart (R2pos=TO+VERB_base, accuracy 0.881); silhouette 0.15, stability 0.881
-- r0 [learner] **new_sense** `how:new2`: the uses of 'how:exclamative' form two groups that a context feature tells apart (Rclause, accuracy 0.738); silhouette 0.194, stability 0.632
-- r0 [learner] **new_sense** `how:new3`: the uses of 'how:exclamative' form two groups that a context feature tells apart (R1pos=ADJ, accuracy 0.807); silhouette 0.241, stability 0.719
-- r0 [learner] **merge** `how:suggestion->how:question`: too few uses to show they differ (centre similarity 0.392)
-- r0 [learner] **deactivate_sense** `how:suggestion`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `hundred:new1`: the uses of 'hundred:cardinal' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.761); silhouette 0.183, stability 0.575
-- r0 [learner] **new_sense** `hundred:new2`: the uses of 'hundred:new1' form two groups that a context feature tells apart (R1pos=CONJ, accuracy 0.79); silhouette 0.213, stability 0.898
-- r0 [learner] **new_sense** `hundred:new3`: the uses of 'hundred:new2' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.954); silhouette 0.179, stability 0.895
-- r0 [learner] **new_sense** `hundred:new4`: the uses of 'hundred:large_indefinite' form two groups that a context feature tells apart (self=NNS, accuracy 1.0); silhouette 0.271, stability 0.634
-- r0 [learner] **new_sense** `hundred:new5`: the uses of 'hundred:large_indefinite' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.932); silhouette 0.196, stability 0.811
-- r0 [learner] **new_sense** `hundred:new6`: the uses of 'hundred:new5' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.948); silhouette 0.186, stability 0.839
-- r0 [learner] **new_sense** `hundred:new7`: the uses of 'hundred:new3' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.881); silhouette 0.263, stability 0.803
-- r0 [learner] **new_sense** `hundred:new8`: the uses of 'hundred:new2' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.962); silhouette 0.155, stability 0.733
-- r0 [learner] **new_sense** `hundred:new9`: the uses of 'hundred:new4' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.79); silhouette 0.184, stability 0.696
-- r0 [learner] **merge** `hundred:new5->hundred:large_indefinite`: too few uses to show they differ (centre similarity 0.629)
-- r0 [learner] **merge** `hundred:new6->hundred:large_indefinite`: too few uses to show they differ (centre similarity 0.594)
-- r0 [learner] **merge** `hundred:new4->hundred:new8`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.103)
-- r0 [learner] **deactivate_sense** `hundred:new4`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `hundred:new5`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `hundred:new6`: only 0 of 300 uses fit it
-- r0 [learner] **merge** `in:within_duration->in:after_interval`: too few uses to show they differ (centre similarity 0.648)
-- r0 [learner] **merge** `in:adverb_inward->in:adverb_present`: too few uses to show they differ (centre similarity 0.619)
-- r0 [learner] **merge** `in:particle->in:adverb_present`: too few uses to show they differ (centre similarity 0.424)
-- r0 [learner] **deactivate_sense** `in:within_duration`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `in:adverb_inward`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `in:particle`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `in addition to:new1`: the uses of 'in addition to:additive' form two groups that a context feature tells apart (first, accuracy 0.956); silhouette 0.197, stability 1.0
+- r0 [learner] **deactivate_sense** `considering:subordinator`: only 0 of 171 uses fit it
+- r0 [learner] **new_sense** `could:new1`: the uses of 'could:possibility' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.695); silhouette 0.203, stability 0.684
+- r0 [learner] **new_sense** `could:new2`: the uses of 'could:new1' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.776); silhouette 0.115, stability 0.711
+- r0 [learner] **new_sense** `could:new3`: the uses of 'could:new2' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.751); silhouette 0.14, stability 0.821
+- r0 [learner] **merge** `could:new2->could:request`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.036)
+- r0 [learner] **deactivate_sense** `could:new2`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `despite:new1`: the uses of 'despite:concession' form two groups that a context feature tells apart (first, accuracy 0.862); silhouette 0.22, stability 0.996
+- r0 [learner] **new_sense** `did:new1`: the uses of 'did:do_support' form two groups that a context feature tells apart (R2pos=ADV+VERB_base, accuracy 0.948); silhouette 0.181, stability 0.835
+- r0 [learner] **new_sense** `do:new1`: the uses of 'do:emphatic' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.685); silhouette 0.206, stability 0.884
+- r0 [learner] **new_sense** `do:new2`: the uses of 'do:do_support' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.942); silhouette 0.36, stability 0.969
+- r0 [learner] **new_sense** `do:new3`: the uses of 'do:new1' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.682); silhouette 0.218, stability 0.761
+- r0 [learner] **new_sense** `do:new4`: the uses of 'do:new2' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.789); silhouette 0.31, stability 0.662
+- r0 [learner] **new_sense** `does:new1`: the uses of 'does:do_support' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.96); silhouette 0.285, stability 1.0
+- r0 [learner] **new_sense** `does:new2`: the uses of 'does:pro_verb' form two groups that a context feature tells apart (self=VBZ, accuracy 0.922); silhouette 0.401, stability 1.0
+- r0 [learner] **new_sense** `down:new1`: the uses of 'down:adverb_direction' form two groups that a context feature tells apart (gov=verb.contact, accuracy 0.811); silhouette 0.195, stability 1.0
+- r0 [learner] **new_sense** `down:new2`: the uses of 'down:new1' form two groups that a context feature tells apart (self=RB, accuracy 0.717); silhouette 0.151, stability 0.596
+- r0 [learner] **new_sense** `down:new3`: the uses of 'down:new1' form two groups that a context feature tells apart (gov=verb.motion, accuracy 0.705); silhouette 0.12, stability 0.606
+- r0 [learner] **new_sense** `down:new4`: the uses of 'down:adverb_decrease' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.883); silhouette 0.308, stability 0.636
+- r0 [learner] **new_sense** `down:new5`: the uses of 'down:adverb_direction' form two groups that a context feature tells apart (gov=verb.contact, accuracy 0.843); silhouette 0.343, stability 0.808
+- r0 [learner] **new_sense** `down:new6`: the uses of 'down:new4' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.899); silhouette 0.325, stability 0.582
+- r0 [learner] **merge** `down:new6->down:adverb_decrease`: too few uses to show they differ (centre similarity 0.653)
+- r0 [learner] **deactivate_sense** `down:new6`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `due to:new1`: the uses of 'due to:content_scheduled' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.817); silhouette 0.184, stability 0.721
+- r0 [learner] **new_sense** `due to:new2`: the uses of 'due to:new1' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.945); silhouette 0.163, stability 0.905
+- r0 [learner] **new_sense** `due to:new3`: the uses of 'due to:cause' form two groups that a context feature tells apart (first, accuracy 0.684); silhouette 0.146, stability 0.93
+- r0 [learner] **new_sense** `due to:new4`: the uses of 'due to:new3' form two groups that a context feature tells apart (first, accuracy 0.827); silhouette 0.152, stability 0.926
+- r0 [learner] **new_sense** `due to:new5`: the uses of 'due to:new4' form two groups that a context feature tells apart (first, accuracy 0.762); silhouette 0.322, stability 0.903
+- r0 [learner] **merge** `due to:new3->due to:cause`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.143)
+- r0 [learner] **merge** `due to:new5->due to:cause`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.065)
+- r0 [learner] **deactivate_sense** `due to:new3`: only 0 of 311 uses fit it
+- r0 [learner] **deactivate_sense** `due to:new5`: only 0 of 311 uses fit it
+- r0 [learner] **new_sense** `each:new1`: the uses of 'each:per_item' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.804); silhouette 0.299, stability 0.823
+- r0 [learner] **new_sense** `each:new2`: the uses of 'each:pronoun' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.78); silhouette 0.125, stability 0.611
+- r0 [learner] **new_sense** `each:new3`: the uses of 'each:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.866); silhouette 0.203, stability 0.943
+- r0 [learner] **new_sense** `each:new4`: the uses of 'each:new3' form two groups that a context feature tells apart (obj=noun.possession, accuracy 0.693); silhouette 0.149, stability 0.575
+- r0 [learner] **new_sense** `each:new5`: the uses of 'each:new3' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.69); silhouette 0.137, stability 0.637
+- r0 [learner] **new_sense** `each:new6`: the uses of 'each:new2' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.971); silhouette 0.208, stability 0.589
+- r0 [learner] **new_sense** `each:new7`: the uses of 'each:new1' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.92); silhouette 0.236, stability 0.787
+- r0 [learner] **new_sense** `eight:new1`: the uses of 'eight:pronoun' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.746); silhouette 0.216, stability 0.958
+- r0 [learner] **new_sense** `eight:new2`: the uses of 'eight:new1' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.889); silhouette 0.222, stability 0.851
+- r0 [learner] **new_sense** `else:new1`: the uses of 'else:other' form two groups that a context feature tells apart (gov=noun.Tops, accuracy 0.923); silhouette 0.155, stability 0.875
+- r0 [learner] **new_sense** `else:new2`: the uses of 'else:new1' form two groups that a context feature tells apart (last, accuracy 0.743); silhouette 0.115, stability 0.747
+- r0 [learner] **new_sense** `else:new3`: the uses of 'else:new2' form two groups that a context feature tells apart (gov=noun.quantity, accuracy 0.682); silhouette 0.107, stability 0.654
+- r0 [learner] **new_sense** `else:new4`: the uses of 'else:new3' form two groups that a context feature tells apart (R1pos=TO, accuracy 0.804); silhouette 0.141, stability 0.626
+- r0 [learner] **new_sense** `else:new5`: the uses of 'else:other' form two groups that a context feature tells apart (gov=noun.Tops, accuracy 0.906); silhouette 0.245, stability 0.892
+- r0 [learner] **new_sense** `else:new6`: the uses of 'else:new1' form two groups that a context feature tells apart (last, accuracy 0.839); silhouette 0.137, stability 0.673
+- r0 [learner] **new_sense** `else:new7`: the uses of 'else:or_else' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.944); silhouette 0.173, stability 0.558
+- r0 [learner] **new_sense** `else:new8`: the uses of 'else:new5' form two groups that a context feature tells apart (gov=noun.Tops, accuracy 0.923); silhouette 0.26, stability 0.973
+- r0 [learner] **merge** `else:other->else:additional`: too few uses to show they differ (centre similarity 0.347)
+- r0 [learner] **merge** `else:new8->else:new2`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.102)
+- r0 [learner] **deactivate_sense** `else:other`: only 0 of 308 uses fit it
+- r0 [learner] **deactivate_sense** `else:new8`: only 0 of 308 uses fit it
+- r0 [learner] **new_sense** `enough:new1`: the uses of 'enough:determiner' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.783); silhouette 0.173, stability 0.639
+- r0 [learner] **new_sense** `enough:new2`: the uses of 'enough:adverb' form two groups that a context feature tells apart (gov=adj.all, accuracy 0.712); silhouette 0.133, stability 0.819
+- r0 [learner] **new_sense** `enough:new3`: the uses of 'enough:new1' form two groups that a context feature tells apart (L1pos=ADV, accuracy 0.866); silhouette 0.18, stability 0.704
+- r0 [learner] **new_sense** `enough:new4`: the uses of 'enough:new3' form two groups that a context feature tells apart (L1pos=ADV, accuracy 0.837); silhouette 0.205, stability 0.617
+- r0 [learner] **new_sense** `enough:new5`: the uses of 'enough:pronoun' form two groups that a context feature tells apart (gov=verb.possession, accuracy 0.917); silhouette 0.162, stability 0.594
+- r0 [learner] **merge** `enough:new2->enough:adverb`: no general context feature tells them apart (best gov=noun.act, 0.56) (centre similarity 0.397)
+- r0 [learner] **merge** `enough:new5->enough:stance`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.291)
+- r0 [learner] **deactivate_sense** `enough:new2`: only 0 of 317 uses fit it
+- r0 [learner] **deactivate_sense** `enough:new5`: only 0 of 317 uses fit it
+- r0 [learner] **new_sense** `even:new1`: the uses of 'even:adjective' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.833); silhouette 0.194, stability 0.63
+- r0 [learner] **new_sense** `even:new2`: the uses of 'even:scalar' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.741); silhouette 0.181, stability 0.665
+- r0 [learner] **new_sense** `even:new3`: the uses of 'even:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.744); silhouette 0.14, stability 0.903
+- r0 [learner] **new_sense** `even:new4`: the uses of 'even:new2' form two groups that a context feature tells apart (L1pos=ADV, accuracy 0.703); silhouette 0.192, stability 0.752
+- r0 [learner] **new_sense** `even:new5`: the uses of 'even:new2' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.914); silhouette 0.264, stability 1.0
+- r0 [learner] **new_sense** `even:new6`: the uses of 'even:new4' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.75); silhouette 0.209, stability 0.585
+- r0 [learner] **merge** `even:new4->even:scalar`: too few uses to show they differ (centre similarity 0.223)
+- r0 [learner] **deactivate_sense** `even:new4`: only 0 of 334 uses fit it
+- r0 [learner] **new_sense** `even if:new1`: the uses of 'even if:concession' form two groups that a context feature tells apart (first, accuracy 0.779); silhouette 0.266, stability 1.0
+- r0 [learner] **new_sense** `even though:new1`: the uses of 'even though:concession' form two groups that a context feature tells apart (first, accuracy 0.796); silhouette 0.191, stability 1.0
+- r0 [learner] **new_sense** `ever:new1`: the uses of 'ever:experience' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.721); silhouette 0.112, stability 0.706
+- r0 [learner] **new_sense** `ever:new2`: the uses of 'ever:comparative' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.971); silhouette 0.386, stability 0.74
+- r0 [learner] **new_sense** `everybody:new1`: the uses of 'everybody:universal' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.719); silhouette 0.117, stability 0.758
+- r0 [learner] **new_sense** `everything:new1`: the uses of 'everything:universal' form two groups that a context feature tells apart (Rclause, accuracy 0.739); silhouette 0.136, stability 0.836
+- r0 [learner] **new_sense** `excluding:new1`: the uses of 'excluding:exclusion' form two groups that a context feature tells apart (obj=noun.cognition, accuracy 0.714); silhouette 0.155, stability 0.569
+- r0 [learner] **new_sense** `far from:new1`: the uses of 'far from:distant' form two groups that a context feature tells apart (R2pos=PRON+PUNCT, accuracy 0.732); silhouette 0.192, stability 0.855
+- r0 [learner] **new_sense** `few:new1`: the uses of 'few:a_few' form two groups that a context feature tells apart (L1pos=ADJ, accuracy 0.948); silhouette 0.15, stability 0.797
+- r0 [learner] **new_sense** `few:new2`: the uses of 'few:new1' form two groups that a context feature tells apart (L1pos=ADJ, accuracy 0.983); silhouette 0.151, stability 0.844
+- r0 [learner] **new_sense** `few:new3`: the uses of 'few:not_many' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.819); silhouette 0.201, stability 0.897
+- r0 [learner] **new_sense** `first:new1`: the uses of 'first:noun' form two groups that a context feature tells apart (obj=noun.event, accuracy 0.976); silhouette 0.218, stability 1.0
+- r0 [learner] **new_sense** `first:new2`: the uses of 'first:new1' form two groups that a context feature tells apart (obj=noun.event, accuracy 0.977); silhouette 0.216, stability 1.0
+- r0 [learner] **new_sense** `first:new3`: the uses of 'first:at_first' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.865); silhouette 0.323, stability 1.0
+- r0 [learner] **new_sense** `first:new4`: the uses of 'first:new3' form two groups that a context feature tells apart (obj=noun.quantity, accuracy 0.733); silhouette 0.171, stability 0.659
+- r0 [learner] **new_sense** `first:new5`: the uses of 'first:adverb' form two groups that a context feature tells apart (last, accuracy 0.81); silhouette 0.274, stability 0.93
+- r0 [learner] **new_sense** `first:new6`: the uses of 'first:new4' form two groups that a context feature tells apart (R2pos=NOUN+ADP, accuracy 0.848); silhouette 0.128, stability 0.636
+- r0 [learner] **merge** `first:ordinal->first:pronoun`: too few uses to show they differ (centre similarity 0.264)
+- r0 [learner] **merge** `first:pronoun->first:noun`: too few uses to show they differ (centre similarity 0.175)
+- r0 [learner] **deactivate_sense** `first:ordinal`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `first:pronoun`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `five:new1`: the uses of 'five:cardinal' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.853); silhouette 0.186, stability 0.789
+- r0 [learner] **new_sense** `five:new2`: the uses of 'five:new1' form two groups that a context feature tells apart (obj=noun.relation, accuracy 0.723); silhouette 0.212, stability 0.98
+- r0 [learner] **new_sense** `five:new3`: the uses of 'five:new1' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.809); silhouette 0.171, stability 0.622
+- r0 [learner] **new_sense** `five:new4`: the uses of 'five:pronoun' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.743); silhouette 0.103, stability 0.554
+- r0 [learner] **new_sense** `five:new5`: the uses of 'five:new4' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.814); silhouette 0.106, stability 0.585
+- r0 [learner] **new_sense** `five:new6`: the uses of 'five:new2' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.752); silhouette 0.212, stability 1.0
+- r0 [learner] **new_sense** `five:new7`: the uses of 'five:new2' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.842); silhouette 0.213, stability 0.773
+- r0 [learner] **new_sense** `five:new8`: the uses of 'five:new4' form two groups that a context feature tells apart (capitalized, accuracy 0.777); silhouette 0.183, stability 0.636
+- r0 [learner] **new_sense** `five:new9`: the uses of 'five:new3' form two groups that a context feature tells apart (gov=noun.possession, accuracy 0.906); silhouette 0.24, stability 0.834
+- r0 [learner] **merge** `five:new2->five:cardinal`: too few uses to show they differ (centre similarity 0.338)
+- r0 [learner] **merge** `five:new4->five:time_age`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.249)
+- r0 [learner] **deactivate_sense** `five:new2`: only 0 of 319 uses fit it
+- r0 [learner] **deactivate_sense** `five:new4`: only 0 of 319 uses fit it
+- r0 [learner] **new_sense** `following:new1`: the uses of 'following:time_after' form two groups that a context feature tells apart (first, accuracy 0.861); silhouette 0.189, stability 0.967
+- r0 [learner] **new_sense** `following:new2`: the uses of 'following:content_adjective' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.965); silhouette 0.54, stability 1.0
+- r0 [learner] **merge** `for:extent->for:duration`: centres almost the same (centre similarity 0.803)
+- r0 [learner] **deactivate_sense** `for:extent`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `four:new1`: the uses of 'four:time_age' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.778); silhouette 0.158, stability 0.595
+- r0 [learner] **new_sense** `four:new2`: the uses of 'four:pronoun' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.751); silhouette 0.155, stability 0.714
+- r0 [learner] **new_sense** `four:new3`: the uses of 'four:new1' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.687); silhouette 0.163, stability 0.715
+- r0 [learner] **new_sense** `four:new4`: the uses of 'four:new3' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.869); silhouette 0.163, stability 0.794
+- r0 [learner] **merge** `had:had_better->had:obligation`: too few uses to show they differ (centre similarity 0.434)
+- r0 [learner] **deactivate_sense** `had:had_better`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `half:new1`: the uses of 'half:noun' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.756); silhouette 0.261, stability 1.0
+- r0 [learner] **new_sense** `half:new2`: the uses of 'half:pronoun' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.841); silhouette 0.214, stability 0.832
+- r0 [learner] **new_sense** `half:new3`: the uses of 'half:new1' form two groups that a context feature tells apart (L1pos=ADJ, accuracy 1.0); silhouette 0.521, stability 1.0
+- r0 [learner] **new_sense** `half:new4`: the uses of 'half:new3' form two groups that a context feature tells apart (self=PDT, accuracy 0.932); silhouette 0.357, stability 1.0
+- r0 [learner] **new_sense** `half:new5`: the uses of 'half:new2' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.772); silhouette 0.146, stability 0.554
+- r0 [learner] **new_sense** `half:new6`: the uses of 'half:new3' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.963); silhouette 0.198, stability 0.606
+- r0 [learner] **new_sense** `half:new7`: the uses of 'half:pronoun' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.694); silhouette 0.144, stability 0.698
+- r0 [learner] **new_sense** `half:new8`: the uses of 'half:new2' form two groups that a context feature tells apart (R2pos=NOUN+NOUN, accuracy 0.75); silhouette 0.181, stability 0.649
+- r0 [learner] **merge** `half:proportion->half:pronoun`: too few uses to show they differ (centre similarity 0.556)
+- r0 [learner] **merge** `half:new7->half:pronoun`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.593)
+- r0 [learner] **merge** `half:new8->half:new2`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.335)
+- r0 [learner] **deactivate_sense** `half:proportion`: only 0 of 315 uses fit it
+- r0 [learner] **deactivate_sense** `half:new7`: only 0 of 315 uses fit it
+- r0 [learner] **deactivate_sense** `half:new8`: only 0 of 315 uses fit it
+- r0 [learner] **new_sense** `has:new1`: the uses of 'has:perfect' form two groups that a context feature tells apart (self=VBZ, accuracy 0.904); silhouette 0.337, stability 0.993
+- r0 [learner] **new_sense** `has:new2`: the uses of 'has:new1' form two groups that a context feature tells apart (self=VBZ, accuracy 0.913); silhouette 0.49, stability 1.0
+- r0 [learner] **new_sense** `has:new3`: the uses of 'has:perfect' form two groups that a context feature tells apart (gov=verb.communication, accuracy 0.731); silhouette 0.204, stability 0.92
+- r0 [learner] **new_sense** `has:new4`: the uses of 'has:new3' form two groups that a context feature tells apart (gov=name, accuracy 0.771); silhouette 0.206, stability 0.887
+- r0 [learner] **new_sense** `has:new5`: the uses of 'has:new1' form two groups that a context feature tells apart (self=VBZ, accuracy 0.913); silhouette 0.549, stability 1.0
+- r0 [learner] **merge** `has:causative->has:activity`: too few uses to show they differ (centre similarity 0.645)
+- r0 [learner] **merge** `has:activity->has:possession`: too few uses to show they differ (centre similarity 0.558)
+- r0 [learner] **merge** `has:obligation->has:possession`: too few uses to show they differ (centre similarity 0.438)
+- r0 [learner] **merge** `has:new4->has:perfect`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.122)
+- r0 [learner] **merge** `has:new2->has:perfect`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.103)
+- r0 [learner] **merge** `has:new3->has:perfect`: no general context feature tells them apart (best R2pos=VERB_pp+PRON, 0.58) (centre similarity 0.106)
+- r0 [learner] **deactivate_sense** `has:obligation`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `has:causative`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `has:activity`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `has:new2`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `has:new3`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `has:new4`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `have:new1`: the uses of 'have:perfect' form two groups that a context feature tells apart (self=VB, accuracy 0.963); silhouette 0.299, stability 1.0
+- r0 [learner] **new_sense** `have:new2`: the uses of 'have:perfect' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.733); silhouette 0.233, stability 0.96
+- r0 [learner] **new_sense** `have:new3`: the uses of 'have:possession' form two groups that a context feature tells apart (self=VB, accuracy 0.904); silhouette 0.12, stability 0.759
+- r0 [learner] **new_sense** `having:new1`: the uses of 'having:perfect' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.739); silhouette 0.176, stability 0.992
+- r0 [learner] **new_sense** `having:new2`: the uses of 'having:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.818); silhouette 0.165, stability 0.959
+- r0 [learner] **new_sense** `having:new3`: the uses of 'having:perfect' form two groups that a context feature tells apart (first, accuracy 0.843); silhouette 0.205, stability 0.621
+- r0 [learner] **merge** `having:new2->having:new3`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.13)
+- r0 [learner] **deactivate_sense** `having:new2`: only 0 of 311 uses fit it
+- r0 [learner] **new_sense** `he:new1`: the uses of 'he:anaphoric' form two groups that a context feature tells apart (R2pos=VERB_past+PUNCT, accuracy 0.69); silhouette 0.133, stability 0.731
+- r0 [learner] **new_sense** `he:new2`: the uses of 'he:new1' form two groups that a context feature tells apart (R2pos=VERB_past+PUNCT, accuracy 0.759); silhouette 0.172, stability 0.656
+- r0 [learner] **new_sense** `he:new3`: the uses of 'he:new2' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.834); silhouette 0.3, stability 0.733
+- r0 [learner] **new_sense** `he:new4`: the uses of 'he:new2' form two groups that a context feature tells apart (first, accuracy 0.737); silhouette 0.227, stability 0.903
+- r0 [learner] **new_sense** `he:new5`: the uses of 'he:new2' form two groups that a context feature tells apart (first, accuracy 0.691); silhouette 0.212, stability 0.784
+- r0 [learner] **new_sense** `he:new6`: the uses of 'he:new3' form two groups that a context feature tells apart (R2pos=VERB_past+PUNCT, accuracy 0.84); silhouette 0.28, stability 0.807
+- r0 [learner] **merge** `he:new5->he:anaphoric`: no general context feature tells them apart (best first, 0.60) (centre similarity 0.23)
+- r0 [learner] **merge** `he:new2->he:new4`: no general context feature tells them apart (best R2pos=VERB_past+PUNCT, 0.61) (centre similarity 0.298)
+- r0 [learner] **merge** `he:new1->he:anaphoric`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.138)
+- r0 [learner] **deactivate_sense** `he:new1`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `he:new2`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `he:new5`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `hence:new1`: the uses of 'hence:result' form two groups that a context feature tells apart (first, accuracy 1.0); silhouette 0.367, stability 1.0
+- r0 [learner] **new_sense** `here:new1`: the uses of 'here:point' form two groups that a context feature tells apart (first, accuracy 0.756); silhouette 0.179, stability 0.924
+- r0 [learner] **new_sense** `herself:new1`: the uses of 'herself:emphatic' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.728); silhouette 0.135, stability 0.742
+- r0 [learner] **new_sense** `his:new1`: the uses of 'his:honorific' form two groups that a context feature tells apart (obj=noun.person, accuracy 0.796); silhouette 0.177, stability 0.795
+- r0 [learner] **new_sense** `his:new2`: the uses of 'his:possessor' form two groups that a context feature tells apart (obj=noun.body, accuracy 0.684); silhouette 0.106, stability 0.792
+- r0 [learner] **new_sense** `how:new1`: the uses of 'how:indirect' form two groups that a context feature tells apart (R1pos=TO, accuracy 0.875); silhouette 0.147, stability 0.905
+- r0 [learner] **new_sense** `how:new2`: the uses of 'how:exclamative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.716); silhouette 0.192, stability 0.622
+- r0 [learner] **merge** `how:suggestion->how:question`: too few uses to show they differ (centre similarity 0.389)
+- r0 [learner] **deactivate_sense** `how:suggestion`: only 0 of 332 uses fit it
+- r0 [learner] **new_sense** `hundred:new1`: the uses of 'hundred:cardinal' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.772); silhouette 0.183, stability 0.9
+- r0 [learner] **new_sense** `hundred:new2`: the uses of 'hundred:new1' form two groups that a context feature tells apart (R1pos=CONJ, accuracy 0.789); silhouette 0.216, stability 0.91
+- r0 [learner] **new_sense** `hundred:new3`: the uses of 'hundred:large_indefinite' form two groups that a context feature tells apart (self=NNS, accuracy 1.0); silhouette 0.251, stability 1.0
+- r0 [learner] **new_sense** `if:new1`: the uses of 'if:hypothetical' form two groups that a context feature tells apart (R2pos=PRON+VERB_past, accuracy 0.72); silhouette 0.207, stability 0.724
+- r0 [learner] **new_sense** `if:new2`: the uses of 'if:condition' form two groups that a context feature tells apart (objpos=PRON, accuracy 0.756); silhouette 0.213, stability 0.664
+- r0 [learner] **new_sense** `if:new3`: the uses of 'if:new1' form two groups that a context feature tells apart (first, accuracy 0.786); silhouette 0.168, stability 0.923
+- r0 [learner] **new_sense** `if:new4`: the uses of 'if:condition' form two groups that a context feature tells apart (first, accuracy 0.812); silhouette 0.184, stability 0.739
+- r0 [learner] **merge** `in:adverb_inward->in:adverb_present`: too few uses to show they differ (centre similarity 0.618)
+- r0 [learner] **merge** `in:particle->in:adverb_present`: too few uses to show they differ (centre similarity 0.42)
+- r0 [learner] **deactivate_sense** `in:adverb_inward`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `in:particle`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `in addition to:new1`: the uses of 'in addition to:additive' form two groups that a context feature tells apart (first, accuracy 0.957); silhouette 0.196, stability 1.0
 - r0 [learner] **new_sense** `in front of:new1`: the uses of 'in front of:locus' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.921); silhouette 0.211, stability 0.908
 - r0 [learner] **new_sense** `in front of:new2`: the uses of 'in front of:new1' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.857); silhouette 0.213, stability 0.813
 - r0 [learner] **new_sense** `in terms of:new1`: the uses of 'in terms of:expressed_as' form two groups that a context feature tells apart (L1pos=VERB_pp, accuracy 0.747); silhouette 0.215, stability 0.951
-- r0 [learner] **new_sense** `indeed:new1`: the uses of 'indeed:intensifier' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.843); silhouette 0.192, stability 0.809
-- r0 [learner] **new_sense** `indeed:new2`: the uses of 'indeed:emphasis' form two groups that a context feature tells apart (first, accuracy 0.988); silhouette 0.331, stability 1.0
-- r0 [learner] **new_sense** `indeed:new3`: the uses of 'indeed:intensifier' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.849); silhouette 0.186, stability 0.748
-- r0 [learner] **new_sense** `inside:new1`: the uses of 'inside:adverb' form two groups that a context feature tells apart (gov=verb.motion, accuracy 0.743); silhouette 0.168, stability 0.662
+- r0 [learner] **new_sense** `indeed:new1`: the uses of 'indeed:intensifier' form two groups that a context feature tells apart (last, accuracy 0.759); silhouette 0.191, stability 0.737
+- r0 [learner] **new_sense** `indeed:new2`: the uses of 'indeed:emphasis' form two groups that a context feature tells apart (first, accuracy 0.989); silhouette 0.33, stability 1.0
+- r0 [learner] **new_sense** `indeed:new3`: the uses of 'indeed:intensifier' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.867); silhouette 0.182, stability 0.718
+- r0 [learner] **new_sense** `inside:new1`: the uses of 'inside:adverb' form two groups that a context feature tells apart (gov=verb.motion, accuracy 0.737); silhouette 0.172, stability 0.667
 - r0 [learner] **merge** `inside of:locus->inside of:duration`: too few uses to show they differ (centre similarity 0.267)
 - r0 [learner] **deactivate_sense** `inside of:locus`: only 0 of 14 uses fit it
-- r0 [learner] **new_sense** `instead:new1`: the uses of 'instead:alternative' form two groups that a context feature tells apart (first, accuracy 0.939); silhouette 0.375, stability 0.808
-- r0 [learner] **new_sense** `instead:new2`: the uses of 'instead:instead_of' form two groups that a context feature tells apart (last, accuracy 0.965); silhouette 0.18, stability 0.657
-- r0 [learner] **new_sense** `instead of:new1`: the uses of 'instead of:substitution' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.906); silhouette 0.175, stability 0.975
-- r0 [learner] **new_sense** `instead of:new2`: the uses of 'instead of:substitution' form two groups that a context feature tells apart (first, accuracy 0.718); silhouette 0.182, stability 0.99
-- r0 [learner] **new_sense** `instead of:new3`: the uses of 'instead of:new2' form two groups that a context feature tells apart (first, accuracy 0.694); silhouette 0.181, stability 0.989
+- r0 [learner] **new_sense** `instead:new1`: the uses of 'instead:alternative' form two groups that a context feature tells apart (first, accuracy 0.913); silhouette 0.387, stability 0.956
+- r0 [learner] **new_sense** `instead:new2`: the uses of 'instead:instead_of' form two groups that a context feature tells apart (last, accuracy 0.977); silhouette 0.189, stability 0.835
+- r0 [learner] **new_sense** `instead of:new1`: the uses of 'instead of:substitution' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.903); silhouette 0.174, stability 0.955
+- r0 [learner] **new_sense** `instead of:new2`: the uses of 'instead of:substitution' form two groups that a context feature tells apart (first, accuracy 0.714); silhouette 0.182, stability 1.0
+- r0 [learner] **new_sense** `instead of:new3`: the uses of 'instead of:new2' form two groups that a context feature tells apart (first, accuracy 0.694); silhouette 0.179, stability 0.936
 - r0 [learner] **new_sense** `instead of:new4`: the uses of 'instead of:new3' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.881); silhouette 0.124, stability 0.583
-- r0 [learner] **merge** `instead of:new3->instead of:substitution`: too few uses to show they differ (centre similarity 0.136)
-- r0 [learner] **deactivate_sense** `instead of:new3`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `into:new1`: the uses of 'into:collision' form two groups that a context feature tells apart (obj=noun.object, accuracy 0.741); silhouette 0.134, stability 0.758
-- r0 [learner] **new_sense** `into:new2`: the uses of 'into:new1' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.744); silhouette 0.158, stability 0.74
-- r0 [learner] **merge** `into:new2->into:collision`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.089)
-- r0 [learner] **deactivate_sense** `into:new2`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `is:new1`: the uses of 'is:progressive' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.837); silhouette 0.175, stability 0.607
-- r0 [learner] **new_sense** `it:new1`: the uses of 'it:situational' form two groups that a context feature tells apart (L1pos=VERB_past, accuracy 0.903); silhouette 0.426, stability 0.624
-- r0 [learner] **new_sense** `it:new2`: the uses of 'it:new1' form two groups that a context feature tells apart (L1pos=VERB_past, accuracy 0.931); silhouette 0.376, stability 0.862
-- r0 [learner] **new_sense** `it:new3`: the uses of 'it:new1' form two groups that a context feature tells apart (L1pos=VERB_past, accuracy 0.913); silhouette 0.377, stability 0.635
-- r0 [learner] **merge** `it:new2->it:ambient`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.261)
-- r0 [learner] **merge** `it:new3->it:referential`: no general context feature tells them apart (best R2pos=VERB_past+VERB_pp, 0.55) (centre similarity 0.222)
-- r0 [learner] **deactivate_sense** `it:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `it:new3`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `just:new1`: the uses of 'just:recent' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.838); silhouette 0.25, stability 0.985
-- r0 [learner] **new_sense** `just:new2`: the uses of 'just:recent' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.878); silhouette 0.239, stability 0.651
-- r0 [learner] **merge** `just:barely->just:only`: too few uses to show they differ (centre similarity 0.248)
-- r0 [learner] **deactivate_sense** `just:barely`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `least:new1`: the uses of 'least:concessive' form two groups that a context feature tells apart (Rclause, accuracy 0.769); silhouette 0.151, stability 0.769
-- r0 [learner] **merge** `least:superlative_pronoun->least:superlative_adverb`: too few uses to show they differ (centre similarity 0.719)
-- r0 [learner] **deactivate_sense** `least:superlative_pronoun`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `less:new1`: the uses of 'less:with_numeral' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.806); silhouette 0.297, stability 1.0
-- r0 [learner] **new_sense** `less:new2`: the uses of 'less:adverb' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.733); silhouette 0.123, stability 0.655
-- r0 [learner] **new_sense** `less:new3`: the uses of 'less:new2' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.749); silhouette 0.144, stability 0.719
-- r0 [learner] **new_sense** `less:new4`: the uses of 'less:new1' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.907); silhouette 0.24, stability 0.956
-- r0 [learner] **new_sense** `like:new1`: the uses of 'like:content_verb' form two groups that a context feature tells apart (R1pos=TO, accuracy 0.942); silhouette 0.283, stability 0.674
-- r0 [learner] **new_sense** `likewise:new1`: the uses of 'likewise:similarity' form two groups that a context feature tells apart (self=RB, accuracy 0.896); silhouette 0.278, stability 0.725
-- r0 [learner] **new_sense** `likewise:new2`: the uses of 'likewise:new1' form two groups that a context feature tells apart (capitalized, accuracy 0.779); silhouette 0.235, stability 0.756
-- r0 [learner] **merge** `likewise:reply->likewise:manner`: too few uses to show they differ (centre similarity 0.367)
-- r0 [learner] **deactivate_sense** `likewise:reply`: only 0 of 104 uses fit it
-- r0 [learner] **new_sense** `little:new1`: the uses of 'little:small' form two groups that a context feature tells apart (obj=noun.person, accuracy 0.686); silhouette 0.173, stability 0.857
-- r0 [learner] **new_sense** `little:new2`: the uses of 'little:new1' form two groups that a context feature tells apart (obj=noun.artifact, accuracy 0.692); silhouette 0.146, stability 0.843
-- r0 [learner] **new_sense** `little:new3`: the uses of 'little:new1' form two groups that a context feature tells apart (R1pos=PROPN, accuracy 0.767); silhouette 0.152, stability 0.595
-- r0 [learner] **new_sense** `little:new4`: the uses of 'little:degree_adverb' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.819); silhouette 0.228, stability 0.946
-- r0 [learner] **merge** `little:new4->little:a_little`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.522)
-- r0 [learner] **deactivate_sense** `little:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `many:new1`: the uses of 'many:determiner' form two groups that a context feature tells apart (L1pos=ADV, accuracy 0.715); silhouette 0.183, stability 0.813
-- r0 [learner] **new_sense** `many:new2`: the uses of 'many:many_a' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.875); silhouette 0.251, stability 0.791
-- r0 [learner] **new_sense** `me:new1`: the uses of 'me:object' form two groups that a context feature tells apart (govpos=VERB_base, accuracy 0.757); silhouette 0.183, stability 0.831
-- r0 [learner] **new_sense** `meanwhile:new1`: the uses of 'meanwhile:contrast' form two groups that a context feature tells apart (first, accuracy 1.0); silhouette 0.327, stability 0.831
-- r0 [learner] **new_sense** `meanwhile:new2`: the uses of 'meanwhile:new1' form two groups that a context feature tells apart (R2pos=PUNCT+PROPN, accuracy 0.867); silhouette 0.287, stability 0.866
-- r0 [learner] **new_sense** `might:new1`: the uses of 'might:noun' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.738); silhouette 0.175, stability 0.858
-- r0 [learner] **new_sense** `million:new1`: the uses of 'million:large_indefinite' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.703); silhouette 0.216, stability 0.735
-- r0 [learner] **new_sense** `million:new2`: the uses of 'million:new1' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.707); silhouette 0.242, stability 0.828
-- r0 [learner] **new_sense** `million:new3`: the uses of 'million:new1' form two groups that a context feature tells apart (obj=noun.quantity, accuracy 0.706); silhouette 0.179, stability 0.818
-- r0 [learner] **new_sense** `million:new4`: the uses of 'million:new2' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.923); silhouette 0.399, stability 0.64
-- r0 [learner] **new_sense** `million:new5`: the uses of 'million:large_indefinite' form two groups that a context feature tells apart (self=NNS, accuracy 0.957); silhouette 0.23, stability 0.664
-- r0 [learner] **new_sense** `million:new6`: the uses of 'million:new2' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.825); silhouette 0.481, stability 1.0
-- r0 [learner] **deactivate_sense** `million:cardinal`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `mine:new1`: the uses of 'mine:possessor' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.839); silhouette 0.214, stability 0.98
-- r0 [learner] **new_sense** `mine:new2`: the uses of 'mine:of_mine' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.821); silhouette 0.285, stability 0.653
-- r0 [learner] **merge** `mine:verb->mine:excavation`: too few uses to show they differ (centre similarity 0.615)
-- r0 [learner] **merge** `mine:new2->mine:new1`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.367)
-- r0 [learner] **deactivate_sense** `mine:verb`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `mine:new2`: only 0 of 300 uses fit it
+- r0 [learner] **new_sense** `instead of:new5`: the uses of 'instead of:new2' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.868); silhouette 0.211, stability 0.646
+- r0 [learner] **merge** `instead of:new3->instead of:substitution`: too few uses to show they differ (centre similarity 0.132)
+- r0 [learner] **deactivate_sense** `instead of:new3`: only 0 of 303 uses fit it
+- r0 [learner] **new_sense** `into:new1`: the uses of 'into:enter' form two groups that a context feature tells apart (obj=noun.artifact, accuracy 0.768); silhouette 0.13, stability 0.711
+- r0 [learner] **new_sense** `is:new1`: the uses of 'is:passive' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.799); silhouette 0.102, stability 0.619
+- r0 [learner] **new_sense** `is:new2`: the uses of 'is:passive' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.818); silhouette 0.106, stability 0.625
+- r0 [learner] **new_sense** `it:new1`: the uses of 'it:situational' form two groups that a context feature tells apart (L1pos=VERB_past, accuracy 0.902); silhouette 0.421, stability 0.918
+- r0 [learner] **new_sense** `it:new2`: the uses of 'it:new1' form two groups that a context feature tells apart (L1pos=VERB_past, accuracy 0.911); silhouette 0.381, stability 0.902
+- r0 [learner] **new_sense** `it:new3`: the uses of 'it:new1' form two groups that a context feature tells apart (L1pos=VERB_past, accuracy 0.951); silhouette 0.397, stability 0.853
+- r0 [learner] **new_sense** `it:new4`: the uses of 'it:new1' form two groups that a context feature tells apart (L1pos=VERB_past, accuracy 0.974); silhouette 0.381, stability 0.823
+- r0 [learner] **merge** `it:new3->it:referential`: no general context feature tells them apart (best gov=verb.communication, 0.60) (centre similarity 0.235)
+- r0 [learner] **merge** `it:new4->it:referential`: no general context feature tells them apart (best gov=verb.possession, 0.55) (centre similarity 0.264)
+- r0 [learner] **merge** `it:new2->it:ambient`: no general context feature tells them apart (best R2pos=VERB_pres+VERB_ing, 0.57) (centre similarity 0.219)
+- r0 [learner] **deactivate_sense** `it:new2`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `it:new3`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `it:new4`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `just:new1`: the uses of 'just:recent' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.833); silhouette 0.238, stability 0.842
+- r0 [learner] **new_sense** `just:new2`: the uses of 'just:new1' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.682); silhouette 0.172, stability 0.671
+- r0 [learner] **new_sense** `just:new3`: the uses of 'just:only' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.788); silhouette 0.106, stability 0.73
+- r0 [learner] **new_sense** `just:new4`: the uses of 'just:new3' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.773); silhouette 0.111, stability 0.648
+- r0 [learner] **new_sense** `just:new5`: the uses of 'just:recent' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.882); silhouette 0.224, stability 0.698
+- r0 [learner] **new_sense** `just:new6`: the uses of 'just:exactly' form two groups that a context feature tells apart (R1pos=WH, accuracy 0.833); silhouette 0.138, stability 0.635
+- r0 [learner] **merge** `just:new6->just:exactly`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.417)
+- r0 [learner] **merge** `just:barely->just:only`: too few uses to show they differ (centre similarity 0.286)
+- r0 [learner] **deactivate_sense** `just:barely`: only 0 of 339 uses fit it
+- r0 [learner] **deactivate_sense** `just:new6`: only 0 of 339 uses fit it
+- r0 [learner] **new_sense** `least:new1`: the uses of 'least:concessive' form two groups that a context feature tells apart (Rclause, accuracy 0.821); silhouette 0.149, stability 0.782
+- r0 [learner] **new_sense** `least:new2`: the uses of 'least:new1' form two groups that a context feature tells apart (last, accuracy 0.889); silhouette 0.132, stability 0.618
+- r0 [learner] **new_sense** `least:new3`: the uses of 'least:new1' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.78); silhouette 0.139, stability 0.661
+- r0 [learner] **new_sense** `least:new4`: the uses of 'least:new1' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.733); silhouette 0.179, stability 0.651
+- r0 [learner] **merge** `least:superlative_pronoun->least:superlative_adverb`: too few uses to show they differ (centre similarity 0.716)
+- r0 [learner] **deactivate_sense** `least:superlative_pronoun`: only 0 of 316 uses fit it
+- r0 [learner] **new_sense** `less:new1`: the uses of 'less:with_numeral' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.803); silhouette 0.291, stability 0.831
+- r0 [learner] **new_sense** `less:new2`: the uses of 'less:adverb' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.725); silhouette 0.118, stability 0.657
+- r0 [learner] **new_sense** `less:new3`: the uses of 'less:new1' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.865); silhouette 0.238, stability 0.96
+- r0 [learner] **new_sense** `less:new4`: the uses of 'less:new2' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.778); silhouette 0.143, stability 0.82
+- r0 [learner] **new_sense** `lest:new1`: the uses of 'lest:purpose' form two groups that a context feature tells apart (R1pos=PRON, accuracy 0.718); silhouette 0.125, stability 0.709
+- r0 [learner] **new_sense** `like:new1`: the uses of 'like:content_verb' form two groups that a context feature tells apart (R1pos=TO, accuracy 0.948); silhouette 0.272, stability 0.837
+- r0 [learner] **new_sense** `like:new2`: the uses of 'like:as' form two groups that a context feature tells apart (R2pos=DET+PUNCT, accuracy 0.75); silhouette 0.267, stability 0.866
+- r0 [learner] **new_sense** `like:new3`: the uses of 'like:new2' form two groups that a context feature tells apart (R2pos=DET+PUNCT, accuracy 0.781); silhouette 0.175, stability 0.726
+- r0 [learner] **merge** `like:new2->like:as`: too few uses to show they differ (centre similarity 0.323)
+- r0 [learner] **merge** `like:new3->like:as`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.364)
+- r0 [learner] **deactivate_sense** `like:new2`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `like:new3`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `likewise:new1`: the uses of 'likewise:similarity' form two groups that a context feature tells apart (self=RB, accuracy 0.88); silhouette 0.277, stability 1.0
+- r0 [learner] **new_sense** `likewise:new2`: the uses of 'likewise:new1' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.776); silhouette 0.248, stability 0.976
+- r0 [learner] **merge** `likewise:reply->likewise:manner`: too few uses to show they differ (centre similarity 0.36)
+- r0 [learner] **deactivate_sense** `likewise:reply`: only 0 of 106 uses fit it
+- r0 [learner] **new_sense** `little:new1`: the uses of 'little:small' form two groups that a context feature tells apart (obj=noun.person, accuracy 0.704); silhouette 0.173, stability 0.759
+- r0 [learner] **new_sense** `little:new2`: the uses of 'little:new1' form two groups that a context feature tells apart (obj=noun.artifact, accuracy 0.688); silhouette 0.123, stability 0.624
+- r0 [learner] **new_sense** `little:new3`: the uses of 'little:new2' form two groups that a context feature tells apart (R1pos=PROPN, accuracy 0.882); silhouette 0.154, stability 0.939
+- r0 [learner] **new_sense** `little:new4`: the uses of 'little:degree_adverb' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.776); silhouette 0.215, stability 0.821
+- r0 [learner] **merge** `little:new4->little:a_little`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.516)
+- r0 [learner] **deactivate_sense** `little:new4`: only 0 of 348 uses fit it
+- r0 [learner] **new_sense** `many:new1`: the uses of 'many:pronoun' form two groups that a context feature tells apart (first, accuracy 0.748); silhouette 0.112, stability 0.767
+- r0 [learner] **new_sense** `many:new2`: the uses of 'many:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.748); silhouette 0.163, stability 0.653
+- r0 [learner] **new_sense** `many:new3`: the uses of 'many:many_a' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.721); silhouette 0.191, stability 0.733
+- r0 [learner] **new_sense** `many:new4`: the uses of 'many:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.784); silhouette 0.162, stability 0.621
+- r0 [learner] **new_sense** `many:new5`: the uses of 'many:new3' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.801); silhouette 0.184, stability 0.586
+- r0 [learner] **new_sense** `many:new6`: the uses of 'many:new1' form two groups that a context feature tells apart (first, accuracy 0.946); silhouette 0.219, stability 0.931
+- r0 [learner] **new_sense** `many:new7`: the uses of 'many:new3' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.838); silhouette 0.153, stability 0.656
+- r0 [learner] **new_sense** `many:new8`: the uses of 'many:new5' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.898); silhouette 0.206, stability 0.806
+- r0 [learner] **merge** `many:new6->many:pronoun`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.254)
+- r0 [learner] **merge** `many:new3->many:determiner`: too few uses to show they differ (centre similarity 0.411)
+- r0 [learner] **merge** `many:new8->many:new2`: no general context feature tells them apart (best obj=noun.cognition, 0.62) (centre similarity 0.323)
+- r0 [learner] **deactivate_sense** `many:new3`: only 0 of 342 uses fit it
+- r0 [learner] **deactivate_sense** `many:new6`: only 0 of 342 uses fit it
+- r0 [learner] **deactivate_sense** `many:new8`: only 0 of 342 uses fit it
+- r0 [learner] **new_sense** `me:new1`: the uses of 'me:object' form two groups that a context feature tells apart (govpos=VERB_base, accuracy 0.749); silhouette 0.181, stability 0.917
+- r0 [learner] **new_sense** `meanwhile:new1`: the uses of 'meanwhile:contrast' form two groups that a context feature tells apart (first, accuracy 1.0); silhouette 0.326, stability 0.831
+- r0 [learner] **new_sense** `meanwhile:new2`: the uses of 'meanwhile:new1' form two groups that a context feature tells apart (R2pos=PUNCT+PROPN, accuracy 0.824); silhouette 0.303, stability 0.932
+- r0 [learner] **new_sense** `might:new1`: the uses of 'might:noun' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.725); silhouette 0.172, stability 0.953
+- r0 [learner] **new_sense** `might:new2`: the uses of 'might:noun' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.923); silhouette 0.224, stability 0.619
+- r0 [learner] **new_sense** `million:new1`: the uses of 'million:large_indefinite' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.71); silhouette 0.226, stability 0.964
+- r0 [learner] **new_sense** `million:new2`: the uses of 'million:new1' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.895); silhouette 0.293, stability 0.843
+- r0 [learner] **new_sense** `million:new3`: the uses of 'million:new2' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.903); silhouette 0.564, stability 1.0
+- r0 [learner] **new_sense** `million:new4`: the uses of 'million:new1' form two groups that a context feature tells apart (obj=noun.communication, accuracy 0.804); silhouette 0.183, stability 0.589
+- r0 [learner] **new_sense** `million:new5`: the uses of 'million:new1' form two groups that a context feature tells apart (obj=noun.quantity, accuracy 0.725); silhouette 0.173, stability 0.834
+- r0 [learner] **new_sense** `million:new6`: the uses of 'million:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.796); silhouette 0.122, stability 0.659
+- r0 [learner] **merge** `million:new3->million:cardinal`: no general context feature tells them apart (best R2pos=PUNCT+PROPN, 0.56) (centre similarity 0.266)
+- r0 [learner] **deactivate_sense** `million:new3`: only 0 of 315 uses fit it
+- r0 [learner] **new_sense** `mine:new1`: the uses of 'mine:excavation' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.752); silhouette 0.18, stability 0.681
+- r0 [learner] **new_sense** `mine:new2`: the uses of 'mine:possessor' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.829); silhouette 0.213, stability 0.82
+- r0 [learner] **new_sense** `mine:new3`: the uses of 'mine:new1' form two groups that a context feature tells apart (self=NNP, accuracy 0.873); silhouette 0.298, stability 0.636
+- r0 [learner] **new_sense** `mine:new4`: the uses of 'mine:new1' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.821); silhouette 0.245, stability 0.7
+- r0 [learner] **new_sense** `mine:new5`: the uses of 'mine:of_mine' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.821); silhouette 0.285, stability 0.653
+- r0 [learner] **merge** `mine:new4->mine:new1`: centres almost the same (centre similarity 0.882)
+- r0 [learner] **merge** `mine:new1->mine:excavation`: centres almost the same (centre similarity 0.886)
+- r0 [learner] **merge** `mine:new3->mine:excavation`: centres almost the same (centre similarity 0.879)
+- r0 [learner] **merge** `mine:verb->mine:excavation`: too few uses to show they differ (centre similarity 0.613)
+- r0 [learner] **merge** `mine:new5->mine:new2`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.378)
+- r0 [learner] **deactivate_sense** `mine:verb`: only 0 of 314 uses fit it
+- r0 [learner] **deactivate_sense** `mine:new1`: only 0 of 314 uses fit it
+- r0 [learner] **deactivate_sense** `mine:new3`: only 0 of 314 uses fit it
+- r0 [learner] **deactivate_sense** `mine:new4`: only 0 of 314 uses fit it
+- r0 [learner] **deactivate_sense** `mine:new5`: only 0 of 314 uses fit it
 - r0 [learner] **merge** `minus:subtraction->minus:without`: too few uses to show they differ (centre similarity 0.245)
 - r0 [learner] **deactivate_sense** `minus:subtraction`: only 0 of 24 uses fit it
-- r0 [learner] **new_sense** `more:new1`: the uses of 'more:pronoun' form two groups that a context feature tells apart (R2pos=ADP+NUM, accuracy 0.794); silhouette 0.185, stability 0.833
-- r0 [learner] **merge** `more:new1->more:pronoun`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.36)
-- r0 [learner] **deactivate_sense** `more:new1`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `moreover:new1`: the uses of 'moreover:addition' form two groups that a context feature tells apart (capitalized, accuracy 0.93); silhouette 0.479, stability 1.0
-- r0 [learner] **new_sense** `moreover:new2`: the uses of 'moreover:addition' form two groups that a context feature tells apart (first, accuracy 0.96); silhouette 0.389, stability 0.906
-- r0 [learner] **new_sense** `most:new1`: the uses of 'most:intensifier' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.758); silhouette 0.148, stability 0.59
-- r0 [learner] **merge** `most:new1->most:superlative_adverb`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.373)
-- r0 [learner] **deactivate_sense** `most:new1`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `must:new1`: the uses of 'must:deduction' form two groups that a context feature tells apart (R2pos=VERB_base+VERB_pp, accuracy 0.731); silhouette 0.159, stability 0.571
-- r0 [learner] **new_sense** `must:new2`: the uses of 'must:deduction' form two groups that a context feature tells apart (R2pos=VERB_base+VERB_pp, accuracy 0.728); silhouette 0.173, stability 0.793
-- r0 [learner] **merge** `must:noun->must:recommendation`: too few uses to show they differ (centre similarity 0.173)
-- r0 [learner] **merge** `must:new1->must:recommendation`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.052)
-- r0 [learner] **deactivate_sense** `must:noun`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `must:new1`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `my:new1`: the uses of 'my:vocative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.781); silhouette 0.196, stability 0.867
-- r0 [learner] **new_sense** `my:new2`: the uses of 'my:possessor' form two groups that a context feature tells apart (obj=noun.person, accuracy 0.912); silhouette 0.166, stability 0.878
-- r0 [learner] **new_sense** `my:new3`: the uses of 'my:new2' form two groups that a context feature tells apart (Rclause, accuracy 0.739); silhouette 0.116, stability 0.626
-- r0 [learner] **new_sense** `my:new4`: the uses of 'my:possessor' form two groups that a context feature tells apart (obj=noun.person, accuracy 0.919); silhouette 0.166, stability 0.619
-- r0 [learner] **merge** `my:new3->my:agent`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.414)
-- r0 [learner] **merge** `my:new2->my:possessor`: no general context feature tells them apart (best L1pos=PUNCT, 0.57) (centre similarity 0.262)
-- r0 [learner] **deactivate_sense** `my:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `my:new3`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `nearly:new1`: the uses of 'nearly:not_nearly' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.861); silhouette 0.181, stability 0.967
-- r0 [learner] **new_sense** `nearly:new2`: the uses of 'nearly:approximator' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.859); silhouette 0.203, stability 0.842
-- r0 [learner] **new_sense** `nearly:new3`: the uses of 'nearly:approximator' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.884); silhouette 0.212, stability 0.574
-- r0 [learner] **new_sense** `nearly:new4`: the uses of 'nearly:approximator' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.776); silhouette 0.204, stability 0.977
-- r0 [learner] **new_sense** `nearly:new5`: the uses of 'nearly:new4' form two groups that a context feature tells apart (R1pos=ADJ, accuracy 0.795); silhouette 0.17, stability 0.602
-- r0 [learner] **merge** `nearly:new4->nearly:approximator`: too few uses to show they differ (centre similarity 0.281)
-- r0 [learner] **deactivate_sense** `nearly:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `neither:new1`: the uses of 'neither:also_negative' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.711); silhouette 0.181, stability 0.87
-- r0 [learner] **new_sense** `neither:new2`: the uses of 'neither:also_negative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.719); silhouette 0.251, stability 0.766
-- r0 [learner] **new_sense** `never:new1`: the uses of 'never:never' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.691); silhouette 0.118, stability 0.598
-- r0 [learner] **new_sense** `nevertheless:new1`: the uses of 'nevertheless:concession' form two groups that a context feature tells apart (last, accuracy 0.821); silhouette 0.352, stability 0.934
-- r0 [learner] **new_sense** `nevertheless:new2`: the uses of 'nevertheless:concession' form two groups that a context feature tells apart (first, accuracy 0.987); silhouette 0.381, stability 0.976
-- r0 [learner] **new_sense** `next to:new1`: the uses of 'next to:locus' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.785); silhouette 0.264, stability 0.969
-- r0 [learner] **new_sense** `nine:new1`: the uses of 'nine:cardinal' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.964); silhouette 0.312, stability 1.0
-- r0 [learner] **new_sense** `nine:new2`: the uses of 'nine:pronoun' form two groups that a context feature tells apart (Rclause, accuracy 0.719); silhouette 0.183, stability 0.659
-- r0 [learner] **new_sense** `nine:new3`: the uses of 'nine:new2' form two groups that a context feature tells apart (Rclause, accuracy 0.79); silhouette 0.262, stability 0.957
-- r0 [learner] **new_sense** `nine:new4`: the uses of 'nine:new2' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.838); silhouette 0.25, stability 0.964
-- r0 [learner] **new_sense** `nine:new5`: the uses of 'nine:new1' form two groups that a context feature tells apart (Rclause, accuracy 0.822); silhouette 0.187, stability 0.894
-- r0 [learner] **new_sense** `nine:new6`: the uses of 'nine:new4' form two groups that a context feature tells apart (R2pos=NOUN+ADJ, accuracy 0.781); silhouette 0.238, stability 0.554
-- r0 [learner] **merge** `no:number_abbreviation->no:noun_refusal`: too few uses to show they differ (centre similarity 0.312)
-- r0 [learner] **deactivate_sense** `no:number_abbreviation`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `none:new1`: the uses of 'none:negative' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.91); silhouette 0.15, stability 0.75
-- r0 [learner] **new_sense** `none:new2`: the uses of 'none:degree' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.8); silhouette 0.125, stability 0.595
-- r0 [learner] **new_sense** `none:new3`: the uses of 'none:new2' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.799); silhouette 0.129, stability 0.848
-- r0 [learner] **new_sense** `none:new4`: the uses of 'none:negative' form two groups that a context feature tells apart (last, accuracy 0.777); silhouette 0.18, stability 0.836
-- r0 [learner] **new_sense** `none:new5`: the uses of 'none:new3' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.708); silhouette 0.143, stability 0.879
-- r0 [learner] **merge** `none:new1->none:degree`: too few uses to show they differ (centre similarity 0.129)
-- r0 [learner] **deactivate_sense** `none:new1`: only 0 of 300 uses fit it
+- r0 [learner] **new_sense** `more:new1`: the uses of 'more:pronoun' form two groups that a context feature tells apart (R2pos=ADP+NUM, accuracy 0.819); silhouette 0.2, stability 0.833
+- r0 [learner] **new_sense** `more:new2`: the uses of 'more:again' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.904); silhouette 0.189, stability 0.631
+- r0 [learner] **new_sense** `more:new3`: the uses of 'more:new2' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.711); silhouette 0.151, stability 0.698
+- r0 [learner] **new_sense** `more:new4`: the uses of 'more:new3' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.895); silhouette 0.17, stability 0.622
+- r0 [learner] **new_sense** `more:new5`: the uses of 'more:new2' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.917); silhouette 0.231, stability 0.747
+- r0 [learner] **merge** `more:verbal_comparative->more:pronoun`: too few uses to show they differ (centre similarity 0.458)
+- r0 [learner] **merge** `more:new3->more:periphrastic`: too few uses to show they differ (centre similarity 0.345)
+- r0 [learner] **merge** `more:new4->more:pronoun`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.11)
+- r0 [learner] **deactivate_sense** `more:verbal_comparative`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `more:new3`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `more:new4`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `moreover:new1`: the uses of 'moreover:addition' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.931); silhouette 0.481, stability 1.0
+- r0 [learner] **new_sense** `moreover:new2`: the uses of 'moreover:addition' form two groups that a context feature tells apart (first, accuracy 0.96); silhouette 0.39, stability 0.906
+- r0 [learner] **new_sense** `most:new1`: the uses of 'most:intensifier' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.845); silhouette 0.135, stability 0.622
+- r0 [learner] **new_sense** `most:new2`: the uses of 'most:majority' form two groups that a context feature tells apart (first, accuracy 0.978); silhouette 0.167, stability 0.795
+- r0 [learner] **new_sense** `most:new3`: the uses of 'most:partitive' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.682); silhouette 0.198, stability 0.56
+- r0 [learner] **merge** `most:new1->most:superlative_adverb`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.382)
+- r0 [learner] **deactivate_sense** `most:new1`: only 0 of 330 uses fit it
+- r0 [learner] **new_sense** `much:new1`: the uses of 'much:comparative_intensifier' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.683); silhouette 0.154, stability 0.624
+- r0 [learner] **new_sense** `much:new2`: the uses of 'much:new1' form two groups that a context feature tells apart (L1pos=ADV, accuracy 0.761); silhouette 0.157, stability 0.769
+- r0 [learner] **new_sense** `much:new3`: the uses of 'much:determiner' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.75); silhouette 0.151, stability 0.679
+- r0 [learner] **new_sense** `much:new4`: the uses of 'much:new2' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.703); silhouette 0.131, stability 0.577
+- r0 [learner] **new_sense** `much:new5`: the uses of 'much:new3' form two groups that a context feature tells apart (R2pos=ADP+NUM, accuracy 0.967); silhouette 0.182, stability 0.642
+- r0 [learner] **merge** `much:approximately->much:comparative_intensifier`: too few uses to show they differ (centre similarity 0.491)
+- r0 [learner] **merge** `much:new2->much:verbal_degree`: no general context feature tells them apart (best L1pos=VERB_base, 0.61) (centre similarity 0.049)
+- r0 [learner] **deactivate_sense** `much:approximately`: only 0 of 355 uses fit it
+- r0 [learner] **deactivate_sense** `much:new2`: only 0 of 355 uses fit it
+- r0 [learner] **new_sense** `must:new1`: the uses of 'must:deduction' form two groups that a context feature tells apart (R2pos=VERB_base+VERB_pp, accuracy 0.721); silhouette 0.191, stability 0.899
+- r0 [learner] **new_sense** `must:new2`: the uses of 'must:new1' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.8); silhouette 0.105, stability 0.69
+- r0 [learner] **merge** `must:new2->must:recommendation`: no general context feature tells them apart (best L1pos=VERB_past, 0.56) (centre similarity 0.242)
+- r0 [learner] **merge** `must:noun->must:recommendation`: too few uses to show they differ (centre similarity 0.159)
+- r0 [learner] **deactivate_sense** `must:noun`: only 0 of 346 uses fit it
+- r0 [learner] **deactivate_sense** `must:new2`: only 0 of 346 uses fit it
+- r0 [learner] **new_sense** `my:new1`: the uses of 'my:vocative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.749); silhouette 0.173, stability 0.888
+- r0 [learner] **new_sense** `my:new2`: the uses of 'my:possessor' form two groups that a context feature tells apart (obj=noun.person, accuracy 0.94); silhouette 0.162, stability 0.777
+- r0 [learner] **new_sense** `my:new3`: the uses of 'my:possessor' form two groups that a context feature tells apart (obj=noun.person, accuracy 0.769); silhouette 0.163, stability 0.854
+- r0 [learner] **new_sense** `my:new4`: the uses of 'my:new3' form two groups that a context feature tells apart (obj=noun.person, accuracy 0.864); silhouette 0.156, stability 0.653
+- r0 [learner] **merge** `my:new4->my:possessor`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.436)
+- r0 [learner] **merge** `my:exclamation->my:vocative`: too few uses to show they differ (centre similarity 0.34)
+- r0 [learner] **deactivate_sense** `my:exclamation`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `my:new4`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `near:new1`: the uses of 'near:locus' form two groups that a context feature tells apart (R1pos=PROPN, accuracy 0.69); silhouette 0.155, stability 0.655
+- r0 [learner] **new_sense** `nearly:new1`: the uses of 'nearly:not_nearly' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.865); silhouette 0.183, stability 0.975
+- r0 [learner] **new_sense** `nearly:new2`: the uses of 'nearly:approximator' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.867); silhouette 0.201, stability 0.983
+- r0 [learner] **new_sense** `nearly:new3`: the uses of 'nearly:not_nearly' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.759); silhouette 0.134, stability 0.551
+- r0 [learner] **new_sense** `nearly:new4`: the uses of 'nearly:approximator' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.821); silhouette 0.206, stability 0.83
+- r0 [learner] **new_sense** `never:new1`: the uses of 'never:emphatic_negative' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.777); silhouette 0.178, stability 0.985
+- r0 [learner] **new_sense** `nevertheless:new1`: the uses of 'nevertheless:concession' form two groups that a context feature tells apart (last, accuracy 0.823); silhouette 0.357, stability 1.0
+- r0 [learner] **new_sense** `nevertheless:new2`: the uses of 'nevertheless:concession' form two groups that a context feature tells apart (first, accuracy 0.987); silhouette 0.382, stability 1.0
+- r0 [learner] **new_sense** `next to:new1`: the uses of 'next to:locus' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.769); silhouette 0.259, stability 0.97
+- r0 [learner] **new_sense** `nine:new1`: the uses of 'nine:pronoun' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.721); silhouette 0.2, stability 0.737
+- r0 [learner] **new_sense** `nine:new2`: the uses of 'nine:new1' form two groups that a context feature tells apart (Rclause, accuracy 0.779); silhouette 0.259, stability 0.98
+- r0 [learner] **new_sense** `nine:new3`: the uses of 'nine:new1' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.85); silhouette 0.264, stability 0.967
+- r0 [learner] **new_sense** `nine:new4`: the uses of 'nine:cardinal' form two groups that a context feature tells apart (Rclause, accuracy 0.819); silhouette 0.2, stability 0.667
+- r0 [learner] **new_sense** `nine:new5`: the uses of 'nine:new4' form two groups that a context feature tells apart (Rclause, accuracy 0.792); silhouette 0.239, stability 0.714
+- r0 [learner] **new_sense** `no:new1`: the uses of 'no:answer' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.869); silhouette 0.254, stability 0.616
+- r0 [learner] **merge** `no:number_abbreviation->no:noun_refusal`: too few uses to show they differ (centre similarity 0.314)
+- r0 [learner] **deactivate_sense** `no:number_abbreviation`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `none:new1`: the uses of 'none:degree' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.754); silhouette 0.121, stability 0.823
+- r0 [learner] **new_sense** `none:new2`: the uses of 'none:new1' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.774); silhouette 0.135, stability 0.898
+- r0 [learner] **new_sense** `none:new3`: the uses of 'none:negative' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.967); silhouette 0.16, stability 0.924
+- r0 [learner] **new_sense** `none:new4`: the uses of 'none:new2' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.83); silhouette 0.152, stability 0.692
+- r0 [learner] **merge** `none:degree->none:negative`: too few uses to show they differ (centre similarity 0.123)
+- r0 [learner] **deactivate_sense** `none:degree`: only 0 of 309 uses fit it
 - r0 [learner] **new_sense** `nonetheless:new1`: the uses of 'nonetheless:concession' form two groups that a context feature tells apart (first, accuracy 1.0); silhouette 0.528, stability 1.0
-- r0 [learner] **new_sense** `nor:new1`: the uses of 'nor:correlative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.92); silhouette 0.167, stability 0.92
-- r0 [learner] **new_sense** `nor:new2`: the uses of 'nor:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.696); silhouette 0.18, stability 0.872
-- r0 [learner] **new_sense** `nor:new3`: the uses of 'nor:new1' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.682); silhouette 0.161, stability 0.959
-- r0 [learner] **new_sense** `nor:new4`: the uses of 'nor:negative_addition' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.888); silhouette 0.249, stability 0.963
-- r0 [learner] **new_sense** `nor:new5`: the uses of 'nor:new4' form two groups that a context feature tells apart (first, accuracy 0.76); silhouette 0.256, stability 0.837
-- r0 [learner] **new_sense** `not:new1`: the uses of 'not:clausal' form two groups that a context feature tells apart (gov=verb.social, accuracy 0.696); silhouette 0.238, stability 1.0
-- r0 [learner] **new_sense** `now:new1`: the uses of 'now:present' form two groups that a context feature tells apart (last, accuracy 0.787); silhouette 0.159, stability 0.824
-- r0 [learner] **new_sense** `now:new2`: the uses of 'now:present' form two groups that a context feature tells apart (last, accuracy 0.87); silhouette 0.171, stability 0.579
-- r0 [learner] **new_sense** `now:new3`: the uses of 'now:discourse' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.798); silhouette 0.176, stability 0.687
-- r0 [learner] **new_sense** `now:new4`: the uses of 'now:discourse' form two groups that a context feature tells apart (objpos=PRON, accuracy 0.727); silhouette 0.208, stability 0.768
-- r0 [learner] **new_sense** `now:new5`: the uses of 'now:new3' form two groups that a context feature tells apart (capitalized, accuracy 0.844); silhouette 0.181, stability 0.575
-- r0 [learner] **new_sense** `now:new6`: the uses of 'now:new1' form two groups that a context feature tells apart (R1pos=VERB_pres, accuracy 0.692); silhouette 0.141, stability 0.593
-- r0 [learner] **new_sense** `now:new7`: the uses of 'now:new3' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.706); silhouette 0.319, stability 0.931
-- r0 [learner] **merge** `now:now_and_then->now:present`: too few uses to show they differ (centre similarity 0.189)
-- r0 [learner] **deactivate_sense** `now:now_and_then`: only 0 of 300 uses fit it
-- r0 [learner] **merge** `of:deprivation->of:cause`: too few uses to show they differ (centre similarity 0.446)
-- r0 [learner] **merge** `of:hedge->of:quantity`: too few uses to show they differ (centre similarity 0.382)
-- r0 [learner] **merge** `of:reference_point->of:social_relation`: too few uses to show they differ (centre similarity 0.224)
-- r0 [learner] **merge** `of:social_relation->of:possessor`: too few uses to show they differ (centre similarity 0.452)
-- r0 [learner] **deactivate_sense** `of:deprivation`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `of:social_relation`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `of:reference_point`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `of:hedge`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `off:new1`: the uses of 'off:away_from_surface' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.702); silhouette 0.189, stability 0.695
-- r0 [learner] **new_sense** `off:new2`: the uses of 'off:new1' form two groups that a context feature tells apart (gov=verb.contact, accuracy 0.693); silhouette 0.177, stability 0.693
-- r0 [learner] **new_sense** `off:new3`: the uses of 'off:new1' form two groups that a context feature tells apart (gov=verb.contact, accuracy 0.821); silhouette 0.188, stability 0.611
-- r0 [learner] **new_sense** `off:new4`: the uses of 'off:new2' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.935); silhouette 0.165, stability 0.645
-- r0 [learner] **merge** `off:away_from_activity->off:adverb_not_working`: too few uses to show they differ (centre similarity 0.46)
-- r0 [learner] **merge** `off:new3->off:particle`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.224)
-- r0 [learner] **merge** `off:content_use->off:adverb_distance`: too few uses to show they differ (centre similarity 0.212)
-- r0 [learner] **deactivate_sense** `off:away_from_activity`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `off:content_use`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `off:new3`: only 0 of 300 uses fit it
-- r0 [learner] **merge** `on:adverb_state->on:attach_activate`: too few uses to show they differ (centre similarity 0.455)
-- r0 [learner] **merge** `on:basis->on:theme`: too few uses to show they differ (centre similarity 0.309)
-- r0 [learner] **merge** `on:membership->on:surface`: too few uses to show they differ (centre similarity 0.232)
-- r0 [learner] **merge** `on:activity_state->on:medium`: too few uses to show they differ (centre similarity 0.212)
-- r0 [learner] **deactivate_sense** `on:activity_state`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `on:basis`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `on:membership`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `on:adverb_state`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `once:new1`: the uses of 'once:frequency' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.832); silhouette 0.36, stability 1.0
-- r0 [learner] **new_sense** `once:new2`: the uses of 'once:at_once' form two groups that a context feature tells apart (last, accuracy 0.841); silhouette 0.255, stability 0.958
-- r0 [learner] **new_sense** `once:new3`: the uses of 'once:new1' form two groups that a context feature tells apart (R1pos=ADJ, accuracy 0.727); silhouette 0.213, stability 0.676
-- r0 [learner] **new_sense** `one another:new1`: the uses of 'one another:reciprocal' form two groups that a context feature tells apart (gov=verb.emotion, accuracy 0.71); silhouette 0.172, stability 0.726
-- r0 [learner] **new_sense** `one another:new2`: the uses of 'one another:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.768); silhouette 0.154, stability 0.589
-- r0 [learner] **new_sense** `only:new1`: the uses of 'only:restrictive' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.736); silhouette 0.105, stability 0.703
-- r0 [learner] **new_sense** `only:new2`: the uses of 'only:sole' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.758); silhouette 0.152, stability 0.711
-- r0 [learner] **new_sense** `only:new3`: the uses of 'only:new2' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.754); silhouette 0.166, stability 0.71
-- r0 [learner] **merge** `only:new2->only:sole`: too few uses to show they differ (centre similarity 0.6)
-- r0 [learner] **merge** `only:new3->only:sole`: too few uses to show they differ (centre similarity 0.659)
-- r0 [learner] **deactivate_sense** `only:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `only:new3`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `opposite:new1`: the uses of 'opposite:content_use' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.875); silhouette 0.217, stability 0.852
-- r0 [learner] **new_sense** `opposite:new2`: the uses of 'opposite:new1' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.857); silhouette 0.247, stability 1.0
-- r0 [learner] **merge** `opposite:costar->opposite:locus`: too few uses to show they differ (centre similarity 0.322)
-- r0 [learner] **merge** `opposite:new2->opposite:content_use`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.074)
-- r0 [learner] **deactivate_sense** `opposite:costar`: only 0 of 113 uses fit it
-- r0 [learner] **deactivate_sense** `opposite:new2`: only 0 of 113 uses fit it
-- r0 [learner] **new_sense** `or:new1`: the uses of 'or:reformulation' form two groups that a context feature tells apart (R2pos=NUM+NOUN, accuracy 0.905); silhouette 0.33, stability 0.969
-- r0 [learner] **new_sense** `or:new2`: the uses of 'or:approximator' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.76); silhouette 0.167, stability 0.567
-- r0 [learner] **new_sense** `other:new1`: the uses of 'other:different' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.709); silhouette 0.122, stability 0.826
-- r0 [learner] **new_sense** `other:new2`: the uses of 'other:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.69); silhouette 0.118, stability 0.658
-- r0 [learner] **new_sense** `other:new3`: the uses of 'other:new1' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.842); silhouette 0.177, stability 0.987
-- r0 [learner] **new_sense** `other:new4`: the uses of 'other:new3' form two groups that a context feature tells apart (first, accuracy 0.868); silhouette 0.195, stability 0.906
-- r0 [learner] **merge** `other:alternate->other:recent_past`: too few uses to show they differ (centre similarity 0.473)
+- r0 [learner] **new_sense** `nor:new1`: the uses of 'nor:correlative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.924); silhouette 0.167, stability 0.922
+- r0 [learner] **new_sense** `nor:new2`: the uses of 'nor:negative_addition' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.865); silhouette 0.229, stability 0.662
+- r0 [learner] **new_sense** `nor:new3`: the uses of 'nor:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.711); silhouette 0.18, stability 0.861
+- r0 [learner] **new_sense** `nor:new4`: the uses of 'nor:new1' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.689); silhouette 0.172, stability 0.864
+- r0 [learner] **new_sense** `nor:new5`: the uses of 'nor:new2' form two groups that a context feature tells apart (first, accuracy 0.826); silhouette 0.255, stability 0.942
+- r0 [learner] **new_sense** `not:new1`: the uses of 'not:clausal' form two groups that a context feature tells apart (gov=verb.social, accuracy 0.736); silhouette 0.255, stability 1.0
+- r0 [learner] **new_sense** `not:new2`: the uses of 'not:constituent' form two groups that a context feature tells apart (govpos=VERB_pres, accuracy 0.692); silhouette 0.123, stability 0.793
+- r0 [learner] **new_sense** `not:new3`: the uses of 'not:new2' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.701); silhouette 0.146, stability 0.949
+- r0 [learner] **new_sense** `now:new1`: the uses of 'now:present' form two groups that a context feature tells apart (last, accuracy 0.825); silhouette 0.164, stability 0.87
+- r0 [learner] **new_sense** `now:new2`: the uses of 'now:present' form two groups that a context feature tells apart (last, accuracy 0.882); silhouette 0.164, stability 0.716
+- r0 [learner] **new_sense** `now:new3`: the uses of 'now:discourse' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.8); silhouette 0.162, stability 0.722
+- r0 [learner] **new_sense** `now:new4`: the uses of 'now:new3' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.757); silhouette 0.158, stability 0.684
+- r0 [learner] **new_sense** `now:new5`: the uses of 'now:new4' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.909); silhouette 0.232, stability 0.827
+- r0 [learner] **merge** `now:now_and_then->now:present`: too few uses to show they differ (centre similarity 0.192)
+- r0 [learner] **deactivate_sense** `now:now_and_then`: only 0 of 360 uses fit it
+- r0 [learner] **merge** `of:social_relation->of:possessor`: too few uses to show they differ (centre similarity 0.457)
+- r0 [learner] **merge** `of:deprivation->of:cause`: too few uses to show they differ (centre similarity 0.444)
+- r0 [learner] **merge** `of:hedge->of:quantity`: too few uses to show they differ (centre similarity 0.374)
+- r0 [learner] **deactivate_sense** `of:deprivation`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `of:social_relation`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `of:hedge`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `off:new1`: the uses of 'off:away_from_surface' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.735); silhouette 0.192, stability 0.693
+- r0 [learner] **new_sense** `off:new2`: the uses of 'off:new1' form two groups that a context feature tells apart (gov=verb.contact, accuracy 0.702); silhouette 0.175, stability 0.734
+- r0 [learner] **new_sense** `off:new3`: the uses of 'off:new1' form two groups that a context feature tells apart (gov=verb.contact, accuracy 0.819); silhouette 0.17, stability 0.68
+- r0 [learner] **new_sense** `off:new4`: the uses of 'off:new2' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.893); silhouette 0.176, stability 0.793
+- r0 [learner] **merge** `off:content_use->off:away_from_activity`: too few uses to show they differ (centre similarity 0.24)
+- r0 [learner] **merge** `off:new3->off:particle`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.207)
+- r0 [learner] **deactivate_sense** `off:content_use`: only 0 of 325 uses fit it
+- r0 [learner] **deactivate_sense** `off:new3`: only 0 of 325 uses fit it
+- r0 [learner] **merge** `on:adverb_state->on:attach_activate`: too few uses to show they differ (centre similarity 0.45)
+- r0 [learner] **merge** `on:basis->on:theme`: too few uses to show they differ (centre similarity 0.317)
+- r0 [learner] **merge** `on:activity_state->on:transport`: too few uses to show they differ (centre similarity 0.207)
+- r0 [learner] **deactivate_sense** `on:activity_state`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `on:basis`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `on:adverb_state`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `once:new1`: the uses of 'once:frequency' form two groups that a context feature tells apart (R1pos=ADV, accuracy 0.825); silhouette 0.355, stability 1.0
+- r0 [learner] **new_sense** `once:new2`: the uses of 'once:at_once' form two groups that a context feature tells apart (last, accuracy 0.848); silhouette 0.259, stability 0.902
+- r0 [learner] **new_sense** `once:new3`: the uses of 'once:frequency' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.857); silhouette 0.125, stability 0.62
+- r0 [learner] **new_sense** `one:new1`: the uses of 'one:partitive' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.706); silhouette 0.165, stability 0.913
+- r0 [learner] **new_sense** `one:new2`: the uses of 'one:substitute' form two groups that a context feature tells apart (govpos=ADJ, accuracy 0.752); silhouette 0.126, stability 0.555
+- r0 [learner] **new_sense** `one:new3`: the uses of 'one:new2' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.857); silhouette 0.171, stability 0.578
+- r0 [learner] **new_sense** `one:new4`: the uses of 'one:new2' form two groups that a context feature tells apart (last, accuracy 0.799); silhouette 0.15, stability 0.61
+- r0 [learner] **new_sense** `one:new5`: the uses of 'one:indefinite' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.897); silhouette 0.292, stability 0.749
+- r0 [learner] **merge** `one:new2->one:generic`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.224)
+- r0 [learner] **deactivate_sense** `one:new2`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `one another:new1`: the uses of 'one another:reciprocal' form two groups that a context feature tells apart (gov=verb.emotion, accuracy 0.712); silhouette 0.181, stability 0.869
+- r0 [learner] **new_sense** `only:new1`: the uses of 'only:restrictive' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.711); silhouette 0.107, stability 0.739
+- r0 [learner] **new_sense** `only:new2`: the uses of 'only:sole' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.71); silhouette 0.132, stability 0.599
+- r0 [learner] **new_sense** `only:new3`: the uses of 'only:if_only' form two groups that a context feature tells apart (L1pos=MODAL, accuracy 0.769); silhouette 0.173, stability 0.677
+- r0 [learner] **merge** `only:new2->only:sole`: too few uses to show they differ (centre similarity 0.674)
+- r0 [learner] **deactivate_sense** `only:new2`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `opposite:new1`: the uses of 'opposite:content_use' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.871); silhouette 0.214, stability 0.667
+- r0 [learner] **new_sense** `opposite:new2`: the uses of 'opposite:new1' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.841); silhouette 0.247, stability 0.843
+- r0 [learner] **merge** `opposite:costar->opposite:locus`: too few uses to show they differ (centre similarity 0.33)
+- r0 [learner] **merge** `opposite:new2->opposite:content_use`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.087)
+- r0 [learner] **deactivate_sense** `opposite:costar`: only 0 of 116 uses fit it
+- r0 [learner] **deactivate_sense** `opposite:new2`: only 0 of 116 uses fit it
+- r0 [learner] **new_sense** `or:new1`: the uses of 'or:reformulation' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.923); silhouette 0.354, stability 1.0
+- r0 [learner] **new_sense** `other:new1`: the uses of 'other:different' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.768); silhouette 0.13, stability 0.838
+- r0 [learner] **new_sense** `other:new2`: the uses of 'other:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.698); silhouette 0.117, stability 0.631
+- r0 [learner] **new_sense** `other:new3`: the uses of 'other:pronoun' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.83); silhouette 0.214, stability 0.887
+- r0 [learner] **new_sense** `other:new4`: the uses of 'other:or_other' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.808); silhouette 0.244, stability 0.829
+- r0 [learner] **new_sense** `other:new5`: the uses of 'other:new1' form two groups that a context feature tells apart (first, accuracy 0.9); silhouette 0.153, stability 0.578
+- r0 [learner] **merge** `other:new3->other:recent_past`: too few uses to show they differ (centre similarity 0.297)
+- r0 [learner] **merge** `other:alternate->other:recent_past`: too few uses to show they differ (centre similarity 0.472)
 - r0 [learner] **merge** `other:recent_past->other:the_remaining`: too few uses to show they differ (centre similarity 0.261)
-- r0 [learner] **merge** `other:new3->other:new2`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.26)
-- r0 [learner] **merge** `other:or_other->other:pronoun`: too few uses to show they differ (centre similarity 0.193)
-- r0 [learner] **deactivate_sense** `other:alternate`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `other:recent_past`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `other:or_other`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `other:new3`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `others:new1`: the uses of 'others:contrastive' form two groups that a context feature tells apart (first, accuracy 0.8); silhouette 0.153, stability 0.733
-- r0 [learner] **new_sense** `others:new2`: the uses of 'others:new1' form two groups that a context feature tells apart (first, accuracy 0.793); silhouette 0.232, stability 0.835
-- r0 [learner] **new_sense** `otherwise:new1`: the uses of 'otherwise:condition' form two groups that a context feature tells apart (first, accuracy 1.0); silhouette 0.324, stability 1.0
-- r0 [learner] **new_sense** `otherwise:new2`: the uses of 'otherwise:exception' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.707); silhouette 0.216, stability 0.927
-- r0 [learner] **new_sense** `ought:new1`: the uses of 'ought:obligation' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.737); silhouette 0.124, stability 0.618
-- r0 [learner] **new_sense** `ought:new2`: the uses of 'ought:new1' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.736); silhouette 0.206, stability 0.846
-- r0 [learner] **new_sense** `ought:new3`: the uses of 'ought:new2' form two groups that a context feature tells apart (R1pos=TO, accuracy 0.705); silhouette 0.19, stability 0.713
-- r0 [learner] **new_sense** `our:new1`: the uses of 'our:inclusive_generic' form two groups that a context feature tells apart (R1pos=PROPN, accuracy 0.704); silhouette 0.218, stability 0.98
-- r0 [learner] **new_sense** `our:new2`: the uses of 'our:new1' form two groups that a context feature tells apart (objpos=PROPN, accuracy 0.715); silhouette 0.155, stability 0.84
-- r0 [learner] **new_sense** `our:new3`: the uses of 'our:new2' form two groups that a context feature tells apart (R1pos=PROPN, accuracy 0.814); silhouette 0.16, stability 0.967
-- r0 [learner] **new_sense** `ours:new1`: the uses of 'ours:possessor' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.9); silhouette 0.24, stability 0.782
-- r0 [learner] **new_sense** `out:new1`: the uses of 'out:adverb_absent' form two groups that a context feature tells apart (gov=verb.motion, accuracy 0.824); silhouette 0.142, stability 0.551
-- r0 [learner] **new_sense** `out:new2`: the uses of 'out:particle_emergence' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.937); silhouette 0.212, stability 0.847
-- r0 [learner] **new_sense** `out:new3`: the uses of 'out:particle_completion' form two groups that a context feature tells apart (gov=verb.contact, accuracy 0.736); silhouette 0.131, stability 0.708
-- r0 [learner] **new_sense** `out of:new1`: the uses of 'out of:source' form two groups that a context feature tells apart (gov=verb.motion, accuracy 0.708); silhouette 0.121, stability 0.606
-- r0 [learner] **new_sense** `out of:new2`: the uses of 'out of:source' form two groups that a context feature tells apart (R1pos=POSS, accuracy 0.721); silhouette 0.137, stability 0.681
-- r0 [learner] **new_sense** `outside:new1`: the uses of 'outside:time' form two groups that a context feature tells apart (obj=name, accuracy 0.752); silhouette 0.155, stability 0.783
-- r0 [learner] **new_sense** `outside:new2`: the uses of 'outside:content_use' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.846); silhouette 0.264, stability 0.858
-- r0 [learner] **merge** `over:occasion->over:medium`: too few uses to show they differ (centre similarity 0.49)
-- r0 [learner] **merge** `over:medium->over:across`: too few uses to show they differ (centre similarity 0.22)
-- r0 [learner] **merge** `over:content_use->over:adverb_again`: too few uses to show they differ (centre similarity 0.2)
-- r0 [learner] **deactivate_sense** `over:occasion`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `over:medium`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `over:content_use`: only 0 of 300 uses fit it
+- r0 [learner] **merge** `other:or_other->other:pronoun`: too few uses to show they differ (centre similarity 0.19)
+- r0 [learner] **deactivate_sense** `other:alternate`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `other:recent_past`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `other:or_other`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `other:new3`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `others:new1`: the uses of 'others:contrastive' form two groups that a context feature tells apart (first, accuracy 0.776); silhouette 0.162, stability 0.78
+- r0 [learner] **new_sense** `otherwise:new1`: the uses of 'otherwise:condition' form two groups that a context feature tells apart (first, accuracy 1.0); silhouette 0.331, stability 1.0
+- r0 [learner] **new_sense** `otherwise:new2`: the uses of 'otherwise:exception' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.7); silhouette 0.212, stability 0.906
+- r0 [learner] **new_sense** `ought:new1`: the uses of 'ought:expectation' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.741); silhouette 0.175, stability 0.902
+- r0 [learner] **new_sense** `ought:new2`: the uses of 'ought:new1' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.773); silhouette 0.201, stability 0.875
+- r0 [learner] **new_sense** `ought:new3`: the uses of 'ought:new2' form two groups that a context feature tells apart (R1pos=TO, accuracy 0.744); silhouette 0.192, stability 0.883
+- r0 [learner] **new_sense** `our:new1`: the uses of 'our:inclusive_generic' form two groups that a context feature tells apart (R1pos=PROPN, accuracy 0.715); silhouette 0.214, stability 1.0
+- r0 [learner] **new_sense** `our:new2`: the uses of 'our:new1' form two groups that a context feature tells apart (R1pos=PROPN, accuracy 0.7); silhouette 0.153, stability 0.68
+- r0 [learner] **new_sense** `our:new3`: the uses of 'our:new2' form two groups that a context feature tells apart (obj=name, accuracy 0.78); silhouette 0.178, stability 0.894
+- r0 [learner] **new_sense** `ours:new1`: the uses of 'ours:possessor' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.9); silhouette 0.239, stability 0.782
+- r0 [learner] **new_sense** `out:new1`: the uses of 'out:particle_ending' form two groups that a context feature tells apart (last, accuracy 0.742); silhouette 0.143, stability 0.78
+- r0 [learner] **new_sense** `out:new2`: the uses of 'out:particle_emergence' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.952); silhouette 0.227, stability 0.895
+- r0 [learner] **new_sense** `out of:new1`: the uses of 'out of:source' form two groups that a context feature tells apart (gov=verb.motion, accuracy 0.716); silhouette 0.14, stability 0.761
+- r0 [learner] **new_sense** `out of:new2`: the uses of 'out of:source' form two groups that a context feature tells apart (R1pos=POSS, accuracy 0.755); silhouette 0.144, stability 0.608
+- r0 [learner] **new_sense** `outside:new1`: the uses of 'outside:time' form two groups that a context feature tells apart (obj=name, accuracy 0.754); silhouette 0.169, stability 0.886
+- r0 [learner] **new_sense** `outside:new2`: the uses of 'outside:content_use' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.836); silhouette 0.267, stability 0.928
+- r0 [learner] **new_sense** `outside:new3`: the uses of 'outside:content_use' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.72); silhouette 0.159, stability 0.646
+- r0 [learner] **merge** `outside:new3->outside:content_use`: too few uses to show they differ (centre similarity 0.607)
+- r0 [learner] **deactivate_sense** `outside:new3`: only 0 of 309 uses fit it
+- r0 [learner] **merge** `over:occasion->over:medium`: too few uses to show they differ (centre similarity 0.487)
+- r0 [learner] **merge** `over:medium->over:across`: too few uses to show they differ (centre similarity 0.221)
+- r0 [learner] **merge** `over:content_use->over:adverb_again`: too few uses to show they differ (centre similarity 0.197)
+- r0 [learner] **deactivate_sense** `over:occasion`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `over:medium`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `over:content_use`: only 0 of 360 uses fit it
 - r0 [learner] **merge** `past:beyond_location->past:path_beyond`: too few uses to show they differ (centre similarity 0.788)
-- r0 [learner] **deactivate_sense** `past:beyond_location`: only 0 of 300 uses fit it
+- r0 [learner] **deactivate_sense** `past:beyond_location`: only 0 of 308 uses fit it
 - r0 [learner] **new_sense** `pending:new1`: the uses of 'pending:content_adjective' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.875); silhouette 0.223, stability 0.85
-- r0 [learner] **new_sense** `per:new1`: the uses of 'per:rate' form two groups that a context feature tells apart (obj=noun.possession, accuracy 0.939); silhouette 0.152, stability 0.782
-- r0 [learner] **new_sense** `per:new2`: the uses of 'per:new1' form two groups that a context feature tells apart (obj=noun.possession, accuracy 0.966); silhouette 0.146, stability 0.874
-- r0 [learner] **new_sense** `per:new3`: the uses of 'per:new2' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.706); silhouette 0.137, stability 0.647
-- r0 [learner] **new_sense** `per:new4`: the uses of 'per:according_to' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.985); silhouette 0.49, stability 0.647
-- r0 [learner] **new_sense** `per:new5`: the uses of 'per:new2' form two groups that a context feature tells apart (gov=noun.quantity, accuracy 0.74); silhouette 0.157, stability 0.594
-- r0 [learner] **new_sense** `per:new6`: the uses of 'per:according_to' form two groups that a context feature tells apart (R2pos=PROPN+NOUN, accuracy 0.923); silhouette 0.69, stability 1.0
-- r0 [learner] **new_sense** `perhaps:new1`: the uses of 'perhaps:suggestion' form two groups that a context feature tells apart (last, accuracy 0.841); silhouette 0.203, stability 0.948
-- r0 [learner] **new_sense** `perhaps:new2`: the uses of 'perhaps:new1' form two groups that a context feature tells apart (last, accuracy 0.933); silhouette 0.157, stability 0.833
-- r0 [learner] **new_sense** `perhaps:new3`: the uses of 'perhaps:epistemic' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.812); silhouette 0.242, stability 0.611
-- r0 [learner] **new_sense** `perhaps:new4`: the uses of 'perhaps:epistemic' form two groups that a context feature tells apart (first, accuracy 0.893); silhouette 0.171, stability 0.681
-- r0 [learner] **new_sense** `perhaps:new5`: the uses of 'perhaps:suggestion' form two groups that a context feature tells apart (first, accuracy 0.875); silhouette 0.168, stability 0.575
-- r0 [learner] **new_sense** `perhaps:new6`: the uses of 'perhaps:new5' form two groups that a context feature tells apart (last, accuracy 0.714); silhouette 0.17, stability 0.777
-- r0 [learner] **new_sense** `perhaps:new7`: the uses of 'perhaps:new4' form two groups that a context feature tells apart (first, accuracy 0.983); silhouette 0.187, stability 0.83
-- r0 [learner] **merge** `perhaps:new4->perhaps:epistemic`: too few uses to show they differ (centre similarity 0.484)
-- r0 [learner] **merge** `perhaps:new7->perhaps:epistemic`: too few uses to show they differ (centre similarity 0.436)
-- r0 [learner] **merge** `perhaps:new6->perhaps:suggestion`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.283)
-- r0 [learner] **deactivate_sense** `perhaps:new4`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `perhaps:new6`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `perhaps:new7`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `prior to:new1`: the uses of 'prior to:time' form two groups that a context feature tells apart (first, accuracy 0.798); silhouette 0.159, stability 0.783
-- r0 [learner] **new_sense** `prior to:new2`: the uses of 'prior to:time' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.708); silhouette 0.138, stability 0.766
-- r0 [learner] **new_sense** `provided:new1`: the uses of 'provided:verb' form two groups that a context feature tells apart (govpos=VERB_past, accuracy 0.943); silhouette 0.242, stability 1.0
-- r0 [learner] **new_sense** `provided:new2`: the uses of 'provided:condition' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.911); silhouette 0.27, stability 1.0
-- r0 [learner] **new_sense** `provided:new3`: the uses of 'provided:new1' form two groups that a context feature tells apart (govpos=VERB_past, accuracy 0.891); silhouette 0.359, stability 0.804
-- r0 [learner] **merge** `provided:new3->provided:verb`: no general context feature tells them apart (best L1pos=PROPN, 0.60) (centre similarity 0.133)
-- r0 [learner] **deactivate_sense** `provided:new3`: only 0 of 277 uses fit it
-- r0 [learner] **new_sense** `quite:new1`: the uses of 'quite:fairly' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.71); silhouette 0.13, stability 0.885
-- r0 [learner] **new_sense** `rather:new1`: the uses of 'rather:preference' form two groups that a context feature tells apart (L1pos=MODAL, accuracy 0.845); silhouette 0.262, stability 0.648
-- r0 [learner] **new_sense** `rather:new2`: the uses of 'rather:contrast' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.875); silhouette 0.313, stability 0.855
-- r0 [learner] **merge** `rather:new2->rather:new1`: no general context feature tells them apart (best first, 0.61) (centre similarity 0.308)
-- r0 [learner] **merge** `rather:new1->rather:contrast`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.225)
-- r0 [learner] **deactivate_sense** `rather:new1`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `rather:new2`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `rather than:new1`: the uses of 'rather than:alternative' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.697); silhouette 0.118, stability 0.812
-- r0 [learner] **new_sense** `round:new1`: the uses of 'round:content_use' form two groups that a context feature tells apart (L1pos=ADJ, accuracy 0.739); silhouette 0.274, stability 0.556
-- r0 [learner] **new_sense** `round:new2`: the uses of 'round:new1' form two groups that a context feature tells apart (gov=verb.motion, accuracy 0.719); silhouette 0.249, stability 0.737
-- r0 [learner] **new_sense** `round:new3`: the uses of 'round:adverb_turn' form two groups that a context feature tells apart (gov=verb.perception, accuracy 0.933); silhouette 0.361, stability 1.0
-- r0 [learner] **merge** `round:new2->round:adverb_turn`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.163)
-- r0 [learner] **merge** `round:corner->round:surround`: too few uses to show they differ (centre similarity 0.305)
-- r0 [learner] **deactivate_sense** `round:corner`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `round:new2`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `seven:new1`: the uses of 'seven:pronoun' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.751); silhouette 0.177, stability 0.801
-- r0 [learner] **new_sense** `seven:new2`: the uses of 'seven:cardinal' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.918); silhouette 0.22, stability 0.686
-- r0 [learner] **new_sense** `seven:new3`: the uses of 'seven:new2' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.762); silhouette 0.224, stability 0.912
-- r0 [learner] **new_sense** `seven:new4`: the uses of 'seven:new2' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.926); silhouette 0.231, stability 0.951
-- r0 [learner] **merge** `seven:new4->seven:cardinal`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.175)
-- r0 [learner] **deactivate_sense** `seven:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `several:new1`: the uses of 'several:determiner' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.74); silhouette 0.228, stability 0.912
-- r0 [learner] **new_sense** `several:new2`: the uses of 'several:determiner' form two groups that a context feature tells apart (first, accuracy 0.853); silhouette 0.205, stability 0.774
-- r0 [learner] **merge** `several:determiner->several:pronoun`: too few uses to show they differ (centre similarity 0.208)
-- r0 [learner] **deactivate_sense** `several:determiner`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `shall:new1`: the uses of 'shall:obligation' form two groups that a context feature tells apart (self=MD, accuracy 0.981); silhouette 0.473, stability 1.0
-- r0 [learner] **new_sense** `shall:new2`: the uses of 'shall:suggestion' form two groups that a context feature tells apart (L1pos=WH, accuracy 0.714); silhouette 0.272, stability 0.842
-- r0 [learner] **new_sense** `shall:new3`: the uses of 'shall:promise' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.917); silhouette 0.153, stability 0.591
-- r0 [learner] **merge** `shall:suggestion->shall:future`: too few uses to show they differ (centre similarity 0.348)
-- r0 [learner] **merge** `shall:new3->shall:new1`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.246)
-- r0 [learner] **deactivate_sense** `shall:suggestion`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `shall:new3`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `she:new1`: the uses of 'she:personified' form two groups that a context feature tells apart (first, accuracy 0.795); silhouette 0.176, stability 0.756
-- r0 [learner] **new_sense** `she:new2`: the uses of 'she:new1' form two groups that a context feature tells apart (first, accuracy 0.837); silhouette 0.162, stability 0.661
-- r0 [learner] **new_sense** `since:new1`: the uses of 'since:start_time' form two groups that a context feature tells apart (objpos=NUM, accuracy 0.686); silhouette 0.155, stability 0.753
-- r0 [learner] **new_sense** `since:new2`: the uses of 'since:new1' form two groups that a context feature tells apart (first, accuracy 0.815); silhouette 0.138, stability 0.697
-- r0 [learner] **new_sense** `since:new3`: the uses of 'since:subordinator_time' form two groups that a context feature tells apart (Rclause, accuracy 0.801); silhouette 0.385, stability 0.977
-- r0 [learner] **new_sense** `since:new4`: the uses of 'since:subordinator_reason' form two groups that a context feature tells apart (first, accuracy 0.724); silhouette 0.205, stability 0.644
-- r0 [learner] **new_sense** `six:new1`: the uses of 'six:pronoun' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.704); silhouette 0.184, stability 0.93
-- r0 [learner] **new_sense** `so:new1`: the uses of 'so:discourse' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.891); silhouette 0.319, stability 0.894
-- r0 [learner] **new_sense** `so:new2`: the uses of 'so:new1' form two groups that a context feature tells apart (first, accuracy 0.76); silhouette 0.249, stability 0.725
-- r0 [learner] **new_sense** `so:new3`: the uses of 'so:new2' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.821); silhouette 0.262, stability 0.706
-- r0 [learner] **merge** `so:approximator->so:substitute`: too few uses to show they differ (centre similarity 0.332)
-- r0 [learner] **merge** `so:also->so:and_so_on`: too few uses to show they differ (centre similarity 0.254)
-- r0 [learner] **merge** `so:and_so_on->so:substitute`: too few uses to show they differ (centre similarity 0.198)
-- r0 [learner] **deactivate_sense** `so:also`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `so:and_so_on`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `so:approximator`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `sometimes:new1`: the uses of 'sometimes:frequency' form two groups that a context feature tells apart (Rclause, accuracy 0.735); silhouette 0.125, stability 0.987
-- r0 [learner] **new_sense** `sometimes:new2`: the uses of 'sometimes:new1' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.731); silhouette 0.136, stability 0.824
-- r0 [learner] **new_sense** `sometimes:new3`: the uses of 'sometimes:new1' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.696); silhouette 0.125, stability 0.893
-- r0 [learner] **new_sense** `sometimes:new4`: the uses of 'sometimes:frequency' form two groups that a context feature tells apart (first, accuracy 0.898); silhouette 0.2, stability 0.849
-- r0 [learner] **new_sense** `sometimes:new5`: the uses of 'sometimes:new4' form two groups that a context feature tells apart (first, accuracy 0.757); silhouette 0.188, stability 0.911
-- r0 [learner] **new_sense** `sometimes:new6`: the uses of 'sometimes:new3' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.788); silhouette 0.206, stability 0.684
-- r0 [learner] **new_sense** `still:new1`: the uses of 'still:concession' form two groups that a context feature tells apart (objpos=PRON, accuracy 0.688); silhouette 0.142, stability 0.669
-- r0 [learner] **new_sense** `still:new2`: the uses of 'still:adjective' form two groups that a context feature tells apart (last, accuracy 0.683); silhouette 0.208, stability 0.876
-- r0 [learner] **new_sense** `ten:new1`: the uses of 'ten:cardinal' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.747); silhouette 0.156, stability 0.889
-- r0 [learner] **new_sense** `ten:new2`: the uses of 'ten:time_age' form two groups that a context feature tells apart (capitalized, accuracy 0.769); silhouette 0.277, stability 0.747
-- r0 [learner] **new_sense** `ten:new3`: the uses of 'ten:new2' form two groups that a context feature tells apart (capitalized, accuracy 0.876); silhouette 0.309, stability 0.657
-- r0 [learner] **new_sense** `that:new1`: the uses of 'that:relative' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.81); silhouette 0.196, stability 0.829
-- r0 [learner] **new_sense** `that:new2`: the uses of 'that:new1' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.869); silhouette 0.232, stability 0.928
-- r0 [learner] **new_sense** `that:new3`: the uses of 'that:purpose' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.773); silhouette 0.148, stability 0.554
-- r0 [learner] **merge** `that:degree->that:pronoun`: too few uses to show they differ (centre similarity 0.375)
-- r0 [learner] **merge** `that:result->that:complementizer`: too few uses to show they differ (centre similarity 0.213)
-- r0 [learner] **deactivate_sense** `that:degree`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `that:result`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `then:new1`: the uses of 'then:consequent' form two groups that a context feature tells apart (capitalized, accuracy 0.911); silhouette 0.379, stability 0.944
-- r0 [learner] **new_sense** `then:new2`: the uses of 'then:new1' form two groups that a context feature tells apart (capitalized, accuracy 0.988); silhouette 0.277, stability 0.788
-- r0 [learner] **new_sense** `then:new3`: the uses of 'then:new1' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.837); silhouette 0.321, stability 0.63
-- r0 [learner] **new_sense** `then:new4`: the uses of 'then:new3' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.77); silhouette 0.182, stability 0.714
-- r0 [learner] **new_sense** `then:new5`: the uses of 'then:past' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.738); silhouette 0.235, stability 0.912
-- r0 [learner] **new_sense** `then:new6`: the uses of 'then:inference' form two groups that a context feature tells apart (last, accuracy 0.833); silhouette 0.227, stability 0.685
-- r0 [learner] **merge** `then:new4->then:consequent`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.536)
-- r0 [learner] **merge** `then:concession->then:addition`: too few uses to show they differ (centre similarity 0.428)
-- r0 [learner] **deactivate_sense** `then:concession`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `then:new4`: only 0 of 300 uses fit it
+- r0 [learner] **new_sense** `per:new1`: the uses of 'per:rate' form two groups that a context feature tells apart (obj=noun.possession, accuracy 0.932); silhouette 0.151, stability 0.949
+- r0 [learner] **new_sense** `per:new2`: the uses of 'per:new1' form two groups that a context feature tells apart (obj=noun.possession, accuracy 0.951); silhouette 0.146, stability 0.92
+- r0 [learner] **new_sense** `per:new3`: the uses of 'per:according_to' form two groups that a context feature tells apart (obj=noun.quantity, accuracy 0.973); silhouette 0.462, stability 0.965
+- r0 [learner] **new_sense** `per:new4`: the uses of 'per:according_to' form two groups that a context feature tells apart (obj=name, accuracy 0.944); silhouette 0.625, stability 1.0
+- r0 [learner] **new_sense** `perhaps:new1`: the uses of 'perhaps:suggestion' form two groups that a context feature tells apart (Rclause, accuracy 0.846); silhouette 0.203, stability 0.911
+- r0 [learner] **new_sense** `perhaps:new2`: the uses of 'perhaps:new1' form two groups that a context feature tells apart (last, accuracy 0.937); silhouette 0.163, stability 0.992
+- r0 [learner] **new_sense** `perhaps:new3`: the uses of 'perhaps:suggestion' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.734); silhouette 0.14, stability 0.56
+- r0 [learner] **new_sense** `perhaps:new4`: the uses of 'perhaps:epistemic' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.794); silhouette 0.273, stability 0.839
+- r0 [learner] **new_sense** `perhaps:new5`: the uses of 'perhaps:new3' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.782); silhouette 0.153, stability 0.711
+- r0 [learner] **new_sense** `perhaps:new6`: the uses of 'perhaps:new5' form two groups that a context feature tells apart (first, accuracy 0.961); silhouette 0.181, stability 0.63
+- r0 [learner] **new_sense** `perhaps:new7`: the uses of 'perhaps:new5' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.857); silhouette 0.174, stability 0.557
+- r0 [learner] **merge** `perhaps:new5->perhaps:epistemic`: too few uses to show they differ (centre similarity 0.497)
+- r0 [learner] **merge** `perhaps:new7->perhaps:epistemic`: too few uses to show they differ (centre similarity 0.438)
+- r0 [learner] **merge** `perhaps:new6->perhaps:epistemic`: too few uses to show they differ (centre similarity 0.447)
+- r0 [learner] **deactivate_sense** `perhaps:new5`: only 0 of 314 uses fit it
+- r0 [learner] **deactivate_sense** `perhaps:new6`: only 0 of 314 uses fit it
+- r0 [learner] **deactivate_sense** `perhaps:new7`: only 0 of 314 uses fit it
+- r0 [learner] **new_sense** `prior to:new1`: the uses of 'prior to:time' form two groups that a context feature tells apart (first, accuracy 0.808); silhouette 0.158, stability 0.845
+- r0 [learner] **new_sense** `prior to:new2`: the uses of 'prior to:time' form two groups that a context feature tells apart (R1pos=NUM, accuracy 0.708); silhouette 0.138, stability 0.749
+- r0 [learner] **new_sense** `provided:new1`: the uses of 'provided:verb' form two groups that a context feature tells apart (govpos=VERB_past, accuracy 0.929); silhouette 0.242, stability 0.982
+- r0 [learner] **new_sense** `provided:new2`: the uses of 'provided:condition' form two groups that a context feature tells apart (Rclause, accuracy 0.909); silhouette 0.277, stability 1.0
+- r0 [learner] **new_sense** `provided:new3`: the uses of 'provided:new1' form two groups that a context feature tells apart (obj=noun.possession, accuracy 0.855); silhouette 0.355, stability 0.909
+- r0 [learner] **new_sense** `provided:new4`: the uses of 'provided:new1' form two groups that a context feature tells apart (obj=noun.possession, accuracy 0.855); silhouette 0.414, stability 0.722
+- r0 [learner] **new_sense** `provided:new5`: the uses of 'provided:new1' form two groups that a context feature tells apart (govpos=VERB_past, accuracy 0.817); silhouette 0.443, stability 0.585
+- r0 [learner] **new_sense** `provided:new6`: the uses of 'provided:new2' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.844); silhouette 0.198, stability 0.708
+- r0 [learner] **merge** `provided:new5->provided:verb`: too few uses to show they differ (centre similarity 0.401)
+- r0 [learner] **merge** `provided:new6->provided:new4`: no general context feature tells them apart (best R2pos=ADP+PROPN, 0.61) (centre similarity 0.193)
+- r0 [learner] **merge** `provided:new3->provided:verb`: no general context feature tells them apart (best R1pos=NOUN, 0.62) (centre similarity 0.163)
+- r0 [learner] **deactivate_sense** `provided:new3`: only 0 of 283 uses fit it
+- r0 [learner] **deactivate_sense** `provided:new5`: only 0 of 283 uses fit it
+- r0 [learner] **deactivate_sense** `provided:new6`: only 0 of 283 uses fit it
+- r0 [learner] **new_sense** `quite:new1`: the uses of 'quite:completely' form two groups that a context feature tells apart (govpos=VERB_pres, accuracy 0.706); silhouette 0.127, stability 0.885
+- r0 [learner] **new_sense** `quite:new2`: the uses of 'quite:fairly' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.762); silhouette 0.149, stability 0.769
+- r0 [learner] **new_sense** `quite:new3`: the uses of 'quite:new2' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.693); silhouette 0.164, stability 0.762
+- r0 [learner] **merge** `quite:new3->quite:completely`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.061)
+- r0 [learner] **deactivate_sense** `quite:new3`: only 0 of 317 uses fit it
+- r0 [learner] **new_sense** `rather:new1`: the uses of 'rather:preference' form two groups that a context feature tells apart (L1pos=MODAL, accuracy 0.846); silhouette 0.256, stability 0.662
+- r0 [learner] **new_sense** `rather:new2`: the uses of 'rather:contrast' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.833); silhouette 0.338, stability 0.96
+- r0 [learner] **new_sense** `regarding:new1`: the uses of 'regarding:content_verb' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.76); silhouette 0.143, stability 0.651
+- r0 [learner] **new_sense** `round:new1`: the uses of 'round:adverb_turn' form two groups that a context feature tells apart (gov=verb.perception, accuracy 0.941); silhouette 0.265, stability 0.919
+- r0 [learner] **new_sense** `round:new2`: the uses of 'round:corner' form two groups that a context feature tells apart (self=NN, accuracy 0.686); silhouette 0.155, stability 0.678
+- r0 [learner] **new_sense** `round:new3`: the uses of 'round:new2' form two groups that a context feature tells apart (R2pos=ADP+PUNCT, accuracy 0.761); silhouette 0.155, stability 0.752
+- r0 [learner] **new_sense** `round:new4`: the uses of 'round:new2' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.754); silhouette 0.245, stability 0.729
+- r0 [learner] **new_sense** `round:new5`: the uses of 'round:new4' form two groups that a context feature tells apart (R1pos=CONJ, accuracy 0.75); silhouette 0.207, stability 0.86
+- r0 [learner] **merge** `round:corner->round:surround`: too few uses to show they differ (centre similarity 0.323)
+- r0 [learner] **merge** `round:new5->round:adverb_turn`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.122)
+- r0 [learner] **deactivate_sense** `round:corner`: only 0 of 316 uses fit it
+- r0 [learner] **deactivate_sense** `round:new5`: only 0 of 316 uses fit it
+- r0 [learner] **new_sense** `seven:new1`: the uses of 'seven:pronoun' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.753); silhouette 0.176, stability 0.756
+- r0 [learner] **new_sense** `seven:new2`: the uses of 'seven:cardinal' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.912); silhouette 0.212, stability 0.773
+- r0 [learner] **new_sense** `seven:new3`: the uses of 'seven:new1' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.826); silhouette 0.231, stability 0.589
+- r0 [learner] **new_sense** `seven:new4`: the uses of 'seven:new2' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.873); silhouette 0.238, stability 0.915
+- r0 [learner] **new_sense** `seven:new5`: the uses of 'seven:new1' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.955); silhouette 0.232, stability 0.829
+- r0 [learner] **merge** `seven:new4->seven:cardinal`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.156)
+- r0 [learner] **deactivate_sense** `seven:new4`: only 0 of 315 uses fit it
+- r0 [learner] **new_sense** `several:new1`: the uses of 'several:determiner' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.749); silhouette 0.225, stability 0.958
+- r0 [learner] **new_sense** `shall:new1`: the uses of 'shall:obligation' form two groups that a context feature tells apart (self=MD, accuracy 0.972); silhouette 0.571, stability 1.0
+- r0 [learner] **new_sense** `shall:new2`: the uses of 'shall:suggestion' form two groups that a context feature tells apart (L1pos=WH, accuracy 0.69); silhouette 0.246, stability 0.759
+- r0 [learner] **new_sense** `shall:new3`: the uses of 'shall:new1' form two groups that a context feature tells apart (obj=noun.quantity, accuracy 0.808); silhouette 0.368, stability 0.915
+- r0 [learner] **merge** `shall:new3->shall:new1`: centres almost the same (centre similarity 0.808)
+- r0 [learner] **deactivate_sense** `shall:new3`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `she:new1`: the uses of 'she:personified' form two groups that a context feature tells apart (first, accuracy 0.836); silhouette 0.153, stability 0.883
+- r0 [learner] **new_sense** `she:new2`: the uses of 'she:new1' form two groups that a context feature tells apart (first, accuracy 0.83); silhouette 0.145, stability 0.795
+- r0 [learner] **new_sense** `should:new1`: the uses of 'should:subjunctive' form two groups that a context feature tells apart (L1pos=PRON, accuracy 0.725); silhouette 0.143, stability 0.705
+- r0 [learner] **new_sense** `should:new2`: the uses of 'should:condition' form two groups that a context feature tells apart (L1pos=WH, accuracy 0.898); silhouette 0.315, stability 0.852
+- r0 [learner] **new_sense** `since:new1`: the uses of 'since:subordinator_reason' form two groups that a context feature tells apart (first, accuracy 0.768); silhouette 0.21, stability 0.834
+- r0 [learner] **new_sense** `since:new2`: the uses of 'since:subordinator_time' form two groups that a context feature tells apart (Rclause, accuracy 0.739); silhouette 0.328, stability 0.985
+- r0 [learner] **new_sense** `since:new3`: the uses of 'since:adverb' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.958); silhouette 0.31, stability 1.0
+- r0 [learner] **new_sense** `since:new4`: the uses of 'since:new3' form two groups that a context feature tells apart (first, accuracy 0.8); silhouette 0.164, stability 0.575
+- r0 [learner] **new_sense** `six:new1`: the uses of 'six:pronoun' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.721); silhouette 0.199, stability 0.961
+- r0 [learner] **new_sense** `six:new2`: the uses of 'six:new1' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.726); silhouette 0.168, stability 0.883
+- r0 [learner] **new_sense** `so:new1`: the uses of 'so:intensifier' form two groups that a context feature tells apart (L1pos=VERB_past, accuracy 0.695); silhouette 0.162, stability 0.618
+- r0 [learner] **new_sense** `so:new2`: the uses of 'so:new1' form two groups that a context feature tells apart (L1pos=ADV, accuracy 0.7); silhouette 0.181, stability 0.663
+- r0 [learner] **new_sense** `so:new3`: the uses of 'so:discourse' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.823); silhouette 0.313, stability 0.88
+- r0 [learner] **new_sense** `so:new4`: the uses of 'so:new3' form two groups that a context feature tells apart (first, accuracy 0.754); silhouette 0.226, stability 0.841
+- r0 [learner] **merge** `so:approximator->so:substitute`: too few uses to show they differ (centre similarity 0.329)
+- r0 [learner] **merge** `so:also->so:and_so_on`: too few uses to show they differ (centre similarity 0.252)
+- r0 [learner] **merge** `so:and_so_on->so:substitute`: too few uses to show they differ (centre similarity 0.2)
+- r0 [learner] **merge** `so:new3->so:discourse`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.069)
+- r0 [learner] **merge** `so:new4->so:discourse`: no general context feature tells them apart (best last, 0.61) (centre similarity 0.389)
+- r0 [learner] **deactivate_sense** `so:also`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `so:and_so_on`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `so:approximator`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `so:new3`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `so:new4`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `sometimes:new1`: the uses of 'sometimes:frequency' form two groups that a context feature tells apart (Rclause, accuracy 0.73); silhouette 0.126, stability 0.98
+- r0 [learner] **new_sense** `sometimes:new2`: the uses of 'sometimes:new1' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.721); silhouette 0.135, stability 0.757
+- r0 [learner] **new_sense** `sometimes:new3`: the uses of 'sometimes:new1' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.703); silhouette 0.126, stability 0.879
+- r0 [learner] **new_sense** `sometimes:new4`: the uses of 'sometimes:frequency' form two groups that a context feature tells apart (first, accuracy 0.912); silhouette 0.198, stability 0.722
+- r0 [learner] **new_sense** `sometimes:new5`: the uses of 'sometimes:new4' form two groups that a context feature tells apart (first, accuracy 0.748); silhouette 0.19, stability 0.912
+- r0 [learner] **merge** `sometimes:new4->sometimes:frequency`: no general context feature tells them apart (best R2pos=ADJ+NOUN, 0.59) (centre similarity 0.033)
+- r0 [learner] **deactivate_sense** `sometimes:new4`: only 0 of 311 uses fit it
+- r0 [learner] **new_sense** `somewhat:new1`: the uses of 'somewhat:degree' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.706); silhouette 0.108, stability 0.625
+- r0 [learner] **new_sense** `somewhat:new2`: the uses of 'somewhat:degree' form two groups that a context feature tells apart (R1pos=ADJ, accuracy 0.88); silhouette 0.116, stability 0.814
+- r0 [learner] **new_sense** `somewhat:new3`: the uses of 'somewhat:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.774); silhouette 0.135, stability 0.823
+- r0 [learner] **new_sense** `still:new1`: the uses of 'still:concession' form two groups that a context feature tells apart (last, accuracy 0.686); silhouette 0.153, stability 0.738
+- r0 [learner] **new_sense** `still:new2`: the uses of 'still:adjective' form two groups that a context feature tells apart (last, accuracy 0.703); silhouette 0.209, stability 0.833
+- r0 [learner] **new_sense** `ten:new1`: the uses of 'ten:cardinal' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.78); silhouette 0.165, stability 0.891
+- r0 [learner] **new_sense** `ten:new2`: the uses of 'ten:time_age' form two groups that a context feature tells apart (capitalized, accuracy 0.744); silhouette 0.279, stability 0.93
+- r0 [learner] **new_sense** `ten:new3`: the uses of 'ten:new2' form two groups that a context feature tells apart (capitalized, accuracy 0.904); silhouette 0.329, stability 0.563
+- r0 [learner] **new_sense** `ten:new4`: the uses of 'ten:new3' form two groups that a context feature tells apart (L1pos=ADJ, accuracy 0.833); silhouette 0.307, stability 0.761
+- r0 [learner] **new_sense** `ten:new5`: the uses of 'ten:new1' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.68); silhouette 0.122, stability 0.647
+- r0 [learner] **new_sense** `ten:new6`: the uses of 'ten:cardinal' form two groups that a context feature tells apart (obj=noun.communication, accuracy 0.907); silhouette 0.136, stability 0.552
+- r0 [learner] **new_sense** `ten:new7`: the uses of 'ten:new6' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.937); silhouette 0.153, stability 0.715
+- r0 [learner] **new_sense** `ten:new8`: the uses of 'ten:new6' form two groups that a context feature tells apart (R2pos=NOUN+PUNCT, accuracy 0.839); silhouette 0.149, stability 0.587
+- r0 [learner] **merge** `ten:new8->ten:cardinal`: too few uses to show they differ (centre similarity 0.405)
+- r0 [learner] **merge** `ten:new5->ten:pronoun`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.185)
+- r0 [learner] **deactivate_sense** `ten:new5`: only 0 of 306 uses fit it
+- r0 [learner] **deactivate_sense** `ten:new8`: only 0 of 306 uses fit it
+- r0 [learner] **new_sense** `that:new1`: the uses of 'that:relative' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.765); silhouette 0.187, stability 0.756
+- r0 [learner] **new_sense** `that:new2`: the uses of 'that:new1' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.808); silhouette 0.233, stability 0.957
+- r0 [learner] **merge** `that:degree->that:pronoun`: too few uses to show they differ (centre similarity 0.377)
+- r0 [learner] **deactivate_sense** `that:degree`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `the:new1`: the uses of 'the:anaphoric' form two groups that a context feature tells apart (obj=noun.person, accuracy 0.729); silhouette 0.134, stability 0.663
+- r0 [learner] **merge** `the:new1->the:generic`: no general context feature tells them apart (best obj=noun.body, 0.58) (centre similarity 0.157)
+- r0 [learner] **deactivate_sense** `the:new1`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `then:new1`: the uses of 'then:consequent' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.915); silhouette 0.388, stability 0.989
+- r0 [learner] **new_sense** `then:new2`: the uses of 'then:sequence' form two groups that a context feature tells apart (Rclause, accuracy 0.742); silhouette 0.161, stability 0.777
+- r0 [learner] **new_sense** `then:new3`: the uses of 'then:past' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.761); silhouette 0.244, stability 0.976
 - r0 [learner] **new_sense** `thereby:new1`: the uses of 'thereby:result' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.874); silhouette 0.345, stability 0.949
-- r0 [learner] **new_sense** `therefore:new1`: the uses of 'therefore:result' form two groups that a context feature tells apart (self=RB, accuracy 0.682); silhouette 0.277, stability 0.996
+- r0 [learner] **new_sense** `therefore:new1`: the uses of 'therefore:result' form two groups that a context feature tells apart (self=RB, accuracy 0.688); silhouette 0.278, stability 1.0
+- r0 [learner] **new_sense** `therefore:new2`: the uses of 'therefore:new1' form two groups that a context feature tells apart (L1pos=NUM, accuracy 0.798); silhouette 0.17, stability 0.664
+- r0 [learner] **new_sense** `therefore:new3`: the uses of 'therefore:new2' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.92); silhouette 0.256, stability 0.974
+- r0 [learner] **new_sense** `therefore:new4`: the uses of 'therefore:new3' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.833); silhouette 0.212, stability 0.799
+- r0 [learner] **new_sense** `therefore:new5`: the uses of 'therefore:new1' form two groups that a context feature tells apart (Rclause, accuracy 0.813); silhouette 0.21, stability 0.695
+- r0 [learner] **new_sense** `therefore:new6`: the uses of 'therefore:new5' form two groups that a context feature tells apart (last, accuracy 1.0); silhouette 0.331, stability 1.0
 - r0 [learner] **new_sense** `therein:new1`: the uses of 'therein:deictic' form two groups that a context feature tells apart (gov=verb.cognition, accuracy 0.703); silhouette 0.129, stability 0.575
-- r0 [learner] **new_sense** `they:new1`: the uses of 'they:generic' form two groups that a context feature tells apart (first, accuracy 0.732); silhouette 0.188, stability 0.7
-- r0 [learner] **new_sense** `they:new2`: the uses of 'they:new1' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.814); silhouette 0.176, stability 0.956
-- r0 [learner] **new_sense** `thine:new1`: the uses of 'thine:pronoun' form two groups that a context feature tells apart (R2pos=NOUN+PUNCT, accuracy 0.749); silhouette 0.111, stability 0.939
-- r0 [learner] **new_sense** `thine:new2`: the uses of 'thine:new1' form two groups that a context feature tells apart (obj=noun.body, accuracy 0.794); silhouette 0.111, stability 0.808
-- r0 [learner] **new_sense** `thine:new3`: the uses of 'thine:new1' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.768); silhouette 0.108, stability 0.583
-- r0 [learner] **new_sense** `thine:new4`: the uses of 'thine:new3' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.797); silhouette 0.176, stability 0.984
-- r0 [learner] **new_sense** `this:new1`: the uses of 'this:temporal' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.761); silhouette 0.215, stability 0.692
-- r0 [learner] **merge** `this:new1->this:degree`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.04)
-- r0 [learner] **deactivate_sense** `this:new1`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `thou:new1`: the uses of 'thou:addressee' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.71); silhouette 0.159, stability 0.88
-- r0 [learner] **new_sense** `thousand:new1`: the uses of 'thousand:large_indefinite' form two groups that a context feature tells apart (self=NNS, accuracy 0.978); silhouette 0.223, stability 0.829
-- r0 [learner] **new_sense** `thousand:new2`: the uses of 'thousand:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.928); silhouette 0.199, stability 0.962
-- r0 [learner] **new_sense** `thousand:new3`: the uses of 'thousand:new1' form two groups that a context feature tells apart (last, accuracy 0.906); silhouette 0.231, stability 0.972
-- r0 [learner] **new_sense** `thousand:new4`: the uses of 'thousand:new2' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.829); silhouette 0.204, stability 0.744
-- r0 [learner] **new_sense** `thousand:new5`: the uses of 'thousand:cardinal' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.784); silhouette 0.264, stability 0.838
-- r0 [learner] **new_sense** `thousand:new6`: the uses of 'thousand:new3' form two groups that a context feature tells apart (R1pos=CONJ, accuracy 0.938); silhouette 0.295, stability 0.735
-- r0 [learner] **new_sense** `thousand:new7`: the uses of 'thousand:new4' form two groups that a context feature tells apart (obj=noun.animal, accuracy 0.85); silhouette 0.22, stability 0.574
-- r0 [learner] **new_sense** `thousand:new8`: the uses of 'thousand:new5' form two groups that a context feature tells apart (R2pos=ADJ+NOUN, accuracy 0.692); silhouette 0.271, stability 0.749
-- r0 [learner] **new_sense** `three:new1`: the uses of 'three:time_age' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.719); silhouette 0.129, stability 0.615
-- r0 [learner] **new_sense** `three:new2`: the uses of 'three:pronoun' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.82); silhouette 0.118, stability 0.779
-- r0 [learner] **new_sense** `three:new3`: the uses of 'three:new1' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.754); silhouette 0.162, stability 0.889
-- r0 [learner] **merge** `three:new1->three:cardinal`: no general context feature tells them apart (best R2pos=NOUN+CONJ, 0.57) (centre similarity 0.001)
-- r0 [learner] **deactivate_sense** `three:new1`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `through:new1`: the uses of 'through:path' form two groups that a context feature tells apart (obj=noun.artifact, accuracy 0.72); silhouette 0.144, stability 0.56
-- r0 [learner] **merge** `through:content_use->through:adverb`: too few uses to show they differ (centre similarity 0.426)
-- r0 [learner] **deactivate_sense** `through:content_use`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `throughout:new1`: the uses of 'throughout:adverb' form two groups that a context feature tells apart (R2pos=POSS+NOUN, accuracy 0.808); silhouette 0.214, stability 0.622
-- r0 [learner] **new_sense** `throughout:new2`: the uses of 'throughout:duration' form two groups that a context feature tells apart (first, accuracy 0.868); silhouette 0.141, stability 0.819
-- r0 [learner] **new_sense** `throughout:new3`: the uses of 'throughout:new1' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.758); silhouette 0.197, stability 0.905
-- r0 [learner] **new_sense** `thus:new1`: the uses of 'thus:manner' form two groups that a context feature tells apart (R2pos=VERB_pres+DET, accuracy 0.689); silhouette 0.237, stability 0.967
-- r0 [learner] **new_sense** `thus:new2`: the uses of 'thus:result' form two groups that a context feature tells apart (first, accuracy 0.984); silhouette 0.349, stability 1.0
-- r0 [learner] **new_sense** `thus:new3`: the uses of 'thus:new1' form two groups that a context feature tells apart (R2pos=VERB_pres+DET, accuracy 0.723); silhouette 0.247, stability 0.911
-- r0 [learner] **new_sense** `thus:new4`: the uses of 'thus:result' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.741); silhouette 0.216, stability 0.704
-- r0 [learner] **new_sense** `thus:new5`: the uses of 'thus:result' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 1.0); silhouette 0.204, stability 0.802
-- r0 [learner] **new_sense** `thus:new6`: the uses of 'thus:new5' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 1.0); silhouette 0.255, stability 0.805
-- r0 [learner] **merge** `thus:new6->thus:result`: too few uses to show they differ (centre similarity 0.739)
-- r0 [learner] **merge** `thus:new4->thus:manner`: too few uses to show they differ (centre similarity 0.246)
-- r0 [learner] **merge** `thus:new3->thus:manner`: too few uses to show they differ (centre similarity 0.166)
-- r0 [learner] **merge** `thus:new5->thus:thus_far`: too few uses to show they differ (centre similarity 0.2)
-- r0 [learner] **deactivate_sense** `thus:new3`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `thus:new4`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `thus:new5`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `thus:new6`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `till:new1`: the uses of 'till:content_use' form two groups that a context feature tells apart (R2pos=PRON+VERB_past, accuracy 0.689); silhouette 0.164, stability 0.857
-- r0 [learner] **new_sense** `till:new2`: the uses of 'till:subordinator' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.716); silhouette 0.182, stability 0.836
-- r0 [learner] **new_sense** `till:new3`: the uses of 'till:new2' form two groups that a context feature tells apart (Rclause, accuracy 0.714); silhouette 0.169, stability 0.872
-- r0 [learner] **merge** `to:extent->to:result_state`: too few uses to show they differ (centre similarity 0.6)
-- r0 [learner] **merge** `to:clock_time->to:end_time`: too few uses to show they differ (centre similarity 0.524)
-- r0 [learner] **merge** `to:comparison->to:end_time`: too few uses to show they differ (centre similarity 0.424)
-- r0 [learner] **merge** `to:attachment->to:relation`: too few uses to show they differ (centre similarity 0.412)
-- r0 [learner] **merge** `to:relation->to:stimulus`: too few uses to show they differ (centre similarity 0.375)
-- r0 [learner] **merge** `to:elliptical->to:semimodal_infinitive`: too few uses to show they differ (centre similarity 0.227)
-- r0 [learner] **deactivate_sense** `to:clock_time`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `to:comparison`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `to:extent`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `to:attachment`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `to:relation`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `to:elliptical`: only 0 of 300 uses fit it
+- r0 [learner] **new_sense** `these:new1`: the uses of 'these:proximal_determiner' form two groups that a context feature tells apart (obj=noun.possession, accuracy 0.751); silhouette 0.151, stability 0.799
+- r0 [learner] **new_sense** `these:new2`: the uses of 'these:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.897); silhouette 0.149, stability 0.678
+- r0 [learner] **new_sense** `they:new1`: the uses of 'they:generic' form two groups that a context feature tells apart (first, accuracy 0.73); silhouette 0.184, stability 0.826
+- r0 [learner] **new_sense** `they:new2`: the uses of 'they:new1' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.827); silhouette 0.18, stability 0.96
+- r0 [learner] **new_sense** `thine:new1`: the uses of 'thine:pronoun' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.744); silhouette 0.112, stability 0.737
+- r0 [learner] **new_sense** `thine:new2`: the uses of 'thine:new1' form two groups that a context feature tells apart (obj=noun.body, accuracy 0.777); silhouette 0.11, stability 0.551
+- r0 [learner] **new_sense** `thine:new3`: the uses of 'thine:new1' form two groups that a context feature tells apart (obj=noun.cognition, accuracy 0.683); silhouette 0.104, stability 0.652
+- r0 [learner] **new_sense** `this:new1`: the uses of 'this:temporal' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.819); silhouette 0.231, stability 0.755
+- r0 [learner] **new_sense** `those:new1`: the uses of 'those:those_who' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.696); silhouette 0.152, stability 0.805
+- r0 [learner] **merge** `those:distal_pronoun->those:distal_determiner`: too few uses to show they differ (centre similarity 0.367)
+- r0 [learner] **deactivate_sense** `those:distal_pronoun`: only 0 of 332 uses fit it
+- r0 [learner] **new_sense** `thou:new1`: the uses of 'thou:addressee' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.725); silhouette 0.16, stability 0.888
+- r0 [learner] **new_sense** `thousand:new1`: the uses of 'thousand:large_indefinite' form two groups that a context feature tells apart (self=NNS, accuracy 0.944); silhouette 0.227, stability 0.664
+- r0 [learner] **new_sense** `thousand:new2`: the uses of 'thousand:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.923); silhouette 0.194, stability 0.902
+- r0 [learner] **new_sense** `thousand:new3`: the uses of 'thousand:new1' form two groups that a context feature tells apart (last, accuracy 0.898); silhouette 0.23, stability 0.986
+- r0 [learner] **new_sense** `thousand:new4`: the uses of 'thousand:new2' form two groups that a context feature tells apart (obj=noun.group, accuracy 0.828); silhouette 0.205, stability 0.738
+- r0 [learner] **new_sense** `thousand:new5`: the uses of 'thousand:cardinal' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.779); silhouette 0.28, stability 0.684
+- r0 [learner] **new_sense** `thousand:new6`: the uses of 'thousand:new3' form two groups that a context feature tells apart (R1pos=CONJ, accuracy 1.0); silhouette 0.304, stability 0.73
+- r0 [learner] **new_sense** `thousand:new7`: the uses of 'thousand:new4' form two groups that a context feature tells apart (obj=noun.animal, accuracy 0.795); silhouette 0.224, stability 0.68
+- r0 [learner] **new_sense** `three:new1`: the uses of 'three:pronoun' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.856); silhouette 0.102, stability 0.692
+- r0 [learner] **new_sense** `three:new2`: the uses of 'three:time_age' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.707); silhouette 0.124, stability 0.59
+- r0 [learner] **new_sense** `three:new3`: the uses of 'three:new2' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.833); silhouette 0.161, stability 0.712
+- r0 [learner] **new_sense** `three:new4`: the uses of 'three:new2' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.741); silhouette 0.124, stability 0.615
+- r0 [learner] **new_sense** `three:new5`: the uses of 'three:new2' form two groups that a context feature tells apart (gov=adj.all, accuracy 0.757); silhouette 0.18, stability 0.673
+- r0 [learner] **merge** `three:new5->three:cardinal`: no general context feature tells them apart (best govpos=VERB_pp, 0.61) (centre similarity 0.073)
+- r0 [learner] **deactivate_sense** `three:new5`: only 0 of 345 uses fit it
+- r0 [learner] **merge** `through:content_use->through:adverb`: too few uses to show they differ (centre similarity 0.415)
+- r0 [learner] **deactivate_sense** `through:content_use`: only 0 of 347 uses fit it
+- r0 [learner] **new_sense** `throughout:new1`: the uses of 'throughout:duration' form two groups that a context feature tells apart (first, accuracy 0.889); silhouette 0.127, stability 0.897
+- r0 [learner] **new_sense** `throughout:new2`: the uses of 'throughout:new1' form two groups that a context feature tells apart (first, accuracy 0.983); silhouette 0.138, stability 0.717
+- r0 [learner] **new_sense** `throughout:new3`: the uses of 'throughout:adverb' form two groups that a context feature tells apart (R2pos=POSS+NOUN, accuracy 0.833); silhouette 0.213, stability 0.625
+- r0 [learner] **new_sense** `throughout:new4`: the uses of 'throughout:new3' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.707); silhouette 0.184, stability 0.851
+- r0 [learner] **merge** `throughout:new1->throughout:duration`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.583)
+- r0 [learner] **deactivate_sense** `throughout:new1`: only 0 of 305 uses fit it
+- r0 [learner] **new_sense** `thus:new1`: the uses of 'thus:result' form two groups that a context feature tells apart (first, accuracy 0.992); silhouette 0.335, stability 0.99
+- r0 [learner] **merge** `to:clock_time->to:end_time`: too few uses to show they differ (centre similarity 0.525)
+- r0 [learner] **merge** `to:experiencer->to:beneficiary`: too few uses to show they differ (centre similarity 0.522)
+- r0 [learner] **merge** `to:comparison->to:end_time`: too few uses to show they differ (centre similarity 0.418)
+- r0 [learner] **merge** `to:elliptical->to:semimodal_infinitive`: too few uses to show they differ (centre similarity 0.23)
+- r0 [learner] **deactivate_sense** `to:clock_time`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `to:comparison`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `to:experiencer`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `to:elliptical`: only 0 of 360 uses fit it
 - r0 [learner] **new_sense** `together with:new1`: the uses of 'together with:ensemble' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.808); silhouette 0.218, stability 0.916
+- r0 [learner] **new_sense** `too:new1`: the uses of 'too:excess' form two groups that a context feature tells apart (R2pos=ADJ+TO, accuracy 0.691); silhouette 0.118, stability 0.883
+- r0 [learner] **new_sense** `too:new2`: the uses of 'too:also' form two groups that a context feature tells apart (last, accuracy 0.685); silhouette 0.163, stability 0.79
 - r0 [learner] **new_sense** `toward:new1`: the uses of 'toward:contribution' form two groups that a context feature tells apart (gov=noun.act, accuracy 0.684); silhouette 0.141, stability 0.825
-- r0 [learner] **new_sense** `toward:new2`: the uses of 'toward:attitude' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.75); silhouette 0.167, stability 0.762
-- r0 [learner] **new_sense** `toward:new3`: the uses of 'toward:new2' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.705); silhouette 0.179, stability 0.626
-- r0 [learner] **merge** `toward:new2->toward:location`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.224)
-- r0 [learner] **deactivate_sense** `toward:new2`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `towards:new1`: the uses of 'towards:direction' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.755); silhouette 0.154, stability 0.706
-- r0 [learner] **new_sense** `towards:new2`: the uses of 'towards:new1' form two groups that a context feature tells apart (objpos=PRON, accuracy 0.728); silhouette 0.208, stability 0.899
-- r0 [learner] **new_sense** `towards:new3`: the uses of 'towards:direction' form two groups that a context feature tells apart (obj=noun.artifact, accuracy 0.774); silhouette 0.18, stability 0.616
-- r0 [learner] **new_sense** `towards:new4`: the uses of 'towards:new2' form two groups that a context feature tells apart (R1pos=DET, accuracy 0.815); silhouette 0.177, stability 0.689
-- r0 [learner] **merge** `towards:new2->towards:new1`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.292)
-- r0 [learner] **merge** `towards:new4->towards:new3`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.038)
-- r0 [learner] **deactivate_sense** `towards:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `towards:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `two:new1`: the uses of 'two:pronoun' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.861); silhouette 0.123, stability 0.933
-- r0 [learner] **new_sense** `under:new1`: the uses of 'under:authority' form two groups that a context feature tells apart (first, accuracy 0.822); silhouette 0.168, stability 0.716
-- r0 [learner] **new_sense** `under:new2`: the uses of 'under:authority' form two groups that a context feature tells apart (first, accuracy 0.804); silhouette 0.337, stability 0.658
-- r0 [learner] **new_sense** `under:new3`: the uses of 'under:new1' form two groups that a context feature tells apart (obj=noun.state, accuracy 0.693); silhouette 0.205, stability 0.605
-- r0 [learner] **new_sense** `under:new4`: the uses of 'under:new2' form two groups that a context feature tells apart (first, accuracy 0.938); silhouette 0.414, stability 1.0
-- r0 [learner] **merge** `under:particle->under:adverb`: too few uses to show they differ (centre similarity 0.543)
-- r0 [learner] **merge** `under:new1->under:authority`: no general context feature tells them apart (best obj=noun.person, 0.61) (centre similarity 0.215)
-- r0 [learner] **merge** `under:new2->under:authority`: no general context feature tells them apart (best obj=noun.person, 0.61) (centre similarity 0.407)
-- r0 [learner] **deactivate_sense** `under:particle`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `under:new1`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `under:new2`: only 0 of 300 uses fit it
-- r0 [learner] **merge** `underneath:content_use->underneath:adverb`: too few uses to show they differ (centre similarity 0.304)
-- r0 [learner] **deactivate_sense** `underneath:content_use`: only 0 of 38 uses fit it
-- r0 [learner] **new_sense** `unlike:new1`: the uses of 'unlike:contrast' form two groups that a context feature tells apart (first, accuracy 0.975); silhouette 0.245, stability 0.935
-- r0 [learner] **merge** `unlike:untypical->unlike:content_adjective`: too few uses to show they differ (centre similarity 0.469)
-- r0 [learner] **deactivate_sense** `unlike:untypical`: only 0 of 107 uses fit it
-- r0 [learner] **new_sense** `until:new1`: the uses of 'until:not_until' form two groups that a context feature tells apart (Rclause, accuracy 0.821); silhouette 0.234, stability 0.85
-- r0 [learner] **new_sense** `until:new2`: the uses of 'until:not_until' form two groups that a context feature tells apart (obj=year, accuracy 0.71); silhouette 0.171, stability 0.59
-- r0 [learner] **new_sense** `until:new3`: the uses of 'until:subordinator' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.717); silhouette 0.182, stability 0.605
-- r0 [learner] **new_sense** `until:new4`: the uses of 'until:new1' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.8); silhouette 0.178, stability 0.904
-- r0 [learner] **new_sense** `until:new5`: the uses of 'until:new1' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.734); silhouette 0.177, stability 0.65
-- r0 [learner] **new_sense** `until:new6`: the uses of 'until:new2' form two groups that a context feature tells apart (Rclause, accuracy 0.835); silhouette 0.263, stability 0.943
-- r0 [learner] **merge** `until:new5->until:subordinator`: too few uses to show they differ (centre similarity 0.311)
-- r0 [learner] **deactivate_sense** `until:new5`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `unto:new1`: the uses of 'unto:recipient' form two groups that a context feature tells apart (gov=verb.communication, accuracy 0.871); silhouette 0.298, stability 0.663
-- r0 [learner] **new_sense** `unto:new2`: the uses of 'unto:new1' form two groups that a context feature tells apart (objpos=PRON, accuracy 0.815); silhouette 0.103, stability 0.572
-- r0 [learner] **merge** `up:content_use->up:adverb_increase`: too few uses to show they differ (centre similarity 0.544)
-- r0 [learner] **merge** `up:along_further->up:path_upward`: too few uses to show they differ (centre similarity 0.437)
-- r0 [learner] **deactivate_sense** `up:along_further`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `up:content_use`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `us:new1`: the uses of 'us:object' form two groups that a context feature tells apart (self=PRP, accuracy 0.935); silhouette 0.176, stability 1.0
-- r0 [learner] **new_sense** `us:new2`: the uses of 'us:hortative' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.888); silhouette 0.212, stability 0.973
-- r0 [learner] **new_sense** `us:new3`: the uses of 'us:new1' form two groups that a context feature tells apart (self=PRP, accuracy 0.935); silhouette 0.269, stability 1.0
-- r0 [learner] **new_sense** `us:new4`: the uses of 'us:new3' form two groups that a context feature tells apart (R1pos=NUM, accuracy 1.0); silhouette 0.453, stability 0.753
-- r0 [learner] **merge** `us:new1->us:object`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.091)
-- r0 [learner] **merge** `us:new3->us:object`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.089)
-- r0 [learner] **deactivate_sense** `us:new1`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `us:new3`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `versus:new1`: the uses of 'versus:contrast' form two groups that a context feature tells apart (self=NN, accuracy 0.794); silhouette 0.313, stability 1.0
-- r0 [learner] **new_sense** `versus:new2`: the uses of 'versus:new1' form two groups that a context feature tells apart (self=NN, accuracy 0.743); silhouette 0.303, stability 0.737
-- r0 [learner] **new_sense** `versus:new3`: the uses of 'versus:new2' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.963); silhouette 0.291, stability 0.739
-- r0 [learner] **new_sense** `versus:new4`: the uses of 'versus:opponent' form two groups that a context feature tells apart (R2pos=NUM+NOUN, accuracy 0.949); silhouette 0.434, stability 0.789
-- r0 [learner] **new_sense** `versus:new5`: the uses of 'versus:new2' form two groups that a context feature tells apart (self=NN, accuracy 0.784); silhouette 0.398, stability 1.0
-- r0 [learner] **new_sense** `versus:new6`: the uses of 'versus:new2' form two groups that a context feature tells apart (self=RB, accuracy 0.802); silhouette 0.287, stability 0.937
-- r0 [learner] **new_sense** `versus:new7`: the uses of 'versus:new5' form two groups that a context feature tells apart (obj=noun.location, accuracy 0.833); silhouette 0.469, stability 1.0
-- r0 [learner] **merge** `versus:opponent->versus:contrast`: too few uses to show they differ (centre similarity 0.542)
-- r0 [learner] **merge** `versus:new5->versus:new1`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.15)
-- r0 [learner] **deactivate_sense** `versus:opponent`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `versus:new5`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `very:new1`: the uses of 'very:emphasis' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.821); silhouette 0.217, stability 1.0
-- r0 [learner] **new_sense** `very:new2`: the uses of 'very:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.697); silhouette 0.108, stability 0.823
-- r0 [learner] **new_sense** `via:new1`: the uses of 'via:medium' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.694); silhouette 0.21, stability 0.944
-- r0 [learner] **new_sense** `via:new2`: the uses of 'via:path' form two groups that a context feature tells apart (self=NNP, accuracy 0.982); silhouette 0.376, stability 1.0
-- r0 [learner] **new_sense** `via:new3`: the uses of 'via:new1' form two groups that a context feature tells apart (gov=noun.group, accuracy 0.773); silhouette 0.186, stability 0.592
-- r0 [learner] **merge** `via:new3->via:medium`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.193)
-- r0 [learner] **deactivate_sense** `via:new3`: only 0 of 145 uses fit it
-- r0 [learner] **new_sense** `were:new1`: the uses of 'were:hypothetical' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.735); silhouette 0.108, stability 0.723
-- r0 [learner] **merge** `what:what_about->what:what_if`: too few uses to show they differ (centre similarity 0.711)
-- r0 [learner] **deactivate_sense** `what:what_about`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `whatever:new1`: the uses of 'whatever:vague' form two groups that a context feature tells apart (last, accuracy 0.854); silhouette 0.334, stability 0.663
-- r0 [learner] **new_sense** `when:new1`: the uses of 'when:condition' form two groups that a context feature tells apart (Rclause, accuracy 0.779); silhouette 0.231, stability 0.749
-- r0 [learner] **new_sense** `when:new2`: the uses of 'when:time' form two groups that a context feature tells apart (first, accuracy 0.87); silhouette 0.199, stability 0.754
-- r0 [learner] **new_sense** `when:new3`: the uses of 'when:new2' form two groups that a context feature tells apart (R2pos=PRON+VERB_past, accuracy 0.74); silhouette 0.177, stability 0.967
-- r0 [learner] **new_sense** `when:new4`: the uses of 'when:new1' form two groups that a context feature tells apart (Rclause, accuracy 0.754); silhouette 0.247, stability 0.764
-- r0 [learner] **merge** `when:indirect->when:question`: too few uses to show they differ (centre similarity 0.653)
-- r0 [learner] **merge** `when:new4->when:concession`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.2)
-- r0 [learner] **deactivate_sense** `when:indirect`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `when:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `whenever:new1`: the uses of 'whenever:every_time' form two groups that a context feature tells apart (first, accuracy 0.844); silhouette 0.175, stability 0.802
-- r0 [learner] **new_sense** `where:new1`: the uses of 'where:relative' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.73); silhouette 0.13, stability 0.693
-- r0 [learner] **new_sense** `wherein:new1`: the uses of 'wherein:relative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.833); silhouette 0.209, stability 0.875
-- r0 [learner] **new_sense** `wherein:new2`: the uses of 'wherein:new1' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.815); silhouette 0.138, stability 0.578
-- r0 [learner] **merge** `wherever:question->wherever:no_matter`: too few uses to show they differ (centre similarity 0.408)
-- r0 [learner] **deactivate_sense** `wherever:question`: only 0 of 41 uses fit it
-- r0 [learner] **new_sense** `whether:new1`: the uses of 'whether:regardless' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.748); silhouette 0.188, stability 0.765
-- r0 [learner] **new_sense** `whether:new2`: the uses of 'whether:regardless' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.74); silhouette 0.196, stability 0.665
-- r0 [learner] **new_sense** `whether:new3`: the uses of 'whether:new1' form two groups that a context feature tells apart (R1pos=TO, accuracy 0.888); silhouette 0.186, stability 0.751
-- r0 [learner] **new_sense** `whether:new4`: the uses of 'whether:regardless' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.717); silhouette 0.218, stability 0.722
-- r0 [learner] **new_sense** `whether:new5`: the uses of 'whether:indirect' form two groups that a context feature tells apart (gov=verb.cognition, accuracy 0.705); silhouette 0.12, stability 0.632
-- r0 [learner] **new_sense** `whether:new6`: the uses of 'whether:new2' form two groups that a context feature tells apart (R2pos=PRON+VERB_pres, accuracy 0.751); silhouette 0.174, stability 0.768
-- r0 [learner] **merge** `whether:new2->whether:indirect`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.156)
-- r0 [learner] **merge** `whether:new5->whether:indirect`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.525)
-- r0 [learner] **deactivate_sense** `whether:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `whether:new5`: only 0 of 300 uses fit it
+- r0 [learner] **new_sense** `toward:new2`: the uses of 'toward:location' form two groups that a context feature tells apart (R2pos=DET+NOUN, accuracy 0.709); silhouette 0.192, stability 0.607
+- r0 [learner] **new_sense** `toward:new3`: the uses of 'toward:new2' form two groups that a context feature tells apart (R2pos=DET+NOUN, accuracy 0.767); silhouette 0.144, stability 0.779
+- r0 [learner] **merge** `toward:new3->toward:location`: too few uses to show they differ (centre similarity 0.363)
+- r0 [learner] **deactivate_sense** `toward:new3`: only 0 of 308 uses fit it
+- r0 [learner] **new_sense** `two:new1`: the uses of 'two:pronoun' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.838); silhouette 0.12, stability 0.787
+- r0 [learner] **new_sense** `two:new2`: the uses of 'two:new1' form two groups that a context feature tells apart (L1pos=DET, accuracy 0.786); silhouette 0.118, stability 0.801
+- r0 [learner] **new_sense** `two:new3`: the uses of 'two:time_age' form two groups that a context feature tells apart (obj=noun.time, accuracy 0.697); silhouette 0.14, stability 0.635
+- r0 [learner] **new_sense** `two:new4`: the uses of 'two:time_age' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.849); silhouette 0.195, stability 0.719
+- r0 [learner] **new_sense** `two:new5`: the uses of 'two:new3' form two groups that a context feature tells apart (obj=noun.quantity, accuracy 0.68); silhouette 0.131, stability 0.562
+- r0 [learner] **merge** `two:new4->two:time_age`: too few uses to show they differ (centre similarity 0.33)
+- r0 [learner] **merge** `two:new1->two:cardinal`: no general context feature tells them apart (best obj=noun.object, 0.56) (centre similarity 0.001)
+- r0 [learner] **deactivate_sense** `two:new1`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `two:new4`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `under:new1`: the uses of 'under:authority' form two groups that a context feature tells apart (first, accuracy 0.826); silhouette 0.165, stability 0.746
+- r0 [learner] **new_sense** `under:new2`: the uses of 'under:new1' form two groups that a context feature tells apart (obj=noun.state, accuracy 0.731); silhouette 0.197, stability 0.896
+- r0 [learner] **new_sense** `under:new3`: the uses of 'under:new1' form two groups that a context feature tells apart (Rclause, accuracy 0.828); silhouette 0.255, stability 1.0
+- r0 [learner] **merge** `under:particle->under:adverb`: too few uses to show they differ (centre similarity 0.538)
+- r0 [learner] **merge** `under:new1->under:name_heading`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.026)
+- r0 [learner] **merge** `under:new3->under:name_heading`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.026)
+- r0 [learner] **deactivate_sense** `under:particle`: only 0 of 341 uses fit it
+- r0 [learner] **deactivate_sense** `under:new1`: only 0 of 341 uses fit it
+- r0 [learner] **deactivate_sense** `under:new3`: only 0 of 341 uses fit it
+- r0 [learner] **merge** `underneath:content_use->underneath:adverb`: too few uses to show they differ (centre similarity 0.294)
+- r0 [learner] **deactivate_sense** `underneath:content_use`: only 0 of 40 uses fit it
+- r0 [learner] **new_sense** `unlike:new1`: the uses of 'unlike:contrast' form two groups that a context feature tells apart (first, accuracy 0.975); silhouette 0.246, stability 0.721
+- r0 [learner] **new_sense** `until:new1`: the uses of 'until:not_until' form two groups that a context feature tells apart (Rclause, accuracy 0.826); silhouette 0.232, stability 0.9
+- r0 [learner] **merge** `until:new1->until:subordinator`: no general context feature tells them apart (best govpos=VERB_base, 0.59) (centre similarity 0.095)
+- r0 [learner] **deactivate_sense** `until:new1`: only 0 of 330 uses fit it
+- r0 [learner] **new_sense** `unto:new1`: the uses of 'unto:recipient' form two groups that a context feature tells apart (gov=verb.communication, accuracy 0.854); silhouette 0.294, stability 0.875
+- r0 [learner] **merge** `up:content_use->up:adverb_increase`: too few uses to show they differ (centre similarity 0.542)
+- r0 [learner] **merge** `up:along_further->up:path_upward`: too few uses to show they differ (centre similarity 0.439)
+- r0 [learner] **deactivate_sense** `up:along_further`: only 0 of 360 uses fit it
+- r0 [learner] **deactivate_sense** `up:content_use`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `upon:new1`: the uses of 'upon:goal' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.753); silhouette 0.104, stability 0.562
+- r0 [learner] **merge** `upon:accumulation->upon:once_upon`: too few uses to show they differ (centre similarity 0.46)
+- r0 [learner] **merge** `upon:new1->upon:goal`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.137)
+- r0 [learner] **deactivate_sense** `upon:accumulation`: only 0 of 351 uses fit it
+- r0 [learner] **deactivate_sense** `upon:new1`: only 0 of 351 uses fit it
+- r0 [learner] **new_sense** `us:new1`: the uses of 'us:object' form two groups that a context feature tells apart (self=PRP, accuracy 0.934); silhouette 0.187, stability 1.0
+- r0 [learner] **new_sense** `us:new2`: the uses of 'us:hortative' form two groups that a context feature tells apart (gov=verb.social, accuracy 0.921); silhouette 0.198, stability 0.905
+- r0 [learner] **new_sense** `versus:new1`: the uses of 'versus:contrast' form two groups that a context feature tells apart (self=NN, accuracy 0.808); silhouette 0.303, stability 0.994
+- r0 [learner] **new_sense** `versus:new2`: the uses of 'versus:new1' form two groups that a context feature tells apart (self=NN, accuracy 0.766); silhouette 0.295, stability 0.812
+- r0 [learner] **new_sense** `versus:new3`: the uses of 'versus:opponent' form two groups that a context feature tells apart (R2pos=NUM+NOUN, accuracy 0.958); silhouette 0.395, stability 0.688
+- r0 [learner] **new_sense** `versus:new4`: the uses of 'versus:opponent' form two groups that a context feature tells apart (R2pos=NOUN+NUM, accuracy 0.931); silhouette 0.325, stability 0.76
+- r0 [learner] **new_sense** `very:new1`: the uses of 'very:emphasis' form two groups that a context feature tells apart (R1pos=NOUN, accuracy 0.831); silhouette 0.219, stability 1.0
+- r0 [learner] **new_sense** `very:new2`: the uses of 'very:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.725); silhouette 0.106, stability 0.7
+- r0 [learner] **new_sense** `via:new1`: the uses of 'via:medium' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.69); silhouette 0.211, stability 0.75
+- r0 [learner] **new_sense** `via:new2`: the uses of 'via:new1' form two groups that a context feature tells apart (gov=noun.group, accuracy 0.773); silhouette 0.186, stability 0.592
+- r0 [learner] **new_sense** `via:new3`: the uses of 'via:path' form two groups that a context feature tells apart (self=IN, accuracy 0.976); silhouette 0.406, stability 0.864
+- r0 [learner] **merge** `via:new2->via:medium`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.106)
+- r0 [learner] **deactivate_sense** `via:new2`: only 0 of 150 uses fit it
+- r0 [learner] **new_sense** `was:new1`: the uses of 'was:progressive' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.861); silhouette 0.14, stability 0.774
+- r0 [learner] **new_sense** `we:new1`: the uses of 'we:speaker' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.775); silhouette 0.144, stability 0.957
+- r0 [learner] **new_sense** `we:new2`: the uses of 'we:generic' form two groups that a context feature tells apart (R1pos=VERB_pres, accuracy 0.741); silhouette 0.149, stability 0.681
+- r0 [learner] **new_sense** `we:new3`: the uses of 'we:new1' form two groups that a context feature tells apart (first, accuracy 0.757); silhouette 0.151, stability 0.71
+- r0 [learner] **new_sense** `were:new1`: the uses of 'were:existential' form two groups that a context feature tells apart (L1pos=EX, accuracy 0.743); silhouette 0.188, stability 0.82
+- r0 [learner] **merge** `what:what_about->what:what_if`: too few uses to show they differ (centre similarity 0.712)
+- r0 [learner] **deactivate_sense** `what:what_about`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `whatever:new1`: the uses of 'whatever:vague' form two groups that a context feature tells apart (last, accuracy 0.854); silhouette 0.351, stability 1.0
+- r0 [learner] **new_sense** `when:new1`: the uses of 'when:condition' form two groups that a context feature tells apart (Rclause, accuracy 0.756); silhouette 0.222, stability 0.676
+- r0 [learner] **new_sense** `when:new2`: the uses of 'when:new1' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.691); silhouette 0.261, stability 0.875
+- r0 [learner] **new_sense** `when:new3`: the uses of 'when:condition' form two groups that a context feature tells apart (first, accuracy 0.808); silhouette 0.168, stability 0.848
+- r0 [learner] **new_sense** `when:new4`: the uses of 'when:new3' form two groups that a context feature tells apart (R2pos=PRON+VERB_past, accuracy 0.707); silhouette 0.187, stability 0.869
+- r0 [learner] **new_sense** `when:new5`: the uses of 'when:new1' form two groups that a context feature tells apart (R1pos=VERB_ing, accuracy 0.853); silhouette 0.176, stability 0.591
+- r0 [learner] **merge** `when:indirect->when:question`: too few uses to show they differ (centre similarity 0.656)
+- r0 [learner] **deactivate_sense** `when:indirect`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `whenever:new1`: the uses of 'whenever:every_time' form two groups that a context feature tells apart (first, accuracy 0.848); silhouette 0.176, stability 0.689
+- r0 [learner] **new_sense** `where:new1`: the uses of 'where:relative' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.724); silhouette 0.131, stability 0.849
+- r0 [learner] **new_sense** `where:new2`: the uses of 'where:condition' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.795); silhouette 0.225, stability 0.855
+- r0 [learner] **new_sense** `where:new3`: the uses of 'where:new1' form two groups that a context feature tells apart (R2pos=PRON+VERB_past, accuracy 0.773); silhouette 0.112, stability 0.647
+- r0 [learner] **new_sense** `where:new4`: the uses of 'where:new1' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.812); silhouette 0.132, stability 0.707
+- r0 [learner] **merge** `where:new4->where:relative`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.442)
+- r0 [learner] **merge** `where:new1->where:condition`: no general context feature tells them apart (best gov=noun.act, 0.61) (centre similarity 0.065)
+- r0 [learner] **deactivate_sense** `where:new1`: only 0 of 335 uses fit it
+- r0 [learner] **deactivate_sense** `where:new4`: only 0 of 335 uses fit it
+- r0 [learner] **new_sense** `whereas:new1`: the uses of 'whereas:legal' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.792); silhouette 0.371, stability 1.0
+- r0 [learner] **new_sense** `whereas:new2`: the uses of 'whereas:new1' form two groups that a context feature tells apart (Rclause, accuracy 0.833); silhouette 0.239, stability 0.72
+- r0 [learner] **new_sense** `whereas:new3`: the uses of 'whereas:contrast' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.723); silhouette 0.197, stability 0.589
+- r0 [learner] **merge** `whereas:new3->whereas:contrast`: too few uses to show they differ (centre similarity 0.302)
+- r0 [learner] **deactivate_sense** `whereas:new3`: only 0 of 77 uses fit it
+- r0 [learner] **new_sense** `wherein:new1`: the uses of 'wherein:relative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.792); silhouette 0.206, stability 0.761
+- r0 [learner] **new_sense** `wherein:new2`: the uses of 'wherein:new1' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.854); silhouette 0.129, stability 0.579
+- r0 [learner] **merge** `wherever:question->wherever:no_matter`: too few uses to show they differ (centre similarity 0.407)
+- r0 [learner] **deactivate_sense** `wherever:question`: only 0 of 42 uses fit it
+- r0 [learner] **new_sense** `whether:new1`: the uses of 'whether:regardless' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.752); silhouette 0.162, stability 0.678
+- r0 [learner] **new_sense** `whether:new2`: the uses of 'whether:regardless' form two groups that a context feature tells apart (Rclause, accuracy 0.736); silhouette 0.199, stability 0.773
+- r0 [learner] **new_sense** `whether:new3`: the uses of 'whether:new1' form two groups that a context feature tells apart (R1pos=TO, accuracy 0.877); silhouette 0.19, stability 0.984
+- r0 [learner] **new_sense** `whether:new4`: the uses of 'whether:regardless' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.755); silhouette 0.223, stability 0.702
+- r0 [learner] **new_sense** `whether:new5`: the uses of 'whether:new3' form two groups that a context feature tells apart (R2pos=TO+VERB_base, accuracy 0.761); silhouette 0.213, stability 0.703
 - r0 [learner] **merge** `whichever:no_matter->whichever:free_relative`: too few uses to show they differ (centre similarity 0.129)
 - r0 [learner] **deactivate_sense** `whichever:no_matter`: only 0 of 12 uses fit it
+- r0 [learner] **new_sense** `while:new1`: the uses of 'while:simultaneous' form two groups that a context feature tells apart (Rclause, accuracy 0.91); silhouette 0.146, stability 0.897
 - r0 [learner] **new_sense** `whilst:new1`: the uses of 'whilst:contrast' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.804); silhouette 0.312, stability 0.914
-- r0 [learner] **new_sense** `who:new1`: the uses of 'who:relative' form two groups that a context feature tells apart (gov=noun.person, accuracy 0.7); silhouette 0.13, stability 0.942
-- r0 [learner] **new_sense** `whom:new1`: the uses of 'whom:relative' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.709); silhouette 0.144, stability 0.77
-- r0 [learner] **new_sense** `whom:new2`: the uses of 'whom:question' form two groups that a context feature tells apart (obj=name, accuracy 0.737); silhouette 0.285, stability 0.615
-- r0 [learner] **new_sense** `whom:new3`: the uses of 'whom:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.696); silhouette 0.106, stability 0.568
-- r0 [learner] **new_sense** `whom:new4`: the uses of 'whom:new2' form two groups that a context feature tells apart (L1pos=TO, accuracy 0.826); silhouette 0.238, stability 0.565
-- r0 [learner] **new_sense** `whom:new5`: the uses of 'whom:new4' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.784); silhouette 0.117, stability 0.589
-- r0 [learner] **new_sense** `whom:new6`: the uses of 'whom:new5' form two groups that a context feature tells apart (R1pos=VERB_past, accuracy 0.913); silhouette 0.188, stability 0.76
-- r0 [learner] **merge** `whom:new4->whom:relative`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.194)
-- r0 [learner] **deactivate_sense** `whom:new4`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `whose:new1`: the uses of 'whose:relative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.82); silhouette 0.107, stability 0.558
-- r0 [learner] **new_sense** `whose:new2`: the uses of 'whose:relative' form two groups that a context feature tells apart (gov=noun.person, accuracy 0.695); silhouette 0.11, stability 0.638
-- r0 [learner] **new_sense** `why:new1`: the uses of 'why:question' form two groups that a context feature tells apart (first, accuracy 0.75); silhouette 0.217, stability 0.873
-- r0 [learner] **new_sense** `why:new2`: the uses of 'why:new1' form two groups that a context feature tells apart (R1pos=MODAL, accuracy 0.838); silhouette 0.185, stability 0.623
-- r0 [learner] **new_sense** `why:new3`: the uses of 'why:indirect' form two groups that a context feature tells apart (Rclause, accuracy 0.746); silhouette 0.169, stability 0.714
-- r0 [learner] **new_sense** `why:new4`: the uses of 'why:question' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.941); silhouette 0.195, stability 0.588
-- r0 [learner] **new_sense** `why:new5`: the uses of 'why:relative' form two groups that a context feature tells apart (govpos=VERB_pres, accuracy 0.971); silhouette 0.342, stability 0.931
-- r0 [learner] **new_sense** `will:new1`: the uses of 'will:habitual' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.736); silhouette 0.163, stability 0.972
-- r0 [learner] **merge** `with:cause->with:filling`: too few uses to show they differ (centre similarity 0.441)
-- r0 [learner] **deactivate_sense** `with:cause`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `within:new1`: the uses of 'within:duration' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.762); silhouette 0.237, stability 0.796
-- r0 [learner] **new_sense** `without:new1`: the uses of 'without:condition' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.708); silhouette 0.158, stability 0.694
-- r0 [learner] **new_sense** `without:new2`: the uses of 'without:new1' form two groups that a context feature tells apart (objpos=NOUN, accuracy 0.717); silhouette 0.157, stability 0.684
-- r0 [learner] **merge** `without:new1->without:manner`: no general context feature tells them apart (best govpos=VERB_past, 0.60) (centre similarity 0.047)
-- r0 [learner] **deactivate_sense** `without:new1`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `worth:new1`: the uses of 'worth:deserving' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.89); silhouette 0.133, stability 0.835
-- r0 [learner] **new_sense** `worth:new2`: the uses of 'worth:new1' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.858); silhouette 0.119, stability 0.617
-- r0 [learner] **new_sense** `worth:new3`: the uses of 'worth:value' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.938); silhouette 0.198, stability 0.95
-- r0 [learner] **new_sense** `worth:new4`: the uses of 'worth:content_noun' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.887); silhouette 0.396, stability 1.0
-- r0 [learner] **new_sense** `worth:new5`: the uses of 'worth:new3' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.9); silhouette 0.17, stability 0.835
-- r0 [learner] **new_sense** `worth:new6`: the uses of 'worth:new1' form two groups that a context feature tells apart (govpos=VERB_pres, accuracy 0.719); silhouette 0.137, stability 0.584
-- r0 [learner] **merge** `worth:new5->worth:value`: too few uses to show they differ (centre similarity 0.582)
-- r0 [learner] **merge** `worth:new2->worth:deserving`: too few uses to show they differ (centre similarity 0.569)
-- r0 [learner] **merge** `worth:new1->worth:deserving`: too few uses to show they differ (centre similarity 0.643)
-- r0 [learner] **merge** `worth:new6->worth:deserving`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.561)
-- r0 [learner] **deactivate_sense** `worth:new1`: only 0 of 299 uses fit it
-- r0 [learner] **deactivate_sense** `worth:new2`: only 0 of 299 uses fit it
-- r0 [learner] **deactivate_sense** `worth:new5`: only 0 of 299 uses fit it
-- r0 [learner] **deactivate_sense** `worth:new6`: only 0 of 299 uses fit it
-- r0 [learner] **new_sense** `would:new1`: the uses of 'would:conditional' form two groups that a context feature tells apart (R2pos=VERB_base+VERB_pp, accuracy 0.846); silhouette 0.227, stability 1.0
-- r0 [learner] **new_sense** `would:new2`: the uses of 'would:conditional' form two groups that a context feature tells apart (R2pos=VERB_base+VERB_pp, accuracy 0.747); silhouette 0.237, stability 0.806
-- r0 [learner] **new_sense** `would:new3`: the uses of 'would:new2' form two groups that a context feature tells apart (R2pos=VERB_base+VERB_pp, accuracy 0.811); silhouette 0.154, stability 0.842
-- r0 [learner] **merge** `would:new3->would:request`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.273)
-- r0 [learner] **merge** `would:new2->would:request`: no general context feature tells them apart (best objpos=PRON, 0.62) (centre similarity 0.167)
-- r0 [learner] **deactivate_sense** `would:new2`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `would:new3`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `yes:new1`: the uses of 'yes:discourse' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.77); silhouette 0.18, stability 0.865
-- r0 [learner] **new_sense** `yes:new2`: the uses of 'yes:discourse' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.973); silhouette 0.234, stability 0.711
-- r0 [learner] **new_sense** `yet:new1`: the uses of 'yet:not_yet' form two groups that a context feature tells apart (R1pos=VERB_pp, accuracy 0.85); silhouette 0.21, stability 0.8
-- r0 [learner] **new_sense** `yet:new2`: the uses of 'yet:contrast' form two groups that a context feature tells apart (first, accuracy 0.802); silhouette 0.184, stability 0.934
-- r0 [learner] **new_sense** `yet:new3`: the uses of 'yet:new2' form two groups that a context feature tells apart (first, accuracy 0.866); silhouette 0.188, stability 0.582
-- r0 [learner] **new_sense** `yet:new4`: the uses of 'yet:new2' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.793); silhouette 0.194, stability 0.892
-- r0 [learner] **new_sense** `yet:new5`: the uses of 'yet:not_yet' form two groups that a context feature tells apart (last, accuracy 0.966); silhouette 0.231, stability 0.865
+- r0 [learner] **new_sense** `who:new1`: the uses of 'who:relative' form two groups that a context feature tells apart (gov=noun.person, accuracy 0.688); silhouette 0.123, stability 0.86
+- r0 [learner] **new_sense** `whom:new1`: the uses of 'whom:question' form two groups that a context feature tells apart (L1pos=TO, accuracy 0.682); silhouette 0.146, stability 0.757
+- r0 [learner] **new_sense** `whom:new2`: the uses of 'whom:question' form two groups that a context feature tells apart (obj=name, accuracy 0.737); silhouette 0.279, stability 0.665
+- r0 [learner] **new_sense** `whom:new3`: the uses of 'whom:new1' form two groups that a context feature tells apart (L1pos=ADP, accuracy 0.775); silhouette 0.101, stability 0.56
+- r0 [learner] **new_sense** `whose:new1`: the uses of 'whose:relative' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.853); silhouette 0.108, stability 0.819
+- r0 [learner] **new_sense** `whose:new2`: the uses of 'whose:new1' form two groups that a context feature tells apart (obj=noun.communication, accuracy 0.732); silhouette 0.114, stability 0.575
+- r0 [learner] **new_sense** `why:new1`: the uses of 'why:question' form two groups that a context feature tells apart (first, accuracy 0.73); silhouette 0.214, stability 0.931
+- r0 [learner] **new_sense** `why:new2`: the uses of 'why:new1' form two groups that a context feature tells apart (R1pos=MODAL, accuracy 0.777); silhouette 0.204, stability 0.75
+- r0 [learner] **new_sense** `why:new3`: the uses of 'why:interjection' form two groups that a context feature tells apart (last, accuracy 0.875); silhouette 0.308, stability 0.6
+- r0 [learner] **new_sense** `why:new4`: the uses of 'why:interjection' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.938); silhouette 0.205, stability 0.85
+- r0 [learner] **new_sense** `why:new5`: the uses of 'why:question' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.944); silhouette 0.216, stability 0.819
+- r0 [learner] **new_sense** `why:new6`: the uses of 'why:indirect' form two groups that a context feature tells apart (last, accuracy 0.692); silhouette 0.168, stability 0.597
+- r0 [learner] **new_sense** `why:new7`: the uses of 'why:relative' form two groups that a context feature tells apart (govpos=VERB_pres, accuracy 0.974); silhouette 0.356, stability 0.798
+- r0 [learner] **new_sense** `will:new1`: the uses of 'will:habitual' form two groups that a context feature tells apart (govpos=NOUN, accuracy 0.753); silhouette 0.135, stability 0.621
+- r0 [learner] **merge** `will:new1->will:prediction`: no general context feature tells them apart (best R2pos=ADV+VERB_base, 0.60) (centre similarity 0.012)
+- r0 [learner] **deactivate_sense** `will:new1`: only 0 of 360 uses fit it
+- r0 [learner] **new_sense** `within:new1`: the uses of 'within:duration' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.732); silhouette 0.232, stability 0.565
+- r0 [learner] **new_sense** `worth:new1`: the uses of 'worth:deserving' form two groups that a context feature tells apart (objpos=VERB_ing, accuracy 0.892); silhouette 0.13, stability 0.713
+- r0 [learner] **new_sense** `worth:new2`: the uses of 'worth:value' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.922); silhouette 0.193, stability 0.913
+- r0 [learner] **new_sense** `worth:new3`: the uses of 'worth:content_noun' form two groups that a context feature tells apart (R1pos=ADP, accuracy 0.887); silhouette 0.396, stability 1.0
+- r0 [learner] **new_sense** `worth:new4`: the uses of 'worth:new2' form two groups that a context feature tells apart (L1pos=NOUN, accuracy 0.892); silhouette 0.164, stability 0.72
+- r0 [learner] **merge** `worth:new4->worth:value`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.579)
+- r0 [learner] **merge** `worth:new1->worth:deserving`: no general context feature tells them apart (best None, 0.50) (centre similarity 0.571)
+- r0 [learner] **deactivate_sense** `worth:new1`: only 0 of 305 uses fit it
+- r0 [learner] **deactivate_sense** `worth:new4`: only 0 of 305 uses fit it
+- r0 [learner] **new_sense** `would:new1`: the uses of 'would:conditional' form two groups that a context feature tells apart (R2pos=VERB_base+VERB_pp, accuracy 0.846); silhouette 0.221, stability 0.963
+- r0 [learner] **new_sense** `would:new2`: the uses of 'would:conditional' form two groups that a context feature tells apart (R2pos=VERB_base+VERB_pp, accuracy 0.772); silhouette 0.256, stability 0.827
+- r0 [learner] **new_sense** `yes:new1`: the uses of 'yes:discourse' form two groups that a context feature tells apart (L1pos=PUNCT, accuracy 0.759); silhouette 0.181, stability 0.862
+- r0 [learner] **new_sense** `yes:new2`: the uses of 'yes:noun' form two groups that a context feature tells apart (self=NN, accuracy 0.737); silhouette 0.226, stability 0.583
+- r0 [learner] **new_sense** `yes:new3`: the uses of 'yes:new2' form two groups that a context feature tells apart (first, accuracy 0.72); silhouette 0.262, stability 0.586
+- r0 [learner] **merge** `yes:answer->yes:noun`: too few uses to show they differ (centre similarity 0.399)
+- r0 [learner] **deactivate_sense** `yes:answer`: only 0 of 323 uses fit it
+- r0 [learner] **new_sense** `yet:new1`: the uses of 'yet:not_yet' form two groups that a context feature tells apart (last, accuracy 0.883); silhouette 0.22, stability 0.626
+- r0 [learner] **new_sense** `yet:new2`: the uses of 'yet:contrast' form two groups that a context feature tells apart (first, accuracy 0.757); silhouette 0.177, stability 0.93
+- r0 [learner] **new_sense** `yet:new3`: the uses of 'yet:new2' form two groups that a context feature tells apart (first, accuracy 0.866); silhouette 0.2, stability 0.596
+- r0 [learner] **new_sense** `yet:new4`: the uses of 'yet:new2' form two groups that a context feature tells apart (L1pos=CONJ, accuracy 0.734); silhouette 0.176, stability 0.89
+- r0 [learner] **new_sense** `yet:new5`: the uses of 'yet:not_yet' form two groups that a context feature tells apart (last, accuracy 0.934); silhouette 0.24, stability 0.656
 - r0 [learner] **merge** `yet:remaining->yet:not_yet`: too few uses to show they differ (centre similarity 0.615)
-- r0 [learner] **merge** `yet:superlative->yet:not_yet`: too few uses to show they differ (centre similarity 0.466)
-- r0 [learner] **deactivate_sense** `yet:remaining`: only 0 of 300 uses fit it
-- r0 [learner] **deactivate_sense** `yet:superlative`: only 0 of 300 uses fit it
-- r0 [learner] **new_sense** `you:new1`: the uses of 'you:subject' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.696); silhouette 0.146, stability 0.716
-- r0 [learner] **new_sense** `yours:new1`: the uses of 'yours:letter_closing' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.908); silhouette 0.158, stability 0.558
+- r0 [learner] **merge** `yet:new5->yet:superlative`: too few uses to show they differ (centre similarity 0.469)
+- r0 [learner] **merge** `yet:superlative->yet:not_yet`: too few uses to show they differ (centre similarity 0.485)
+- r0 [learner] **deactivate_sense** `yet:remaining`: only 0 of 329 uses fit it
+- r0 [learner] **deactivate_sense** `yet:superlative`: only 0 of 329 uses fit it
+- r0 [learner] **deactivate_sense** `yet:new5`: only 0 of 329 uses fit it
+- r0 [learner] **new_sense** `you:new1`: the uses of 'you:subject' form two groups that a context feature tells apart (R1pos=VERB_base, accuracy 0.778); silhouette 0.156, stability 0.776
+- r0 [learner] **new_sense** `yours:new1`: the uses of 'yours:letter_closing' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.908); silhouette 0.158, stability 0.581
 - r0 [learner] **new_sense** `yours:new2`: the uses of 'yours:new1' form two groups that a context feature tells apart (gov=verb.stative, accuracy 0.854); silhouette 0.21, stability 0.647
+- r0 [learner] **name_sense** `a:new1`: named 'Characteristic (discovered): after 'be', attached to a being/state verb'
 - r0 [learner] **name_sense** `about:new1`: named 'approximately - variant: right before a number, before a number then a noun'
-- r0 [learner] **name_sense** `above:new1`: named 'Whole (discovered): right before 'all', right before a determiner'
-- r0 [learner] **name_sense** `according to:new1`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `according to:new2`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `according to:new3`: named 'Exception (discovered): with 'word' after it, after 'do''
-- r0 [learner] **name_sense** `according to:new4`: named 'as stated by a source - variant: in varied contexts'
-- r0 [learner] **name_sense** `according to:new5`: named 'as stated by a source - variant: followed by a name, before a name'
-- r0 [learner] **name_sense** `according to:new6`: named 'StartTime (discovered): right before 'all', it acts as an -ing verb'
-- r0 [learner] **name_sense** `according to:new7`: named 'in accordance with, depending on - variant: in varied contexts'
-- r0 [learner] **name_sense** `according to:new8`: named 'as stated by a source - variant: in varied contexts'
-- r0 [learner] **name_sense** `according to:new9`: named 'Contrast (discovered): right after ',', right after punctuation'
-- r0 [learner] **name_sense** `according to:new10`: named 'Ensemble (discovered): before a possessive then a noun, right before 'their''
+- r0 [learner] **name_sense** `about:new2`: named 'approximately - variant: in varied contexts'
+- r0 [learner] **name_sense** `above:new1`: named 'Path (discovered): right before 'all', right before a determiner'
+- r0 [learner] **name_sense** `according to:new1`: named 'Exception (discovered): right before a possessive, before a possessive then a noun'
+- r0 [learner] **name_sense** `according to:new2`: named 'as stated by a source - variant: right after punctuation, right after ',''
+- r0 [learner] **name_sense** `according to:new3`: named 'Causer (discovered): right before a determiner, before a determiner then a noun'
 - r0 [learner] **name_sense** `across:new1`: named 'Org (discovered): followed by a name, before a name'
-- r0 [learner] **name_sense** `across:new2`: named 'Ensemble (discovered): followed by a noun, right before a possessive'
-- r0 [learner] **name_sense** `after:new1`: named 'Org (discovered): before a whole clause (subject + verb), followed by a name'
-- r0 [learner] **name_sense** `after:new2`: named 'Ensemble (discovered): before a determiner then a number, right before 'a''
-- r0 [learner] **name_sense** `after:new3`: named 'Means (discovered): it acts as a preposition/subordinator, attached to a noun'
+- r0 [learner] **name_sense** `after:new1`: named 'Org (discovered): it acts as a preposition/subordinator, before a whole clause (subject + verb)'
+- r0 [learner] **name_sense** `after:new2`: named 'Relative (discovered): attached to a time word, attached to a noun'
+- r0 [learner] **name_sense** `after:new3`: named 'Means (discovered): before a determiner then a number, right before 'a''
+- r0 [learner] **name_sense** `after:new4`: named 'Purpose (discovered): it acts as a preposition/subordinator, right before a noun'
 - r0 [learner] **name_sense** `against:new1`: named 'Recipient (discovered): right before a pronoun, followed by a pronoun'
 - r0 [learner] **name_sense** `against:new2`: named 'compared with, measured against - variant: right before a number, followed by a number'
+- r0 [learner] **name_sense** `against:new3`: named 'Whole (discovered): right after a preposition, right after 'over''
 - r0 [learner] **name_sense** `ahead of:new1`: named 'before - variant: in varied contexts'
-- r0 [learner] **name_sense** `all:new1`: named 'Circumstance (discovered): followed by a noun, it acts as a predeterminer'
-- r0 [learner] **name_sense** `along:new1`: named 'Org (discovered): it acts as a preposition/subordinator, right before a name'
-- r0 [learner] **name_sense** `along with:new1`: named 'FreeRelative (discovered): attached to a motion verb, followed by a pronoun'
-- r0 [learner] **name_sense** `also:new1`: named 'Yet (discovered): it acts as an adverb, after 'be''
-- r0 [learner] **name_sense** `also:new2`: named 'new use: right before 'said', before a whole clause (subject + verb)'
-- r0 [learner] **name_sense** `also:new3`: named 'Cleft (discovered): it acts as an adverb, right before a present-tense verb'
-- r0 [learner] **name_sense** `always:new1`: named 'Classifying (discovered): after 'be', attached to a being/state verb'
-- r0 [learner] **name_sense** `always:new2`: named 'Recent (discovered): right before a past participle, after 'have''
-- r0 [learner] **name_sense** `always:new3`: named 'Locative (discovered): right after a modal verb, right before a base-form verb'
-- r0 [learner] **name_sense** `always:new4`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `am:new1`: named 'a.m. / AM radio - variant: in varied contexts'
-- r0 [learner] **name_sense** `am:new2`: named 'Role (discovered): it acts as a verb, right after a pronoun'
-- r0 [learner] **name_sense** `am:new3`: named 'linking verb (I) - variant: in varied contexts'
-- r0 [learner] **name_sense** `among:new1`: named 'one of a group - variant: at the start of the sentence, before an adjective then a noun'
-- r0 [learner] **name_sense** `among:new2`: named 'Simultaneous (discovered): it acts as a preposition/subordinator, followed by a noun'
-- r0 [learner] **name_sense** `another:new1`: named 'Expletive (discovered): at the start of the sentence, it acts as a determiner'
-- r0 [learner] **name_sense** `another:new2`: named 'new use: it acts as a determiner, right before a noun'
-- r0 [learner] **name_sense** `anybody:new1`: named 'Proportion (discovered): right after a preposition, right before 'else''
-- r0 [learner] **name_sense** `anything:new1`: named 'Substitute (discovered): at the end of a clause, right before punctuation'
-- r0 [learner] **name_sense** `anything:new2`: named 'Exhaustive (discovered): it acts as a noun, right after a preposition'
+- r0 [learner] **name_sense** `all:new1`: named 'Possession (discovered): followed by a noun, it acts as a predeterminer'
+- r0 [learner] **name_sense** `along:new1`: named 'Org (discovered): it acts as a preposition/subordinator, followed by a noun'
+- r0 [learner] **name_sense** `along with:new1`: named 'Comparison (discovered): followed by a pronoun, before a pronoun'
+- r0 [learner] **name_sense** `also:new1`: named 'Recent (discovered): it acts as an adverb, after 'be''
+- r0 [learner] **name_sense** `also:new2`: named 'new use: right before 'said', right before a past-tense verb'
+- r0 [learner] **name_sense** `also:new3`: named 'Emphatic (discovered): it acts as an adverb, right before a present-tense verb'
+- r0 [learner] **name_sense** `also:new4`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `always:new1`: named 'Recent (discovered): right before a past participle, after 'have''
+- r0 [learner] **name_sense** `always:new2`: named 'Copula (discovered): it acts as an adverb, right before a base-form verb'
+- r0 [learner] **name_sense** `always:new3`: named 'at all times - variant: in varied contexts'
+- r0 [learner] **name_sense** `am:new1`: named 'Source (discovered): it acts as a verb, right after a pronoun'
+- r0 [learner] **name_sense** `am:new2`: named 'Also (discovered): right after ''', after 'ma''
+- r0 [learner] **name_sense** `and:new1`: named 'Result (discovered): right after punctuation, right after ',''
+- r0 [learner] **name_sense** `another:new1`: named 'Kind (discovered): right before a noun, followed by a noun'
+- r0 [learner] **name_sense** `another:new2`: named 'one more - variant: it acts as a determiner, followed by a noun'
+- r0 [learner] **name_sense** `another:new3`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `another:new4`: named 'one more - variant: in varied contexts'
+- r0 [learner] **name_sense** `another:new5`: named 'Honorific (discovered): before a person word, at the start of the sentence'
+- r0 [learner] **name_sense** `another:new6`: named 'Expletive (discovered): at the start of the sentence, followed by a noun'
+- r0 [learner] **name_sense** `any:new1`: named 'Kind (discovered): followed by a noun, right before a noun'
+- r0 [learner] **name_sense** `any:new2`: named 'any at all (questions, negatives) - variant: in varied contexts'
+- r0 [learner] **name_sense** `anybody:new1`: named 'Generic (discovered): right after a preposition, right before 'else''
+- r0 [learner] **name_sense** `anything:new1`: named 'Substitute (discovered): it acts as a noun, attached to a base-form verb'
 - r0 [learner] **name_sense** `are:new1`: named 'Intensifier (discovered): it acts as a verb, attached to a noun'
-- r0 [learner] **name_sense** `are:new2`: named 'Deduction (discovered): right after 'you', right after a pronoun'
-- r0 [learner] **name_sense** `are:new3`: named 'Request (discovered): followed by a pronoun, before a pronoun'
-- r0 [learner] **name_sense** `are:new4`: named 'Existential (discovered): right after 'these', right before 'the''
-- r0 [learner] **name_sense** `around:new1`: named 'Formula (discovered): it acts as a preposition/subordinator, followed by a name'
+- r0 [learner] **name_sense** `are:new2`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `are:new3`: named 'Emphasis (discovered): right after 'these', right before 'the''
+- r0 [learner] **name_sense** `are:new4`: named 'Deduction (discovered): right after a pronoun, right after 'you''
+- r0 [learner] **name_sense** `are:new5`: named 'Request (discovered): followed by a pronoun, before a pronoun'
+- r0 [learner] **name_sense** `around:new1`: named 'Identity (discovered): right before a name, it acts as a preposition/subordinator'
+- r0 [learner] **name_sense** `as:new1`: named 'Reformulation (discovered): it acts as a preposition/subordinator, followed by a noun'
+- r0 [learner] **name_sense** `as:new2`: named 'adjective + as (although) - variant: attached to a noun, attached to adj.all'
+- r0 [learner] **name_sense** `as:new3`: named 'adjective + as (although) - variant: in varied contexts'
+- r0 [learner] **name_sense** `as:new4`: named 'new use: in varied contexts'
 - r0 [learner] **name_sense** `as for:new1`: named 'Recipient (discovered): followed by a pronoun, before a pronoun'
 - r0 [learner] **name_sense** `as for:new2`: named 'Ensemble (discovered): attached to a noun, attached to an adjective'
 - r0 [learner] **name_sense** `as for:new3`: named 'concerning (introducing a new topic) - variant: right after a conjunction, right after 'and''
 - r0 [learner] **name_sense** `as for:new4`: named 'Source (discovered): right after a number, before a determiner then a noun'
 - r0 [learner] **name_sense** `as if:new1`: named 'Question (discovered): it acts as a preposition/subordinator, right after ',''
-- r0 [learner] **name_sense** `as if:new2`: named 'Explanation (discovered): right after punctuation, right after ',''
-- r0 [learner] **name_sense** `as long as:new1`: named 'Reformulation (discovered): it acts as an adverb, before a whole clause (subject + verb)'
-- r0 [learner] **name_sense** `as long as:new2`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `as if:new2`: named 'Circumstance (discovered): right after punctuation, before a whole clause (subject + verb)'
+- r0 [learner] **name_sense** `as if:new3`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `as if:new4`: named 'seem as if - variant: in varied contexts'
+- r0 [learner] **name_sense** `as long as:new1`: named 'Discourse (discovered): at the start of the sentence, it acts as an adverb'
 - r0 [learner] **name_sense** `as of:new1`: named 'at a point in time (status) - variant: before a name then a number, followed by a name'
 - r0 [learner] **name_sense** `as of:new2`: named 'Org (discovered): right after a noun, right before a name'
 - r0 [learner] **name_sense** `as soon as:new1`: named 'Simultaneous (discovered): before a whole clause (subject + verb), before a pronoun then a past-tense verb'
 - r0 [learner] **name_sense** `as soon as:new2`: named 'immediately when - variant: right before an adjective, right before 'possible''
-- r0 [learner] **name_sense** `as soon as:new3`: named 'Request (discovered): before a pronoun then a modal verb, right before a pronoun'
+- r0 [learner] **name_sense** `as soon as:new3`: named 'Affirmative (discovered): before a pronoun then a modal verb, right after ',''
 - r0 [learner] **name_sense** `as soon as:new4`: named 'Reformulation (discovered): right after a conjunction, right after 'and''
-- r0 [learner] **name_sense** `as soon as:new5`: named 'Expletive (discovered): at the start of the sentence, it acts as an adverb'
+- r0 [learner] **name_sense** `as soon as:new5`: named 'Expletive (discovered): at the start of the sentence, before a whole clause (subject + verb)'
 - r0 [learner] **name_sense** `as to:new1`: named 'Infinitive (discovered): right before a base-form verb, it acts as a preposition/subordinator'
-- r0 [learner] **name_sense** `as to:new2`: named 'Explanation (discovered): at the start of the sentence, right after a conjunction'
+- r0 [learner] **name_sense** `as to:new2`: named 'Discourse (discovered): at the start of the sentence, right after a conjunction'
 - r0 [learner] **name_sense** `as to:new3`: named 'about, concerning - variant: followed by a noun, right before a determiner'
 - r0 [learner] **name_sense** `as to:new4`: named 'Request (discovered): right after ',', right after punctuation'
-- r0 [learner] **name_sense** `as well as:new1`: named 'Contrast (discovered): right after punctuation, right after ',''
+- r0 [learner] **name_sense** `as well as:new1`: named 'Result (discovered): right after punctuation, right after ',''
+- r0 [learner] **name_sense** `as well as:new2`: named 'Even (discovered): right before a preposition, right after a noun'
+- r0 [learner] **name_sense** `as well as:new3`: named 'Relative (discovered): attached to a noun, right after a noun'
 - r0 [learner] **name_sense** `away:new1`: named 'Direction (discovered): attached to a motion verb, it acts as an adverb'
 - r0 [learner] **name_sense** `away:new2`: named 'Existential (discovered): followed by a noun, right before a determiner'
-- r0 [learner] **name_sense** `away:new3`: named 'Substitute (discovered): attached to a social verb, after 'take''
+- r0 [learner] **name_sense** `away:new3`: named 'Also (discovered): after 'take', attached to a social verb'
 - r0 [learner] **name_sense** `away:new4`: named 'Completion (discovered): attached to a change verb, right before punctuation'
 - r0 [learner] **name_sense** `away from:new1`: named 'Recipient (discovered): followed by a pronoun, before a pronoun'
-- r0 [learner] **name_sense** `away from:new2`: named 'at a distance from - variant: with 'home' after it, right before 'home''
-- r0 [learner] **name_sense** `away from:new3`: named 'Source (discovered): right before a determiner, right before 'the''
-- r0 [learner] **name_sense** `be:new1`: named 'Passive (discovered): right before a past participle, it acts as a verb'
-- r0 [learner] **name_sense** `been:new1`: named 'Passive (discovered): right before a past participle, it acts as a participle'
+- r0 [learner] **name_sense** `away from:new2`: named 'at a distance from - variant: with 'home' after it, before a place word'
+- r0 [learner] **name_sense** `away from:new3`: named 'Circumstance (discovered): right before a determiner, right before 'the''
+- r0 [learner] **name_sense** `be:new1`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `be:new2`: named 'Passive (discovered): right before a past participle, it acts as a verb'
+- r0 [learner] **name_sense** `be:new3`: named 'Perfect (discovered): right after 'shall', it acts as a verb'
+- r0 [learner] **name_sense** `be:new4`: named 'Copula (discovered): followed by a noun, right before a determiner'
+- r0 [learner] **name_sense** `been:new1`: named 'Perfect (discovered): right before a past participle, it acts as a participle'
 - r0 [learner] **name_sense** `before:new1`: named 'Progressive (discovered): followed by an -ing verb, right before an -ing verb'
 - r0 [learner] **name_sense** `before:new2`: named 'in front of, in the presence of - variant: in varied contexts'
 - r0 [learner] **name_sense** `before:new3`: named 'in front of, in the presence of - variant: in varied contexts'
-- r0 [learner] **name_sense** `before:new4`: named 'previously (no object) - variant: in varied contexts'
-- r0 [learner] **name_sense** `before:new5`: named 'earlier than (introducing a clause) - variant: before a whole clause (subject + verb), it acts as a preposition/subordinator'
-- r0 [learner] **name_sense** `behind:new1`: named 'Org (discovered): it acts as a preposition/subordinator, attached to a noun'
-- r0 [learner] **name_sense** `being:new1`: named 'Passive (discovered): right before a past participle, it acts as an -ing verb'
-- r0 [learner] **name_sense** `below:new1`: named 'lower in rank or standard - variant: in varied contexts'
+- r0 [learner] **name_sense** `before:new4`: named 'earlier than (introducing a clause) - variant: before a whole clause (subject + verb), it acts as a preposition/subordinator'
+- r0 [learner] **name_sense** `before:new5`: named 'earlier than an event or time - variant: in varied contexts'
+- r0 [learner] **name_sense** `behind:new1`: named 'in the past for someone - variant: in varied contexts'
+- r0 [learner] **name_sense** `behind:new2`: named 'in the past for someone - variant: in varied contexts'
+- r0 [learner] **name_sense** `being:new1`: named 'Passive (discovered): right before a past participle, before a past participle then a preposition'
+- r0 [learner] **name_sense** `being:new2`: named 'Copula (discovered): it acts as an -ing verb, attached to a noun'
+- r0 [learner] **name_sense** `below:new1`: named 'less than a number or amount - variant: in varied contexts'
 - r0 [learner] **name_sense** `below:new2`: named 'less than a number or amount - variant: in varied contexts'
-- r0 [learner] **name_sense** `below:new3`: named 'lower in rank or standard - variant: in varied contexts'
-- r0 [learner] **name_sense** `below:new4`: named 'lower in rank or standard - variant: in varied contexts'
-- r0 [learner] **name_sense** `below:new5`: named 'less than a number or amount - variant: in varied contexts'
-- r0 [learner] **name_sense** `below:new6`: named 'lower in rank or standard - variant: in varied contexts'
+- r0 [learner] **name_sense** `below:new3`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `below:new4`: named 'ComparisonRef (discovered): it acts as a preposition/subordinator, followed by a noun'
+- r0 [learner] **name_sense** `below:new5`: named 'lower in rank or standard - variant: in varied contexts'
+- r0 [learner] **name_sense** `below:new6`: named 'less than a number or amount - variant: in varied contexts'
 - r0 [learner] **name_sense** `beside:new1`: named 'Recipient (discovered): right before a pronoun, followed by a pronoun'
 - r0 [learner] **name_sense** `besides:new1`: named 'moreover, anyway (sentence adverb) - variant: right before ',', at the start of the sentence'
-- r0 [learner] **name_sense** `both:new1`: named 'Org (discovered): followed by a name, before a name'
-- r0 [learner] **name_sense** `both:new2`: named 'both ... and - variant: it acts as a determiner, attached to a being/state verb'
-- r0 [learner] **name_sense** `both:new3`: named 'both ... and - variant: right after ',', right after punctuation'
-- r0 [learner] **name_sense** `but:new1`: named 'Condition (discovered): right after ';', right after punctuation'
-- r0 [learner] **name_sense** `but:new2`: named 'Epistemic (discovered): at the start of the sentence, it acts as a conjunction'
-- r0 [learner] **name_sense** `can:new1`: named 'content use: it acts as a verb, it acts as a noun'
-- r0 [learner] **name_sense** `can:new2`: named 'Possibility (discovered): it acts as a modal, right before a base-form verb'
+- r0 [learner] **name_sense** `both:new1`: named 'both ... and - variant: it acts as a determiner, attached to a being/state verb'
+- r0 [learner] **name_sense** `both:new2`: named 'Org (discovered): followed by a name, before a name'
+- r0 [learner] **name_sense** `both:new3`: named 'both ... and - variant: right before a preposition, before a preposition then a noun'
+- r0 [learner] **name_sense** `but:new1`: named 'Affirmative (discovered): right after ':', right after punctuation'
+- r0 [learner] **name_sense** `but:new2`: named 'Concession (discovered): at the start of the sentence, it acts as a conjunction'
+- r0 [learner] **name_sense** `but:new3`: named 'Result (discovered): right after punctuation, right after ';''
+- r0 [learner] **name_sense** `can:new1`: named 'Possibility (discovered): it acts as a modal, right before a base-form verb'
+- r0 [learner] **name_sense** `can:new2`: named 'content use: it acts as a verb, it acts as a noun'
 - r0 [learner] **name_sense** `close to:new1`: named 'Characteristic (discovered): followed by a noun, after 'be''
 - r0 [learner] **name_sense** `close to:new2`: named 'near a place - variant: in varied contexts'
 - r0 [learner] **name_sense** `close to:new3`: named 'near a place - variant: in varied contexts'
 - r0 [learner] **name_sense** `consequently:new1`: named 'Exception (discovered): right after a conjunction, right after 'and''
-- r0 [learner] **name_sense** `could:new1`: named 'Volition (discovered): right before an adverb, right before 'not''
-- r0 [learner] **name_sense** `could:new2`: named 'DoSupport (discovered): right before 'have', it acts as a modal'
+- r0 [learner] **name_sense** `could:new1`: named 'Never (discovered): right before an adverb, right before 'not''
+- r0 [learner] **name_sense** `could:new2`: named 'new use: in varied contexts'
 - r0 [learner] **name_sense** `could:new3`: named 'ProVerb (discovered): right before a base-form verb, it acts as a modal'
 - r0 [learner] **name_sense** `despite:new1`: named 'Time (discovered): at the start of the sentence, it acts as a preposition/subordinator'
 - r0 [learner] **name_sense** `did:new1`: named 'Volition (discovered): right before an adverb, before an adverb then a base-form verb'
-- r0 [learner] **name_sense** `do:new1`: named 'Volition (discovered): right after 'i', right after a pronoun'
-- r0 [learner] **name_sense** `do:new2`: named 'Perfect (discovered): right before 'not', before an adverb then a base-form verb'
-- r0 [learner] **name_sense** `do:new3`: named 'Vocative (discovered): right after punctuation, right after '"''
+- r0 [learner] **name_sense** `do:new1`: named 'Volition (discovered): right after 'i', before an adverb then a base-form verb'
+- r0 [learner] **name_sense** `do:new2`: named 'Question (discovered): at the start of the sentence, right after punctuation'
+- r0 [learner] **name_sense** `do:new3`: named 'Volition (discovered): before an adverb then a base-form verb, right before an adverb'
+- r0 [learner] **name_sense** `do:new4`: named 'perform / carry out - variant: it acts as a verb, right after 'to''
 - r0 [learner] **name_sense** `does:new1`: named 'Volition (discovered): right before 'not', right before an adverb'
 - r0 [learner] **name_sense** `does:new2`: named 'Ability (discovered): followed by a noun, right after a name'
-- r0 [learner] **name_sense** `down:new1`: named 'Direction (discovered): attached to a motion verb, it acts as an adverb'
-- r0 [learner] **name_sense** `down:new2`: named 'decreasing in amount or level - variant: right after punctuation, right after ',''
-- r0 [learner] **name_sense** `down:new3`: named 'Additional (discovered): it acts as a verb particle, attached to a change verb'
-- r0 [learner] **name_sense** `down:new4`: named 'phrasal verb particle (write down, break down, turn down) - variant: in varied contexts'
-- r0 [learner] **name_sense** `during:new1`: named 'Discourse (discovered): at the start of the sentence, it acts as a preposition/subordinator'
-- r0 [learner] **name_sense** `each:new1`: named 'Duration (discovered): before a time word, with 'year' after it'
-- r0 [learner] **name_sense** `each:new2`: named 'Proportion (discovered): right after a preposition, right before a noun'
-- r0 [learner] **name_sense** `each:new3`: named 'Demonstrative (discovered): it acts as a determiner, followed by a noun'
-- r0 [learner] **name_sense** `each:new4`: named 'each one separately (before a noun) - variant: at the start of the sentence, before a whole clause (subject + verb)'
-- r0 [learner] **name_sense** `each:new5`: named 'Org (discovered): before money or possessions, with 'share' after it'
-- r0 [learner] **name_sense** `each:new6`: named 'Indefinite (discovered): with 'time' after it, right before 'time''
-- r0 [learner] **name_sense** `each:new7`: named 'Dual (discovered): with 'side' after it, right before 'side''
-- r0 [learner] **name_sense** `eight:new1`: named 'Kind (discovered): with 'pct' after it, right before 'pct''
+- r0 [learner] **name_sense** `down:new1`: named 'Direction (discovered): attached to a past-tense verb, attached to a touching verb'
+- r0 [learner] **name_sense** `down:new2`: named 'Existential (discovered): it acts as a verb particle, followed by a noun'
+- r0 [learner] **name_sense** `down:new3`: named 'Direction (discovered): attached to a motion verb, after 'come''
+- r0 [learner] **name_sense** `down:new4`: named 'decreasing in amount or level - variant: right after ',', right after punctuation'
+- r0 [learner] **name_sense** `down:new5`: named 'downward (no object) - variant: attached to a perceiving verb, after 'look''
+- r0 [learner] **name_sense** `down:new6`: named 'decreasing in amount or level - variant: in varied contexts'
+- r0 [learner] **name_sense** `due to:new1`: named 'Relative (discovered): it acts as an adjective, attached to a noun'
+- r0 [learner] **name_sense** `due to:new2`: named 'Excess (discovered): after 'be', attached to a being/state verb'
+- r0 [learner] **name_sense** `due to:new3`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `due to:new4`: named 'Circumstance (discovered): at the start of the sentence, right before 'the''
+- r0 [learner] **name_sense** `due to:new5`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `each:new1`: named 'RateUnit (discovered): before a time word, with 'year' after it'
+- r0 [learner] **name_sense** `each:new2`: named 'Dual (discovered): with 'side' after it, right before 'side''
+- r0 [learner] **name_sense** `each:new3`: named 'each one separately (before a noun) - variant: right after a preposition, right before a noun'
+- r0 [learner] **name_sense** `each:new4`: named 'PartPortion (discovered): before money or possessions, with 'share' after it'
+- r0 [learner] **name_sense** `each:new5`: named 'Demonstrative (discovered): before a person word, it acts as a determiner'
+- r0 [learner] **name_sense** `each:new6`: named 'each one (on its own) - variant: right before 'of', right before a preposition'
+- r0 [learner] **name_sense** `each:new7`: named 'Indefinite (discovered): with 'time' after it, right before 'time''
+- r0 [learner] **name_sense** `eight:new1`: named 'new use: with 'pct' after it, right before 'pct''
 - r0 [learner] **name_sense** `eight:new2`: named 'Relative (discovered): with 'ct' after it, right before 'cts''
-- r0 [learner] **name_sense** `eight:new3`: named 'Approximator (discovered): right before a number, it acts as a number'
-- r0 [learner] **name_sense** `else:new1`: named 'EndTime (discovered): attached to a noun, right after a noun'
-- r0 [learner] **name_sense** `else:new2`: named 'Also (discovered): attached to a noun, right after a noun'
-- r0 [learner] **name_sense** `else:new3`: named 'Obligation (discovered): after 'nothing', right after 'nothing''
-- r0 [learner] **name_sense** `else:new4`: named 'or else - variant: right after punctuation, it acts as an adverb'
-- r0 [learner] **name_sense** `enough:new1`: named 'Classifying (discovered): after 'be', attached to a being/state verb'
-- r0 [learner] **name_sense** `enough:new2`: named 'Classifying (discovered): right after 'not', after 'be''
-- r0 [learner] **name_sense** `enough:new3`: named 'Also (discovered): it acts as an adverb, at the end of a clause'
-- r0 [learner] **name_sense** `even:new1`: named 'SetIteration (discovered): right after a conjunction, right after 'or''
-- r0 [learner] **name_sense** `even:new2`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `even:new3`: named 'Partitive (discovered): right before a preposition, right after punctuation'
-- r0 [learner] **name_sense** `even:new4`: named 'Emphasis (discovered): right before a determiner, right before 'the''
-- r0 [learner] **name_sense** `even:new5`: named 'Contrast (discovered): right after punctuation, right after ',''
-- r0 [learner] **name_sense** `even:new6`: named 'Infinitive (discovered): right before a base-form verb, it acts as an adverb'
-- r0 [learner] **name_sense** `even:new7`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `else:new1`: named 'Habitual (discovered): after 'everybody', right after 'everybody''
+- r0 [learner] **name_sense** `else:new2`: named 'Alternative (discovered): after 'everything', right after 'everything''
+- r0 [learner] **name_sense** `else:new3`: named 'Also (discovered): after 'anything', after 'nothing''
+- r0 [learner] **name_sense** `else:new4`: named 'more / in addition - variant: before 'to' then a base-form verb, right before 'to''
+- r0 [learner] **name_sense** `else:new5`: named 'other / different - variant: attached to a general noun, after 'someone''
+- r0 [learner] **name_sense** `else:new6`: named 'Also (discovered): after 'body', attached to a body part'
+- r0 [learner] **name_sense** `else:new7`: named 'or else - variant: right after punctuation, it acts as an adverb'
+- r0 [learner] **name_sense** `else:new8`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `enough:new1`: named 'InsteadOf (discovered): after 'be', attached to a being/state verb'
+- r0 [learner] **name_sense** `enough:new2`: named 'sufficiently - variant: in varied contexts'
+- r0 [learner] **name_sense** `enough:new3`: named 'InsteadOf (discovered): right after 'not', after 'be''
+- r0 [learner] **name_sense** `enough:new4`: named 'Also (discovered): it acts as an adverb, attached to adj.all'
+- r0 [learner] **name_sense** `enough:new5`: named 'oddly enough, sure enough - variant: in varied contexts'
+- r0 [learner] **name_sense** `even:new1`: named 'Contrast (discovered): right after punctuation, right after ',''
+- r0 [learner] **name_sense** `even:new2`: named 'Reformulation (discovered): right after 'or', right after a conjunction'
+- r0 [learner] **name_sense** `even:new3`: named 'Emphasis (discovered): followed by a noun, right before a determiner'
+- r0 [learner] **name_sense** `even:new4`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `even:new5`: named 'Conditional (discovered): right before a past-tense verb, right after a modal verb'
+- r0 [learner] **name_sense** `even:new6`: named 'Indirect (discovered): right after 'not', right after an adverb'
 - r0 [learner] **name_sense** `even if:new1`: named 'Contrast (discovered): it acts as an adverb, before a whole clause (subject + verb)'
 - r0 [learner] **name_sense** `even though:new1`: named 'Contrast (discovered): it acts as an adverb, right after punctuation'
-- r0 [learner] **name_sense** `ever:new1`: named 'always / for all time - variant: right after 'for', at the end of a clause'
+- r0 [learner] **name_sense** `ever:new1`: named 'at any time - variant: right before a base-form verb, it acts as an adverb'
 - r0 [learner] **name_sense** `ever:new2`: named 'Alone (discovered): right after 'than', right after a preposition'
-- r0 [learner] **name_sense** `everybody:new1`: named 'Alone (discovered): it acts as a noun, at the end of a clause'
-- r0 [learner] **name_sense** `everybody:new2`: named 'Extraposition (discovered): it acts as a noun, right before a present-tense verb'
+- r0 [learner] **name_sense** `everybody:new1`: named 'Alone (discovered): it acts as a noun, right after a preposition'
 - r0 [learner] **name_sense** `everything:new1`: named 'Question (discovered): it acts as a noun'
-- r0 [learner] **name_sense** `far from:new1`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `few:new1`: named 'Deictic (discovered): right after 'a', right after a determiner'
+- r0 [learner] **name_sense** `excluding:new1`: named 'content use: right after punctuation, it acts as an -ing verb'
+- r0 [learner] **name_sense** `far from:new1`: named 'Simultaneous (discovered): with 'me' after it, right before 'me''
+- r0 [learner] **name_sense** `few:new1`: named 'Emphasis (discovered): right after 'a', right after a determiner'
 - r0 [learner] **name_sense** `few:new2`: named 'RateUnit (discovered): right after an adjective, attached to adj.all'
 - r0 [learner] **name_sense** `few:new3`: named 'not many, hardly any - variant: right after 'the', after 'be''
-- r0 [learner] **name_sense** `first:new1`: named 'Only (discovered): right after a possessive, it acts as an adjective'
-- r0 [learner] **name_sense** `first:new2`: named 'Kind (discovered): with 'time' after it, right before 'time''
-- r0 [learner] **name_sense** `first:new3`: named 'Ordinal (discovered): it acts as an adverb, right before a past-tense verb'
-- r0 [learner] **name_sense** `first:new4`: named 'Duration (discovered): right before a number, before a number then a noun'
-- r0 [learner] **name_sense** `first:new5`: named 'Kind (discovered): right before a noun, right after a determiner'
-- r0 [learner] **name_sense** `five:new1`: named 'Ensemble (discovered): right before 'pct', with 'pct' after it'
+- r0 [learner] **name_sense** `first:new1`: named 'Only (discovered): it acts as an adjective, right before an adjective'
+- r0 [learner] **name_sense** `first:new2`: named 'Only (discovered): with 'time' after it, right before 'time''
+- r0 [learner] **name_sense** `first:new3`: named 'Duration (discovered): before an amount or measure, right before a number'
+- r0 [learner] **name_sense** `first:new4`: named 'Originator (discovered): it is capitalised like a name, followed by a name'
+- r0 [learner] **name_sense** `first:new5`: named 'Ordinal (discovered): it acts as an adverb, right before a past-tense verb'
+- r0 [learner] **name_sense** `first:new6`: named 'Kind (discovered): before a noun then a preposition, right before a noun'
+- r0 [learner] **name_sense** `five:new1`: named 'new use: right before 'pct', before a relation word'
 - r0 [learner] **name_sense** `five:new2`: named 'the number 5 (before a noun) - variant: in varied contexts'
-- r0 [learner] **name_sense** `five:new3`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `five:new4`: named 'the number 5 (before a noun) - variant: in varied contexts'
-- r0 [learner] **name_sense** `five:new5`: named 'Approximator (discovered): before an amount or measure, it acts as a number'
+- r0 [learner] **name_sense** `five:new3`: named 'Relative (discovered): with 'ct' after it, right before 'cts''
+- r0 [learner] **name_sense** `five:new4`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `five:new5`: named '5 of a group (on its own) - variant: it acts as a number, followed by a noun'
+- r0 [learner] **name_sense** `five:new6`: named 'Reformulation (discovered): right after 'and', right after a conjunction'
+- r0 [learner] **name_sense** `five:new7`: named 'Duration (discovered): before a time word, followed by a noun'
+- r0 [learner] **name_sense** `five:new8`: named 'Cardinal (discovered): capitalised mid-sentence, it is capitalised like a name'
+- r0 [learner] **name_sense** `five:new9`: named 'Comparative (discovered): followed by a noun, right before a noun'
 - r0 [learner] **name_sense** `following:new1`: named 'content use: it acts as an -ing verb, right before a determiner'
 - r0 [learner] **name_sense** `following:new2`: named 'content use: right after 'the', right after a determiner'
-- r0 [learner] **name_sense** `four:new1`: named 'new use: right before 'mln', it acts as a number'
-- r0 [learner] **name_sense** `four:new2`: named 'RateUnit (discovered): before a time word, right before a noun'
-- r0 [learner] **name_sense** `four:new3`: named 'Superlative (discovered): right after a determiner, right after 'the''
-- r0 [learner] **name_sense** `four:new4`: named 'Approximator (discovered): before an amount or measure, it acts as a number'
-- r0 [learner] **name_sense** `had:new1`: named 'Passive (discovered): right before a past participle, it acts as a past verb'
+- r0 [learner] **name_sense** `four:new1`: named 'Ensemble (discovered): it acts as a number, followed by a noun'
+- r0 [learner] **name_sense** `four:new2`: named 'Superlative (discovered): right after a determiner, right after 'the''
+- r0 [learner] **name_sense** `four:new3`: named 'RateUnit (discovered): before a time word, with 'years' after it'
+- r0 [learner] **name_sense** `four:new4`: named 'Partitive (discovered): before an amount or measure, it acts as a number'
 - r0 [learner] **name_sense** `half:new1`: named 'Anaphoric (discovered): right after an adjective, attached to adj.all'
-- r0 [learner] **name_sense** `half:new2`: named 'Duration (discovered): before a time word, before a determiner then a noun'
-- r0 [learner] **name_sense** `half:new3`: named 'Kind (discovered): right after 'a', right after a determiner'
-- r0 [learner] **name_sense** `half:new4`: named 'Kind (discovered): right before a noun, right after 'the''
-- r0 [learner] **name_sense** `half:new5`: named 'Existential (discovered): right before 'a', right before a determiner'
-- r0 [learner] **name_sense** `half:new6`: named 'half of a group or amount - variant: right before 'the', right after a base-form verb'
-- r0 [learner] **name_sense** `half:new7`: named 'InsteadOf (discovered): right after punctuation, it acts as a noun'
-- r0 [learner] **name_sense** `has:new1`: named 'Passive (discovered): right before a past participle, it acts as a verb'
-- r0 [learner] **name_sense** `has:new2`: named 'new use: it acts as a noun, right before a past participle'
-- r0 [learner] **name_sense** `has:new3`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `half:new2`: named 'Kind (discovered): right before a noun, right after 'the''
+- r0 [learner] **name_sense** `half:new3`: named 'Duration (discovered): before a time word, before a determiner then a noun'
+- r0 [learner] **name_sense** `half:new4`: named 'Kind (discovered): right after 'a', right after a determiner'
+- r0 [learner] **name_sense** `half:new5`: named 'InsteadOf (discovered): right after punctuation, it acts as a noun'
+- r0 [learner] **name_sense** `half:new6`: named 'one of two equal parts (before a noun) - variant: it acts as a predeterminer, right before a determiner'
+- r0 [learner] **name_sense** `half:new7`: named 'half of a group or amount - variant: in varied contexts'
+- r0 [learner] **name_sense** `half:new8`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `has:new1`: named 'new use: it acts as a noun, right before a past-tense verb'
+- r0 [learner] **name_sense** `has:new2`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `has:new3`: named 'perfect auxiliary - variant: in varied contexts'
 - r0 [learner] **name_sense** `has:new4`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `have:new1`: named 'Perfect (discovered): it acts as a verb, right after a pronoun'
-- r0 [learner] **name_sense** `have:new2`: named 'own / possess - variant: in varied contexts'
+- r0 [learner] **name_sense** `has:new5`: named 'Perfect (discovered): it acts as a verb, right before a past participle'
+- r0 [learner] **name_sense** `have:new1`: named 'Passive (discovered): right after a modal verb, it acts as a verb'
+- r0 [learner] **name_sense** `have:new2`: named 'Perfect (discovered): it acts as a verb, right after a pronoun'
+- r0 [learner] **name_sense** `have:new3`: named 'own / possess - variant: followed by a noun, it acts as a verb'
 - r0 [learner] **name_sense** `having:new1`: named 'Perfect (discovered): right before a past participle, right after a preposition'
 - r0 [learner] **name_sense** `having:new2`: named 'perfect participle - variant: in varied contexts'
 - r0 [learner] **name_sense** `having:new3`: named 'perfect participle - variant: right after punctuation, right after ',''
-- r0 [learner] **name_sense** `having:new4`: named 'Possession (discovered): followed by a noun, right before a determiner'
+- r0 [learner] **name_sense** `he:new1`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `he:new2`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `he:new3`: named 'Result (discovered): right after '"', before a past-tense verb then punctuation'
+- r0 [learner] **name_sense** `he:new4`: named 'Expletive (discovered): it acts as a pronoun, right before a past-tense verb'
+- r0 [learner] **name_sense** `he:new5`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `he:new6`: named 'Expletive (discovered): it acts as a pronoun, at the start of the sentence'
 - r0 [learner] **name_sense** `hence:new1`: named 'content use: at the start of the sentence, it is capitalised like a name'
 - r0 [learner] **name_sense** `here:new1`: named 'Relative (discovered): right after a noun, attached to a noun'
 - r0 [learner] **name_sense** `herself:new1`: named 'Alone (discovered): right before punctuation, at the end of a clause'
-- r0 [learner] **name_sense** `how:new1`: named 'embedded how - variant: before 'to' then a base-form verb, right before 'to''
+- r0 [learner] **name_sense** `his:new1`: named 'RateUnit (discovered): it acts as a possessive, followed by a noun'
+- r0 [learner] **name_sense** `his:new2`: named 'new use: it acts as a possessive, followed by a noun'
+- r0 [learner] **name_sense** `how:new1`: named 'embedded how - variant: right before 'to', right before 'to''
 - r0 [learner] **name_sense** `how:new2`: named 'FreeRelative (discovered): right before an adjective, before a whole clause (subject + verb)'
-- r0 [learner] **name_sense** `how:new3`: named 'Request (discovered): right before a pronoun, followed by a pronoun'
 - r0 [learner] **name_sense** `hundred:new1`: named 'new use: right before a conjunction, right before 'and''
 - r0 [learner] **name_sense** `hundred:new2`: named 'Characteristic (discovered): right after a number, right before a noun'
-- r0 [learner] **name_sense** `hundred:new3`: named 'Anaphoric (discovered): it acts as a participle, right after 'a''
-- r0 [learner] **name_sense** `hundred:new4`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `hundred:new5`: named 'hundreds of: a great many - variant: in varied contexts'
-- r0 [learner] **name_sense** `hundred:new6`: named 'hundreds of: a great many - variant: in varied contexts'
-- r0 [learner] **name_sense** `hundred:new7`: named 'content use: right before '.', at the end of a clause'
-- r0 [learner] **name_sense** `hundred:new8`: named 'Only (discovered): right after 'an', right after a determiner'
-- r0 [learner] **name_sense** `hundred:new9`: named 'hundreds of: a great many - variant: right after 'a', it acts as an adjective'
+- r0 [learner] **name_sense** `hundred:new3`: named 'Only (discovered): right after 'a', right after a determiner'
+- r0 [learner] **name_sense** `if:new1`: named 'Contrast (discovered): it acts as a preposition/subordinator, right after a conjunction'
+- r0 [learner] **name_sense** `if:new2`: named 'Affirmative (discovered): with 'you' after it, right before 'you''
+- r0 [learner] **name_sense** `if:new3`: named 'Expletive (discovered): at the start of the sentence, it acts as a preposition/subordinator'
+- r0 [learner] **name_sense** `if:new4`: named 'Relative (discovered): attached to a noun, right after a noun'
 - r0 [learner] **name_sense** `in addition to:new1`: named 'Contrast (discovered): right after punctuation, right after ',''
 - r0 [learner] **name_sense** `in front of:new1`: named 'Recipient (discovered): followed by a pronoun, before a pronoun'
-- r0 [learner] **name_sense** `in front of:new2`: named 'Emphasis (discovered): right before 'the', right before a determiner'
-- r0 [learner] **name_sense** `in terms of:new1`: named 'Cataphoric (discovered): it acts as a preposition/subordinator, followed by a noun'
+- r0 [learner] **name_sense** `in front of:new2`: named 'Ensemble (discovered): right before 'the', right before a determiner'
+- r0 [learner] **name_sense** `in terms of:new1`: named 'new use: it acts as a preposition/subordinator, followed by a noun'
 - r0 [learner] **name_sense** `indeed:new1`: named 'Excess (discovered): it acts as an adverb, attached to a present-tense verb'
-- r0 [learner] **name_sense** `indeed:new2`: named 'Contrast (discovered): right after ',', right after punctuation'
+- r0 [learner] **name_sense** `indeed:new2`: named 'Also (discovered): right after ',', right after punctuation'
 - r0 [learner] **name_sense** `indeed:new3`: named 'Also (discovered): right after punctuation, right after ',''
 - r0 [learner] **name_sense** `inside:new1`: named 'Completion (discovered): at the end of a clause, right before punctuation'
 - r0 [learner] **name_sense** `instead:new1`: named 'Discourse (discovered): at the start of the sentence, right before ',''
 - r0 [learner] **name_sense** `instead:new2`: named 'Reflexive (discovered): it acts as an adverb, right after a conjunction'
-- r0 [learner] **name_sense** `instead of:new1`: named 'Relative (discovered): it acts as an adverb, followed by a noun'
+- r0 [learner] **name_sense** `instead of:new1`: named 'Relative (discovered): it acts as an adverb, attached to a communication word'
 - r0 [learner] **name_sense** `instead of:new2`: named 'Progressive (discovered): followed by an -ing verb, right before an -ing verb'
 - r0 [learner] **name_sense** `instead of:new3`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `instead of:new4`: named 'Circumstance (discovered): it acts as an adverb, followed by a noun'
-- r0 [learner] **name_sense** `into:new1`: named 'Path (discovered): it acts as a preposition/subordinator, followed by a noun'
-- r0 [learner] **name_sense** `into:new2`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `is:new1`: named 'Deduction (discovered): it acts as a verb, attached to a noun'
-- r0 [learner] **name_sense** `it:new1`: named 'Recipient (discovered): after 'say', right after 'said''
+- r0 [learner] **name_sense** `instead of:new4`: named 'Duration (discovered): it acts as an adverb, right before a determiner'
+- r0 [learner] **name_sense** `instead of:new5`: named 'Possession (discovered): followed by a noun, it acts as an adverb'
+- r0 [learner] **name_sense** `into:new1`: named 'Path (discovered): it acts as a preposition/subordinator, right before 'the''
+- r0 [learner] **name_sense** `is:new1`: named 'Deduction (discovered): it acts as a verb, followed by a noun'
+- r0 [learner] **name_sense** `is:new2`: named 'Passive (discovered): right before a past participle, before a past participle then a preposition'
+- r0 [learner] **name_sense** `it:new1`: named 'Recipient (discovered): right after 'said', after 'say''
 - r0 [learner] **name_sense** `it:new2`: named 'dummy subject for weather, time, distance - variant: in varied contexts'
 - r0 [learner] **name_sense** `it:new3`: named 'a thing already mentioned - variant: in varied contexts'
-- r0 [learner] **name_sense** `just:new1`: named 'Locative (discovered): right before a preposition, it acts as an adverb'
-- r0 [learner] **name_sense** `just:new2`: named 'Conditional (discovered): right before a base-form verb, it acts as an adverb'
+- r0 [learner] **name_sense** `it:new4`: named 'a thing already mentioned - variant: in varied contexts'
+- r0 [learner] **name_sense** `just:new1`: named 'Partitive (discovered): right before a preposition, right before 'as''
+- r0 [learner] **name_sense** `just:new2`: named 'Approximator (discovered): right before a number, right after a preposition'
+- r0 [learner] **name_sense** `just:new3`: named 'Wish (discovered): right before a base-form verb, it acts as an adverb'
+- r0 [learner] **name_sense** `just:new4`: named 'only / merely - variant: right before a determiner, followed by a noun'
+- r0 [learner] **name_sense** `just:new5`: named 'a moment ago - variant: right before a past-tense verb, right after a pronoun'
+- r0 [learner] **name_sense** `just:new6`: named 'exactly - variant: in varied contexts'
 - r0 [learner] **name_sense** `least:new1`: named 'content use: right after a preposition, right after 'at''
+- r0 [learner] **name_sense** `least:new2`: named 'content use: at the end of a clause, right before punctuation'
+- r0 [learner] **name_sense** `least:new3`: named 'content use: right before a preposition, before a preposition then a determiner'
+- r0 [learner] **name_sense** `least:new4`: named 'content use: before a determiner then an adjective, right after a preposition'
 - r0 [learner] **name_sense** `less:new1`: named 'Also (discovered): right after an adverb, tagged JJR'
 - r0 [learner] **name_sense** `less:new2`: named 'to a smaller degree - variant: right before an adjective, tagged RBR'
-- r0 [learner] **name_sense** `less:new3`: named 'Indefinite (discovered): before an adjective then a noun, followed by a noun'
-- r0 [learner] **name_sense** `less:new4`: named 'Reformulation (discovered): right after 'or', right after a conjunction'
+- r0 [learner] **name_sense** `less:new3`: named 'Reformulation (discovered): right after 'or', right after a conjunction'
+- r0 [learner] **name_sense** `less:new4`: named 'Indefinite (discovered): before an adjective then a noun, right after a determiner'
+- r0 [learner] **name_sense** `lest:new1`: named 'content use: right after punctuation, tagged JJS'
 - r0 [learner] **name_sense** `like:new1`: named 'content use: before 'to' then a base-form verb, right before 'to''
+- r0 [learner] **name_sense** `like:new2`: named 'in the way that - variant: in varied contexts'
+- r0 [learner] **name_sense** `like:new3`: named 'in the way that - variant: in varied contexts'
 - r0 [learner] **name_sense** `likewise:new1`: named 'content use: capitalised mid-sentence, right after a number'
 - r0 [learner] **name_sense** `likewise:new2`: named 'content use: right after a pronoun, followed by a noun'
-- r0 [learner] **name_sense** `little:new1`: named 'small or young - variant: right after 'the', it acts as an adjective'
-- r0 [learner] **name_sense** `little:new2`: named 'Definite (discovered): before a man-made object, followed by a noun'
+- r0 [learner] **name_sense** `little:new1`: named 'Definite (discovered): before a man-made object, followed by a noun'
+- r0 [learner] **name_sense** `little:new2`: named 'small or young - variant: right after 'the', it acts as an adjective'
 - r0 [learner] **name_sense** `little:new3`: named 'Org (discovered): right before a name, followed by a name'
 - r0 [learner] **name_sense** `little:new4`: named 'slightly - variant: in varied contexts'
-- r0 [learner] **name_sense** `many:new1`: named 'Theme (discovered): followed by a noun, it acts as an adjective'
-- r0 [learner] **name_sense** `many:new2`: named 'Duration (discovered): before a time word, with 'years' after it'
+- r0 [learner] **name_sense** `many:new1`: named 'many of a group - variant: at the start of the sentence, it acts as an adjective'
+- r0 [learner] **name_sense** `many:new2`: named 'Characteristic (discovered): followed by a noun, it acts as an adjective'
+- r0 [learner] **name_sense** `many:new3`: named 'a large number of - variant: in varied contexts'
+- r0 [learner] **name_sense** `many:new4`: named 'Alone (discovered): right after a preposition, right after 'in''
+- r0 [learner] **name_sense** `many:new5`: named 'Deictic (discovered): before a time word, with 'years' after it'
+- r0 [learner] **name_sense** `many:new6`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `many:new7`: named 'Substitute (discovered): it acts as an adjective, right after an adverb'
+- r0 [learner] **name_sense** `many:new8`: named 'new use: in varied contexts'
 - r0 [learner] **name_sense** `me:new1`: named 'Reciprocal (discovered): it acts as a pronoun, attached to a base-form verb'
 - r0 [learner] **name_sense** `meanwhile:new1`: named 'Discourse (discovered): at the start of the sentence, right before ',''
 - r0 [learner] **name_sense** `meanwhile:new2`: named 'new use: before punctuation then a name, at the start of the sentence'
-- r0 [learner] **name_sense** `might:new1`: named 'Ability (discovered): it acts as a modal, right before a base-form verb'
-- r0 [learner] **name_sense** `million:new1`: named 'Indefinite (discovered): it acts as a number, right after a number'
-- r0 [learner] **name_sense** `million:new2`: named 'Distributive (discovered): right after a number, it acts as a number'
-- r0 [learner] **name_sense** `million:new3`: named 'Characteristic (discovered): before an amount or measure, right after a number'
-- r0 [learner] **name_sense** `million:new4`: named 'Indefinite (discovered): with 'viewers' after it, right before 'viewers''
-- r0 [learner] **name_sense** `million:new5`: named 'millions of: a great many - variant: right after 'a', right after a determiner'
-- r0 [learner] **name_sense** `million:new6`: named 'Indefinite (discovered): before a communication word, with 'copy' after it'
-- r0 [learner] **name_sense** `mine:new1`: named 'the one belonging to me - variant: right before punctuation, at the end of a clause'
-- r0 [learner] **name_sense** `mine:new2`: named 'of mine - variant: in varied contexts'
-- r0 [learner] **name_sense** `more:new1`: named 'a greater amount (on its own) - variant: in varied contexts'
+- r0 [learner] **name_sense** `might:new1`: named 'Conditional (discovered): it acts as a modal, right before a base-form verb'
+- r0 [learner] **name_sense** `might:new2`: named 'Possibility (discovered): it acts as a modal, right before a base-form verb'
+- r0 [learner] **name_sense** `million:new1`: named 'millions of: a great many - variant: before a whole clause (subject + verb), followed by a noun'
+- r0 [learner] **name_sense** `million:new2`: named 'Indefinite (discovered): with 'viewers' after it, right before 'viewers''
+- r0 [learner] **name_sense** `million:new3`: named 'the number 1,000,000 - variant: in varied contexts'
+- r0 [learner] **name_sense** `million:new4`: named 'Instrument (discovered): before a communication word, with 'copy' after it'
+- r0 [learner] **name_sense** `million:new5`: named 'Deictic (discovered): before an amount or measure, followed by a noun'
+- r0 [learner] **name_sense** `million:new6`: named 'Cardinal (discovered): before a preposition then a number, it acts as a number'
+- r0 [learner] **name_sense** `mine:new1`: named 'a pit for digging minerals - variant: in varied contexts'
+- r0 [learner] **name_sense** `mine:new2`: named 'the one belonging to me - variant: right before punctuation, at the end of a clause'
+- r0 [learner] **name_sense** `mine:new3`: named 'a pit for digging minerals - variant: in varied contexts'
+- r0 [learner] **name_sense** `mine:new4`: named 'a pit for digging minerals - variant: in varied contexts'
+- r0 [learner] **name_sense** `mine:new5`: named 'of mine - variant: in varied contexts'
+- r0 [learner] **name_sense** `more:new1`: named 'a greater amount (on its own) - variant: right before 'than', before a preposition then a number'
+- r0 [learner] **name_sense** `more:new2`: named 'Reformulation (discovered): tagged JJR, tagged RBR'
+- r0 [learner] **name_sense** `more:new3`: named 'forms comparatives of adjectives - variant: in varied contexts'
+- r0 [learner] **name_sense** `more:new4`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `more:new5`: named 'again; any longer - variant: right after 'no', right after 'any''
 - r0 [learner] **name_sense** `moreover:new1`: named 'Affirmative (discovered): capitalised mid-sentence, right after a number'
 - r0 [learner] **name_sense** `moreover:new2`: named 'in addition - variant: at the start of the sentence, at the end of a clause'
 - r0 [learner] **name_sense** `most:new1`: named 'very, extremely - variant: in varied contexts'
-- r0 [learner] **name_sense** `must:new1`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `must:new2`: named 'Volition (discovered): it acts as a modal, right before a base-form verb'
-- r0 [learner] **name_sense** `my:new1`: named 'Relative (discovered): it acts as a possessive, right before a noun'
-- r0 [learner] **name_sense** `my:new2`: named 'belonging to me - variant: in varied contexts'
-- r0 [learner] **name_sense** `my:new3`: named 'done by me - variant: in varied contexts'
-- r0 [learner] **name_sense** `my:new4`: named 'belonging to me - variant: before a person word, followed by a noun'
-- r0 [learner] **name_sense** `nearly:new1`: named 'Stimulus (discovered): right before 'all', right before a determiner'
+- r0 [learner] **name_sense** `most:new2`: named 'the majority of - variant: right after a preposition, tagged JJS'
+- r0 [learner] **name_sense** `most:new3`: named 'the greater part of a group - variant: right before 'part', with 'part' after it'
+- r0 [learner] **name_sense** `much:new1`: named 'Dual (discovered): right before a noun, followed by a noun'
+- r0 [learner] **name_sense** `much:new2`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `much:new3`: named 'Anaphoric (discovered): right after an adverb, it acts as an adjective'
+- r0 [learner] **name_sense** `much:new4`: named 'Classifying (discovered): right after 'very', right after an adverb'
+- r0 [learner] **name_sense** `much:new5`: named 'Partitive (discovered): before a preposition then a number, right before 'as''
+- r0 [learner] **name_sense** `must:new1`: named 'Ability (discovered): it acts as a modal, right before a base-form verb'
+- r0 [learner] **name_sense** `must:new2`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `my:new1`: named 'Experiencer (discovered): it acts as a possessive, right before a noun'
+- r0 [learner] **name_sense** `my:new2`: named 'ThirdPerson (discovered): followed by a noun, it acts as a possessive'
+- r0 [learner] **name_sense** `my:new3`: named 'belonging to me - variant: followed by a noun, it acts as a possessive'
+- r0 [learner] **name_sense** `my:new4`: named 'belonging to me - variant: in varied contexts'
+- r0 [learner] **name_sense** `near:new1`: named 'Org (discovered): followed by a name, before a name'
+- r0 [learner] **name_sense** `nearly:new1`: named 'Source (discovered): right before 'all', right before a determiner'
 - r0 [learner] **name_sense** `nearly:new2`: named 'Approximator (discovered): right before a number, followed by a number'
-- r0 [learner] **name_sense** `nearly:new3`: named 'Duration (discovered): before a time word, with 'years' after it'
-- r0 [learner] **name_sense** `nearly:new4`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `nearly:new5`: named 'Perfect (discovered): it acts as an adverb, right before an adjective'
-- r0 [learner] **name_sense** `neither:new1`: named 'Contrast (discovered): right after punctuation, right after ',''
-- r0 [learner] **name_sense** `neither:new2`: named 'neither do I - variant: right before a modal verb, right after punctuation'
+- r0 [learner] **name_sense** `nearly:new3`: named 'Perfect (discovered): it acts as an adverb, right before an adjective'
+- r0 [learner] **name_sense** `nearly:new4`: named 'Duration (discovered): before a time word, with 'years' after it'
 - r0 [learner] **name_sense** `never:new1`: named 'Prediction (discovered): right before a base-form verb, right after a modal verb'
 - r0 [learner] **name_sense** `nevertheless:new1`: named 'Affirmative (discovered): capitalised mid-sentence, right after a number'
-- r0 [learner] **name_sense** `nevertheless:new2`: named 'Discourse (discovered): at the start of the sentence, right before ',''
+- r0 [learner] **name_sense** `nevertheless:new2`: named 'Substitute (discovered): at the start of the sentence, right before ',''
 - r0 [learner] **name_sense** `next to:new1`: named 'Recipient (discovered): followed by a pronoun, before a pronoun'
-- r0 [learner] **name_sense** `nine:new1`: named 'Duration (discovered): before a time word, right before 'months''
-- r0 [learner] **name_sense** `nine:new2`: named 'Extent (discovered): before a relation word, with 'pct' after it'
-- r0 [learner] **name_sense** `nine:new3`: named 'Condition (discovered): right before 'mths', with 'mths' after it'
-- r0 [learner] **name_sense** `nine:new4`: named 'Relative (discovered): after 'profit', right after 'profit''
-- r0 [learner] **name_sense** `nine:new5`: named 'Duration (discovered): right before 'month', with 'month' after it'
-- r0 [learner] **name_sense** `nine:new6`: named 'Ensemble (discovered): with 'ct' after it, before a place word'
-- r0 [learner] **name_sense** `none:new1`: named 'not any, not one - variant: in varied contexts'
-- r0 [learner] **name_sense** `none:new2`: named 'Indefinite (discovered): it acts as a noun, right before a modal verb'
-- r0 [learner] **name_sense** `none:new3`: named 'Extent (discovered): right before 'to', right before 'to''
+- r0 [learner] **name_sense** `nine:new1`: named 'Extent (discovered): before a relation word, with 'pct' after it'
+- r0 [learner] **name_sense** `nine:new2`: named 'Generic (discovered): right before 'mths', with 'mths' after it'
+- r0 [learner] **name_sense** `nine:new3`: named 'Ensemble (discovered): with 'ct' after it, right before 'cts''
+- r0 [learner] **name_sense** `nine:new4`: named 'RateUnit (discovered): before a time word, right before 'months''
+- r0 [learner] **name_sense** `nine:new5`: named 'Indefinite (discovered): with 'month' after it, right before 'month''
+- r0 [learner] **name_sense** `no:new1`: named 'negative answer - variant: at the end of a clause, right before punctuation'
+- r0 [learner] **name_sense** `none:new1`: named 'Indefinite (discovered): it acts as a noun, right before a modal verb'
+- r0 [learner] **name_sense** `none:new2`: named 'Excess (discovered): after 'be', attached to a being/state verb'
+- r0 [learner] **name_sense** `none:new3`: named 'Partitive (discovered): right before 'of', right before a preposition'
 - r0 [learner] **name_sense** `none:new4`: named 'Also (discovered): right before punctuation, at the end of a clause'
-- r0 [learner] **name_sense** `none:new5`: named 'Classifying (discovered): after 'be', attached to a being/state verb'
 - r0 [learner] **name_sense** `nonetheless:new1`: named 'Discourse (discovered): at the start of the sentence, right before ',''
 - r0 [learner] **name_sense** `nor:new1`: named 'Result (discovered): right after ',', right before a base-form verb'
-- r0 [learner] **name_sense** `nor:new2`: named 'Deictic (discovered): before a noun then punctuation, right after ',''
-- r0 [learner] **name_sense** `nor:new3`: named 'Reformulation (discovered): right after ',', right after punctuation'
-- r0 [learner] **name_sense** `nor:new4`: named 'and ... not either - variant: at the start of the sentence, right before a present-tense verb'
-- r0 [learner] **name_sense** `nor:new5`: named 'Discourse (discovered): right after ';', it acts as a conjunction'
-- r0 [learner] **name_sense** `not:new1`: named 'Infinitive (discovered): right after 'do', after 'do''
-- r0 [learner] **name_sense** `now:new1`: named 'Excess (discovered): it acts as an adverb, right before a present-tense verb'
-- r0 [learner] **name_sense** `now:new2`: named 'Substitute (discovered): at the end of a clause, right before punctuation'
-- r0 [learner] **name_sense** `now:new3`: named 'Formula (discovered): right after a number, capitalised mid-sentence'
-- r0 [learner] **name_sense** `now:new4`: named 'Epistemic (discovered): followed by a pronoun, before a pronoun'
-- r0 [learner] **name_sense** `now:new5`: named 'Deduction (discovered): it acts as an adverb, right before a present-tense verb'
-- r0 [learner] **name_sense** `now:new6`: named 'Excess (discovered): right before an adjective, attached to a past-tense verb'
-- r0 [learner] **name_sense** `now:new7`: named 'discourse now - variant: right before 'therefore', right after a number'
+- r0 [learner] **name_sense** `nor:new2`: named 'and ... not either - variant: at the start of the sentence, it acts as a conjunction'
+- r0 [learner] **name_sense** `nor:new3`: named 'Deictic (discovered): before a noun then punctuation, right after ',''
+- r0 [learner] **name_sense** `nor:new4`: named 'Result (discovered): right after ',', right after punctuation'
+- r0 [learner] **name_sense** `nor:new5`: named 'Ancillary (discovered): right after ';', it acts as a conjunction'
+- r0 [learner] **name_sense** `not:new1`: named 'Infinitive (discovered): after 'do', right after 'do''
+- r0 [learner] **name_sense** `not:new2`: named 'ProVerb (discovered): it acts as an adverb, attached to a present-tense verb'
+- r0 [learner] **name_sense** `not:new3`: named 'Infinitive (discovered): right before a base-form verb, it acts as an adverb'
+- r0 [learner] **name_sense** `now:new1`: named 'Excess (discovered): it acts as an adverb, after 'be''
+- r0 [learner] **name_sense** `now:new2`: named 'Also (discovered): at the end of a clause, right before punctuation'
+- r0 [learner] **name_sense** `now:new3`: named 'Cleft (discovered): it acts as an adverb, right before a present-tense verb'
+- r0 [learner] **name_sense** `now:new4`: named 'Formula (discovered): right after a number, capitalised mid-sentence'
+- r0 [learner] **name_sense** `now:new5`: named 'Affirmative (discovered): followed by a pronoun, before a pronoun'
 - r0 [learner] **name_sense** `off:new1`: named 'Particle (discovered): after 'cut', right after 'cut''
-- r0 [learner] **name_sense** `off:new2`: named 'Existential (discovered): right before a possessive, followed by a noun'
+- r0 [learner] **name_sense** `off:new2`: named 'Goal (discovered): right before a possessive, before a possessive then a noun'
 - r0 [learner] **name_sense** `off:new3`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `off:new4`: named 'Also (discovered): right before '.', right before punctuation'
-- r0 [learner] **name_sense** `once:new1`: named 'Intensifier (discovered): right before 'more', right before an adjective'
+- r0 [learner] **name_sense** `off:new4`: named 'Also (discovered): at the end of a clause, right before '.''
+- r0 [learner] **name_sense** `once:new1`: named 'Intensifier (discovered): right before 'more', right before an adverb'
 - r0 [learner] **name_sense** `once:new2`: named 'at once - variant: right after 'at', right after a preposition'
-- r0 [learner] **name_sense** `once:new3`: named 'Volition (discovered): right before 'again', right before an adverb'
-- r0 [learner] **name_sense** `one another:new1`: named 'Generic (discovered): right after a preposition, it acts as a number'
-- r0 [learner] **name_sense** `one another:new2`: named 'Complement (discovered): attached to a past-tense verb, it acts as a number'
+- r0 [learner] **name_sense** `once:new3`: named 'one time - variant: right before a preposition, it acts as an adverb'
+- r0 [learner] **name_sense** `one:new1`: named 'one of a group - variant: right before 'of', right before a preposition'
+- r0 [learner] **name_sense** `one:new2`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `one:new3`: named 'Deictic (discovered): followed by a noun, right before a noun'
+- r0 [learner] **name_sense** `one:new4`: named 'Also (discovered): at the end of a clause, it acts as a number'
+- r0 [learner] **name_sense** `one:new5`: named 'Indefinite (discovered): before a whole clause (subject + verb), at the start of the sentence'
+- r0 [learner] **name_sense** `one another:new1`: named 'new use: it acts as a number, right after a preposition'
 - r0 [learner] **name_sense** `only:new1`: named 'Partitive (discovered): it acts as an adverb, right before a preposition'
 - r0 [learner] **name_sense** `only:new2`: named 'the only / an only child - variant: in varied contexts'
-- r0 [learner] **name_sense** `only:new3`: named 'the only / an only child - variant: in varied contexts'
-- r0 [learner] **name_sense** `opposite:new1`: named 'Kind (discovered): right before a noun, followed by a noun'
+- r0 [learner] **name_sense** `only:new3`: named 'Generic (discovered): it acts as an adverb, followed by a noun'
+- r0 [learner] **name_sense** `opposite:new1`: named 'Only (discovered): right before a noun, followed by a noun'
 - r0 [learner] **name_sense** `opposite:new2`: named 'new use: in varied contexts'
 - r0 [learner] **name_sense** `or:new1`: named 'Approximator (discovered): right before a number, before a number then a noun'
-- r0 [learner] **name_sense** `or:new2`: named 'Topic (discovered): it acts as a conjunction, followed by a noun'
-- r0 [learner] **name_sense** `other:new1`: named 'new use: right after a conjunction, right after 'and''
-- r0 [learner] **name_sense** `other:new2`: named 'Proportion (discovered): right after a preposition, followed by a noun'
-- r0 [learner] **name_sense** `other:new3`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `other:new4`: named 'Expletive (discovered): at the start of the sentence, before a whole clause (subject + verb)'
+- r0 [learner] **name_sense** `other:new1`: named 'Circumstance (discovered): it acts as an adjective, followed by a noun'
+- r0 [learner] **name_sense** `other:new2`: named 'Deictic (discovered): right after a preposition, attached to a noun'
+- r0 [learner] **name_sense** `other:new3`: named 'the other one (on its own) - variant: in varied contexts'
+- r0 [learner] **name_sense** `other:new4`: named 'Sequence (discovered): right after a conjunction, right after 'and''
+- r0 [learner] **name_sense** `other:new5`: named 'Expletive (discovered): at the start of the sentence, before a whole clause (subject + verb)'
 - r0 [learner] **name_sense** `others:new1`: named 'content use: at the start of the sentence, it acts as a noun'
-- r0 [learner] **name_sense** `others:new2`: named 'content use: right after 'and', right after a conjunction'
 - r0 [learner] **name_sense** `otherwise:new1`: named 'Discourse (discovered): at the start of the sentence, right before ',''
-- r0 [learner] **name_sense** `otherwise:new2`: named 'Yet (discovered): right after 'not', right before a modal verb'
-- r0 [learner] **name_sense** `ought:new1`: named 'Also (discovered): it acts as a modal, right after a pronoun'
+- r0 [learner] **name_sense** `otherwise:new2`: named 'Sequence (discovered): right after 'not', right before a modal verb'
+- r0 [learner] **name_sense** `ought:new1`: named 'ProVerb (discovered): it acts as a modal, right after a pronoun'
 - r0 [learner] **name_sense** `ought:new2`: named 'Necessity (discovered): it acts as a modal, before 'to' then a base-form verb'
 - r0 [learner] **name_sense** `ought:new3`: named 'new use: right before a preposition, it acts as a modal'
-- r0 [learner] **name_sense** `our:new1`: named 'Additional (discovered): followed by a noun, right before a noun'
-- r0 [learner] **name_sense** `our:new2`: named 'Characteristic (discovered): it acts as a possessive, followed by a noun'
-- r0 [learner] **name_sense** `our:new3`: named 'Unique (discovered): right before a name, followed by a name'
-- r0 [learner] **name_sense** `ours:new1`: named 'new use: it acts as a noun, attached to an adjective'
-- r0 [learner] **name_sense** `out:new1`: named 'new use: after 'go', attached to a motion verb'
-- r0 [learner] **name_sense** `out:new2`: named 'Existential (discovered): followed by a noun, right before a determiner'
-- r0 [learner] **name_sense** `out:new3`: named 'Causer (discovered): attached to a touching verb, it acts as a verb particle'
-- r0 [learner] **name_sense** `out of:new1`: named 'Locus (discovered): it acts as a preposition/subordinator, followed by a noun'
-- r0 [learner] **name_sense** `out of:new2`: named 'Path (discovered): it acts as a preposition/subordinator, before a man-made object'
+- r0 [learner] **name_sense** `our:new1`: named 'Characteristic (discovered): followed by a noun, right before a noun'
+- r0 [learner] **name_sense** `our:new2`: named 'Org (discovered): right before a name, followed by a name'
+- r0 [learner] **name_sense** `our:new3`: named 'Characteristic (discovered): it acts as a possessive, followed by a noun'
+- r0 [learner] **name_sense** `ours:new1`: named 'Anaphoric (discovered): it acts as a noun, attached to an adjective'
+- r0 [learner] **name_sense** `out:new1`: named 'new use: it acts as a verb particle, attached to a motion verb'
+- r0 [learner] **name_sense** `out:new2`: named 'Source (discovered): followed by a noun, right before a determiner'
+- r0 [learner] **name_sense** `out of:new1`: named 'Circumstance (discovered): it acts as a preposition/subordinator, right before a determiner'
+- r0 [learner] **name_sense** `out of:new2`: named 'Relative (discovered): before a body part, it acts as a preposition/subordinator'
 - r0 [learner] **name_sense** `outside:new1`: named 'Org (discovered): it acts as a preposition/subordinator, followed by a name'
 - r0 [learner] **name_sense** `outside:new2`: named 'outer part; external (noun or adjective) - variant: right after 'the', right after a determiner'
+- r0 [learner] **name_sense** `outside:new3`: named 'outer part; external (noun or adjective) - variant: in varied contexts'
 - r0 [learner] **name_sense** `pending:new1`: named 'content use: right before a noun, right after a determiner'
 - r0 [learner] **name_sense** `per:new1`: named 'Relative (discovered): right before 'share', with 'share' after it'
-- r0 [learner] **name_sense** `per:new2`: named 'SetIteration (discovered): before an amount or measure, right before 'tonne''
-- r0 [learner] **name_sense** `per:new3`: named 'Distributive (discovered): it acts as a preposition/subordinator, followed by a noun'
-- r0 [learner] **name_sense** `per:new4`: named 'Whole (discovered): with 'cent' after it, right before 'cent''
-- r0 [learner] **name_sense** `per:new5`: named 'for each, in each - variant: with 'day' after it, right before 'day''
-- r0 [learner] **name_sense** `per:new6`: named 'content use: with 'ó' after it, right before 'ó''
+- r0 [learner] **name_sense** `per:new2`: named 'new use: before an amount or measure, it acts as a preposition/subordinator'
+- r0 [learner] **name_sense** `per:new3`: named 'Whole (discovered): with 'cent' after it, right before 'cent''
+- r0 [learner] **name_sense** `per:new4`: named 'content use: with 'ó' after it, right before 'ó''
 - r0 [learner] **name_sense** `perhaps:new1`: named 'Exception (discovered): it acts as an adverb, right before an adverb'
 - r0 [learner] **name_sense** `perhaps:new2`: named 'Also (discovered): at the end of a clause, right before punctuation'
-- r0 [learner] **name_sense** `perhaps:new3`: named 'Excess (discovered): attached to a being/state verb, after 'be''
-- r0 [learner] **name_sense** `perhaps:new4`: named 'possibly - variant: in varied contexts'
-- r0 [learner] **name_sense** `perhaps:new5`: named 'polite suggestion - variant: before a whole clause (subject + verb), followed by a pronoun'
+- r0 [learner] **name_sense** `perhaps:new3`: named 'Affirmative (discovered): followed by a pronoun, before a pronoun'
+- r0 [learner] **name_sense** `perhaps:new4`: named 'Excess (discovered): attached to a being/state verb, after 'be''
+- r0 [learner] **name_sense** `perhaps:new5`: named 'possibly - variant: in varied contexts'
 - r0 [learner] **name_sense** `perhaps:new6`: named 'possibly - variant: in varied contexts'
 - r0 [learner] **name_sense** `perhaps:new7`: named 'possibly - variant: in varied contexts'
 - r0 [learner] **name_sense** `prior to:new1`: named 'Relative (discovered): attached to a noun, it acts as an adverb'
 - r0 [learner] **name_sense** `prior to:new2`: named 'Time (discovered): it acts as an adverb, at the start of the sentence'
 - r0 [learner] **name_sense** `provided:new1`: named 'content use: with 'money' after it, right before 'the''
-- r0 [learner] **name_sense** `provided:new2`: named 'content use: it acts as a participle, right before a preposition'
+- r0 [learner] **name_sense** `provided:new2`: named 'content use: right before a preposition, right before 'by''
 - r0 [learner] **name_sense** `provided:new3`: named 'supplied (verb) - variant: in varied contexts'
-- r0 [learner] **name_sense** `quite:new1`: named 'Circumstance (discovered): it acts as an adverb, right before an adjective'
-- r0 [learner] **name_sense** `rather:new1`: named 'would rather (preference) - variant: in varied contexts'
-- r0 [learner] **name_sense** `rather:new2`: named 'on the contrary - variant: in varied contexts'
-- r0 [learner] **name_sense** `rather than:new1`: named 'Possession (discovered): it acts as an adverb, followed by a noun'
-- r0 [learner] **name_sense** `round:new1`: named 'content use: right before a noun, it acts as a noun'
-- r0 [learner] **name_sense** `round:new2`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `round:new3`: named 'content use: right before 'about', right before a preposition'
-- r0 [learner] **name_sense** `seven:new1`: named 'Ensemble (discovered): with 'ct' after it, right before 'cts''
-- r0 [learner] **name_sense** `seven:new2`: named 'Approximator (discovered): right before a number, right before 'thousand''
-- r0 [learner] **name_sense** `seven:new3`: named 'Superlative (discovered): right after 'the', right after a determiner'
+- r0 [learner] **name_sense** `provided:new4`: named 'content use: after 'be', attached to a being/state verb'
+- r0 [learner] **name_sense** `provided:new5`: named 'supplied (verb) - variant: in varied contexts'
+- r0 [learner] **name_sense** `provided:new6`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `quite:new1`: named 'Direction (discovered): it acts as an adverb, right after a past-tense verb'
+- r0 [learner] **name_sense** `quite:new2`: named 'Circumstance (discovered): right before an adjective, it acts as an adverb'
+- r0 [learner] **name_sense** `quite:new3`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `rather:new1`: named 'Emphatic (discovered): it acts as an adverb, right after a pronoun'
+- r0 [learner] **name_sense** `rather:new2`: named 'on the contrary - variant: at the start of the sentence, right before ',''
+- r0 [learner] **name_sense** `regarding:new1`: named 'content use: followed by a noun, it acts as an -ing verb'
+- r0 [learner] **name_sense** `round:new1`: named 'content use: after 'look', attached to a perceiving verb'
+- r0 [learner] **name_sense** `round:new2`: named 'content use: right before 'about', before a preposition then a pronoun'
+- r0 [learner] **name_sense** `round:new3`: named 'content use: before a preposition then punctuation, right before 'about''
+- r0 [learner] **name_sense** `round:new4`: named 'content use: right after 'and', right after a conjunction'
+- r0 [learner] **name_sense** `round:new5`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `seven:new1`: named 'Kind (discovered): right before 'pct', with 'pct' after it'
+- r0 [learner] **name_sense** `seven:new2`: named 'Superlative (discovered): right after 'the', right after a determiner'
+- r0 [learner] **name_sense** `seven:new3`: named 'Approximator (discovered): right before a number, right before 'thousand''
 - r0 [learner] **name_sense** `seven:new4`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `several:new1`: named 'Intensifier (discovered): it acts as an adjective, followed by a noun'
-- r0 [learner] **name_sense** `several:new2`: named 'Duration (discovered): before a time word, right before a noun'
-- r0 [learner] **name_sense** `shall:new1`: named 'Prediction (discovered): right before a base-form verb, it acts as a modal'
+- r0 [learner] **name_sense** `seven:new5`: named 'Relative (discovered): after 'profit', right after 'profit''
+- r0 [learner] **name_sense** `several:new1`: named 'Degree (discovered): it acts as an adjective, followed by a noun'
+- r0 [learner] **name_sense** `shall:new1`: named 'content use: right after 'thou', after 'thou''
 - r0 [learner] **name_sense** `shall:new2`: named 'Request (discovered): followed by a pronoun, before a pronoun'
 - r0 [learner] **name_sense** `shall:new3`: named 'new use: in varied contexts'
 - r0 [learner] **name_sense** `she:new1`: named 'Contrast (discovered): it acts as a pronoun, right before a past-tense verb'
 - r0 [learner] **name_sense** `she:new2`: named 'Expletive (discovered): at the start of the sentence, it acts as a pronoun'
-- r0 [learner] **name_sense** `since:new1`: named 'from a past time until now - variant: right after a noun, attached to a noun'
-- r0 [learner] **name_sense** `since:new2`: named 'Time (discovered): at the start of the sentence, it acts as a preposition/subordinator'
-- r0 [learner] **name_sense** `since:new3`: named 'Relative (discovered): attached to an event word, after 'time''
-- r0 [learner] **name_sense** `since:new4`: named 'because - variant: right after ',', right after punctuation'
-- r0 [learner] **name_sense** `six:new1`: named 'SetIteration (discovered): it acts as a number, followed by a noun'
-- r0 [learner] **name_sense** `so:new1`: named 'Contrast (discovered): right after punctuation, it acts as an adverb'
-- r0 [learner] **name_sense** `so:new2`: named 'discourse so - variant: at the start of the sentence, before a pronoun then a past-tense verb'
-- r0 [learner] **name_sense** `so:new3`: named 'discourse so - variant: right after a number, capitalised mid-sentence'
+- r0 [learner] **name_sense** `should:new1`: named 'Deduction (discovered): right after a pronoun, it acts as a modal'
+- r0 [learner] **name_sense** `should:new2`: named 'Request (discovered): right after 'why', right after a wh-word'
+- r0 [learner] **name_sense** `since:new1`: named 'because - variant: right after ',', right after punctuation'
+- r0 [learner] **name_sense** `since:new2`: named 'Relative (discovered): attached to an event word, after 'time''
+- r0 [learner] **name_sense** `since:new3`: named 'Concession (discovered): at the start of the sentence, it acts as a preposition/subordinator'
+- r0 [learner] **name_sense** `since:new4`: named 'from a past time until now - variant: right after a noun, attached to a noun'
+- r0 [learner] **name_sense** `six:new1`: named 'Ensemble (discovered): it acts as a number, followed by a noun'
+- r0 [learner] **name_sense** `six:new2`: named 'Duration (discovered): before a time word, right before a noun'
+- r0 [learner] **name_sense** `so:new1`: named 'to such a degree - variant: it acts as an adverb, right before an adjective'
+- r0 [learner] **name_sense** `so:new2`: named 'Intensifier (discovered): right after an adverb, right before an adjective'
+- r0 [learner] **name_sense** `so:new3`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `so:new4`: named 'discourse so - variant: in varied contexts'
 - r0 [learner] **name_sense** `sometimes:new1`: named 'Role (discovered): it acts as an adverb, attached to a noun'
 - r0 [learner] **name_sense** `sometimes:new2`: named 'Contrast (discovered): right after ',', right after 'and''
-- r0 [learner] **name_sense** `sometimes:new3`: named 'Passive (discovered): right before a past participle, before a past participle then a preposition'
-- r0 [learner] **name_sense** `sometimes:new4`: named 'Condition (discovered): before a pronoun then a present-tense verb, followed by a pronoun'
-- r0 [learner] **name_sense** `sometimes:new5`: named 'Epistemic (discovered): at the start of the sentence, before a whole clause (subject + verb)'
-- r0 [learner] **name_sense** `sometimes:new6`: named 'Topic (discovered): right after a noun, attached to a communication word'
-- r0 [learner] **name_sense** `still:new1`: named 'Excess (discovered): it acts as an adverb, after 'be''
+- r0 [learner] **name_sense** `sometimes:new3`: named 'Passive (discovered): right before a past participle, it acts as an adverb'
+- r0 [learner] **name_sense** `sometimes:new4`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `sometimes:new5`: named 'Concessive (discovered): before a whole clause (subject + verb), followed by a pronoun'
+- r0 [learner] **name_sense** `somewhat:new1`: named 'Recent (discovered): it acts as an adverb, right after a past-tense verb'
+- r0 [learner] **name_sense** `somewhat:new2`: named 'Partitive (discovered): right before a preposition, it acts as an adverb'
+- r0 [learner] **name_sense** `somewhat:new3`: named 'Indefinite (discovered): followed by a noun, before an adjective then a noun'
+- r0 [learner] **name_sense** `still:new1`: named 'Conditional (discovered): it acts as an adverb, after 'be''
 - r0 [learner] **name_sense** `still:new2`: named 'Means (discovered): it acts as an adverb, right after a noun'
 - r0 [learner] **name_sense** `ten:new1`: named 'new use: followed by a noun, right before a noun'
-- r0 [learner] **name_sense** `ten:new2`: named 'Org (discovered): capitalised mid-sentence, after 'big''
-- r0 [learner] **name_sense** `ten:new3`: named 'Anaphoric (discovered): it acts as a noun, at the end of a clause'
+- r0 [learner] **name_sense** `ten:new2`: named 'Identity (discovered): capitalised mid-sentence, after 'big''
+- r0 [learner] **name_sense** `ten:new3`: named 'Reformulation (discovered): right after 'or', right after a conjunction'
+- r0 [learner] **name_sense** `ten:new4`: named 'Anaphoric (discovered): after 'top', right after 'top''
+- r0 [learner] **name_sense** `ten:new5`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `ten:new6`: named 'the number 10 (before a noun) - variant: with 'years' after it, before a time word'
+- r0 [learner] **name_sense** `ten:new7`: named 'the number 10 (before a noun) - variant: with 'minutes' after it, right before 'minutes''
+- r0 [learner] **name_sense** `ten:new8`: named 'the number 10 (before a noun) - variant: in varied contexts'
 - r0 [learner] **name_sense** `that:new1`: named 'Question (discovered): right after a pronoun, it acts as a wh-determiner'
-- r0 [learner] **name_sense** `that:new2`: named 'Sequence (discovered): it acts as a wh-determiner, right after a noun'
-- r0 [learner] **name_sense** `that:new3`: named 'that-clause - variant: it acts as a preposition/subordinator, before a whole clause (subject + verb)'
-- r0 [learner] **name_sense** `then:new1`: named 'Formula (discovered): capitalised mid-sentence, right after a number'
+- r0 [learner] **name_sense** `that:new2`: named 'Habitual (discovered): it acts as a wh-determiner, right after a noun'
+- r0 [learner] **name_sense** `the:new1`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `then:new1`: named 'Formula (discovered): right after a number, capitalised mid-sentence'
 - r0 [learner] **name_sense** `then:new2`: named 'Epistemic (discovered): at the start of the sentence, before a pronoun then a past-tense verb'
-- r0 [learner] **name_sense** `then:new3`: named 'Role (discovered): it acts as an adverb'
-- r0 [learner] **name_sense** `then:new4`: named 'if ... then - variant: in varied contexts'
-- r0 [learner] **name_sense** `then:new5`: named 'at that time - variant: right after a name, attached to a name'
-- r0 [learner] **name_sense** `then:new6`: named 'in that case - variant: at the end of a clause, right before punctuation'
-- r0 [learner] **name_sense** `thereby:new1`: named 'Substitute (discovered): at the end of a clause, right before punctuation'
+- r0 [learner] **name_sense** `then:new3`: named 'at that time - variant: right after a name, attached to a name'
+- r0 [learner] **name_sense** `thereby:new1`: named 'Indirect (discovered): at the end of a clause, right before punctuation'
 - r0 [learner] **name_sense** `therefore:new1`: named 'Simultaneous (discovered): capitalised mid-sentence, right after a number'
+- r0 [learner] **name_sense** `therefore:new2`: named 'Condition (discovered): right after punctuation, right after ':''
+- r0 [learner] **name_sense** `therefore:new3`: named 'Repetition (discovered): attached to a name, attached to a name'
+- r0 [learner] **name_sense** `therefore:new4`: named 'Negative (discovered): right before a past-tense verb, right after a name'
+- r0 [learner] **name_sense** `therefore:new5`: named 'Cleft (discovered): right after 'now', right before a present-tense verb'
+- r0 [learner] **name_sense** `therefore:new6`: named 'Substitute (discovered): before punctuation then a noun, at the end of a clause'
 - r0 [learner] **name_sense** `therein:new1`: named 'Substitute (discovered): at the end of a clause, right before punctuation'
+- r0 [learner] **name_sense** `these:new1`: named 'Characteristic (discovered): with 'things' after it, right before 'things''
+- r0 [learner] **name_sense** `these:new2`: named 'Distributive (discovered): right before 'are', right before a present-tense verb'
 - r0 [learner] **name_sense** `they:new1`: named 'new use: it acts as a pronoun, right before a modal verb'
-- r0 [learner] **name_sense** `they:new2`: named 'Sequence (discovered): right after 'and', right after a conjunction'
-- r0 [learner] **name_sense** `thine:new1`: named 'RateUnit (discovered): with 'house' after it, before a man-made object'
-- r0 [learner] **name_sense** `thine:new2`: named 'Deictic (discovered): right after a preposition, with 'hand' after it'
-- r0 [learner] **name_sense** `thine:new3`: named 'Universal (discovered): before an idea or knowledge word, right before a noun'
-- r0 [learner] **name_sense** `thine:new4`: named 'Dual (discovered): with 'enemy' after it, before a group or organisation'
-- r0 [learner] **name_sense** `this:new1`: named 'the present or current period - variant: in varied contexts'
-- r0 [learner] **name_sense** `thou:new1`: named 'Indefinite (discovered): followed by a noun, right before a noun'
+- r0 [learner] **name_sense** `they:new2`: named 'Sequence (discovered): right after 'and', right before a past-tense verb'
+- r0 [learner] **name_sense** `thine:new1`: named 'Deictic (discovered): right after a preposition, before a noun then punctuation'
+- r0 [learner] **name_sense** `thine:new2`: named 'new use: followed by a noun, with 'enemy' after it'
+- r0 [learner] **name_sense** `thine:new3`: named 'Universal (discovered): before an idea or knowledge word, followed by a noun'
+- r0 [learner] **name_sense** `this:new1`: named 'Deictic (discovered): before an event word, with 'time' after it'
+- r0 [learner] **name_sense** `those:new1`: named 'the people who - variant: right before 'that', right before a determiner'
+- r0 [learner] **name_sense** `thou:new1`: named 'Kind (discovered): followed by a noun, right before a noun'
 - r0 [learner] **name_sense** `thousand:new1`: named 'Also (discovered): at the end of a clause, right before punctuation'
-- r0 [learner] **name_sense** `thousand:new2`: named 'Indefinite (discovered): with 'men' after it, right before 'men''
-- r0 [learner] **name_sense** `thousand:new3`: named 'new use: right before a conjunction, right before 'and''
+- r0 [learner] **name_sense** `thousand:new2`: named 'Dual (discovered): with 'men' after it, right before 'men''
+- r0 [learner] **name_sense** `thousand:new3`: named 'new use: right before a conjunction, before a conjunction then a number'
 - r0 [learner] **name_sense** `thousand:new4`: named 'Only (discovered): right after 'a', right after a determiner'
-- r0 [learner] **name_sense** `thousand:new5`: named 'Existential (discovered): with 'pound' after it, right before 'pounds''
+- r0 [learner] **name_sense** `thousand:new5`: named 'the number 1,000 - variant: before an amount or measure, with 'pound' after it'
 - r0 [learner] **name_sense** `thousand:new6`: named 'Approximator (discovered): followed by a number, before a number'
 - r0 [learner] **name_sense** `thousand:new7`: named 'Definite (discovered): before an animal, with 'sheep' after it'
-- r0 [learner] **name_sense** `thousand:new8`: named 'Indefinite (discovered): right before 'cubic', with 'foot' after it'
-- r0 [learner] **name_sense** `three:new1`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `three:new2`: named '3 of a group (on its own) - variant: it acts as a number, right after a determiner'
-- r0 [learner] **name_sense** `three:new3`: named 'Duration (discovered): it acts as a number, followed by a noun'
-- r0 [learner] **name_sense** `through:new1`: named 'Stuff (discovered): right before a determiner, followed by a noun'
-- r0 [learner] **name_sense** `throughout:new1`: named 'Path (discovered): right before 'all', before a determiner then a determiner'
+- r0 [learner] **name_sense** `three:new1`: named '3 of a group (on its own) - variant: it acts as a number, followed by a noun'
+- r0 [learner] **name_sense** `three:new2`: named 'RateUnit (discovered): before a time word, right before a noun'
+- r0 [learner] **name_sense** `three:new3`: named 'new use: it acts as a number, followed by a noun'
+- r0 [learner] **name_sense** `three:new4`: named 'Ordinal (discovered): it acts as a number, right after a conjunction'
+- r0 [learner] **name_sense** `three:new5`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `throughout:new1`: named 'during the whole of - variant: in varied contexts'
 - r0 [learner] **name_sense** `throughout:new2`: named 'during the whole of - variant: it acts as a preposition/subordinator, followed by a noun'
-- r0 [learner] **name_sense** `throughout:new3`: named 'StartTime (discovered): right before 'their', before a possessive then a noun'
-- r0 [learner] **name_sense** `thus:new1`: named 'Contrast (discovered): right before 'saith', it acts as an adverb'
-- r0 [learner] **name_sense** `thus:new2`: named 'Discourse (discovered): at the start of the sentence, right before ',''
-- r0 [learner] **name_sense** `thus:new3`: named 'in this way - variant: in varied contexts'
-- r0 [learner] **name_sense** `thus:new4`: named 'therefore - variant: in varied contexts'
-- r0 [learner] **name_sense** `thus:new5`: named 'therefore - variant: in varied contexts'
-- r0 [learner] **name_sense** `thus:new6`: named 'therefore - variant: in varied contexts'
-- r0 [learner] **name_sense** `till:new1`: named 'content use: right after punctuation, right after ',''
-- r0 [learner] **name_sense** `till:new2`: named 'content use: before a whole clause (subject + verb), right before a pronoun'
-- r0 [learner] **name_sense** `till:new3`: named 'content use: before a pronoun then a past-tense verb, it acts as a verb'
+- r0 [learner] **name_sense** `throughout:new3`: named 'Path (discovered): right before 'all', before a determiner then a determiner'
+- r0 [learner] **name_sense** `throughout:new4`: named 'Extent (discovered): right before 'their', before a possessive then a noun'
+- r0 [learner] **name_sense** `thus:new1`: named 'Discourse (discovered): at the start of the sentence, right before ',''
 - r0 [learner] **name_sense** `together with:new1`: named 'Contrast (discovered): right after ',', right after punctuation'
+- r0 [learner] **name_sense** `too:new1`: named 'more than enough - variant: right before an adjective, it acts as an adverb'
+- r0 [learner] **name_sense** `too:new2`: named 'as well - variant: right before ',', right after ',''
 - r0 [learner] **name_sense** `toward:new1`: named 'contributing to, for - variant: right before an adjective, it acts as a preposition/subordinator'
-- r0 [learner] **name_sense** `toward:new2`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `toward:new3`: named 'Whole (discovered): it acts as a preposition/subordinator, right before a determiner'
-- r0 [learner] **name_sense** `towards:new1`: named 'in the direction of - variant: followed by a pronoun, before a pronoun'
-- r0 [learner] **name_sense** `towards:new2`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `towards:new3`: named 'PartPortion (discovered): followed by a name, before a name'
-- r0 [learner] **name_sense** `towards:new4`: named 'in the direction of - variant: in varied contexts'
-- r0 [learner] **name_sense** `two:new1`: named 'Superlative (discovered): right after a determiner, right after 'the''
-- r0 [learner] **name_sense** `under:new1`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `under:new2`: named 'ruled or governed by - variant: in varied contexts'
-- r0 [learner] **name_sense** `under:new3`: named 'Manner (discovered): it acts as a preposition/subordinator, before a state or condition'
-- r0 [learner] **name_sense** `under:new4`: named 'ruled or governed by - variant: right before a determiner, it acts as a preposition/subordinator'
+- r0 [learner] **name_sense** `toward:new2`: named 'Emphasis (discovered): it acts as a preposition/subordinator, right before a determiner'
+- r0 [learner] **name_sense** `toward:new3`: named 'near a part of - variant: in varied contexts'
+- r0 [learner] **name_sense** `two:new1`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `two:new2`: named 'Superlative (discovered): right after a determiner, right after 'the''
+- r0 [learner] **name_sense** `two:new3`: named 'Ordinal (discovered): it acts as a number, followed by a noun'
+- r0 [learner] **name_sense** `two:new4`: named '2 o'clock or 2 years old - variant: in varied contexts'
+- r0 [learner] **name_sense** `two:new5`: named 'RateUnit (discovered): before a time word, it acts as a number'
+- r0 [learner] **name_sense** `under:new1`: named 'ruled or governed by - variant: in varied contexts'
+- r0 [learner] **name_sense** `under:new2`: named 'Exception (discovered): before a state or condition, followed by a noun'
+- r0 [learner] **name_sense** `under:new3`: named 'ruled or governed by - variant: in varied contexts'
 - r0 [learner] **name_sense** `unlike:new1`: named 'Contrast (discovered): right after punctuation, right after ',''
-- r0 [learner] **name_sense** `until:new1`: named 'Result (discovered): right after ',', right after punctuation'
-- r0 [learner] **name_sense** `until:new2`: named 'not before ('not until') - variant: right after a past participle, attached to a past participle'
-- r0 [learner] **name_sense** `until:new3`: named 'Approximator (discovered): it acts as a preposition/subordinator, right before a number'
-- r0 [learner] **name_sense** `until:new4`: named 'Concessive (discovered): before a whole clause (subject + verb), it acts as a preposition/subordinator'
-- r0 [learner] **name_sense** `until:new5`: named 'up to the time when (introducing a clause) - variant: in varied contexts'
-- r0 [learner] **name_sense** `until:new6`: named 'Simultaneous (discovered): before a whole clause (subject + verb), right before a pronoun'
-- r0 [learner] **name_sense** `unto:new1`: named 'Simultaneous (discovered): followed by a pronoun, before a pronoun'
-- r0 [learner] **name_sense** `unto:new2`: named 'EndTime (discovered): before a determiner then a name, with 'lord' after it'
-- r0 [learner] **name_sense** `us:new1`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `us:new2`: named 'Advice (discovered): it acts as a pronoun, at the end of a clause'
-- r0 [learner] **name_sense** `us:new3`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `us:new4`: named 'FreeChoice (discovered): it is capitalised like a name, capitalised mid-sentence'
+- r0 [learner] **name_sense** `until:new1`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `unto:new1`: named 'Habitual (discovered): right after a noun, attached to a noun'
+- r0 [learner] **name_sense** `upon:new1`: named 'onto (formal) - variant: in varied contexts'
+- r0 [learner] **name_sense** `us:new1`: named 'content use: it is capitalised like a name, capitalised mid-sentence'
+- r0 [learner] **name_sense** `us:new2`: named 'Completion (discovered): it acts as a pronoun, at the end of a clause'
 - r0 [learner] **name_sense** `versus:new1`: named 'content use: after 'mln', right after 'mln''
-- r0 [learner] **name_sense** `versus:new2`: named 'content use: with 'mln' after it, before a number then a noun'
-- r0 [learner] **name_sense** `versus:new3`: named 'content use: before a number, followed by a number'
-- r0 [learner] **name_sense** `versus:new4`: named 'content use: before a noun then a number, right before a noun'
-- r0 [learner] **name_sense** `versus:new5`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `versus:new6`: named 'new use: it acts as an adverb, after 'mln''
-- r0 [learner] **name_sense** `versus:new7`: named 'content use: with 'ct' after it, before a place word'
+- r0 [learner] **name_sense** `versus:new2`: named 'content use: right before a number, before a number'
+- r0 [learner] **name_sense** `versus:new3`: named 'content use: with 'ct' after it, before a place word'
+- r0 [learner] **name_sense** `versus:new4`: named 'content use: right before a noun, before a noun then a number'
 - r0 [learner] **name_sense** `very:new1`: named 'Ordinal (discovered): it acts as an adverb, right before an adverb'
-- r0 [learner] **name_sense** `very:new2`: named 'Circumstance (discovered): right before an adjective, it acts as an adverb'
+- r0 [learner] **name_sense** `very:new2`: named 'Circumstance (discovered): it acts as an adverb, before an adjective then a noun'
 - r0 [learner] **name_sense** `via:new1`: named 'Purpose (discovered): it acts as a preposition/subordinator, after 'reserves''
-- r0 [learner] **name_sense** `via:new2`: named 'content use: it is capitalised like a name, capitalised mid-sentence'
-- r0 [learner] **name_sense** `via:new3`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `were:new1`: named 'Anaphoric (discovered): it acts as a past verb, right before a past participle'
-- r0 [learner] **name_sense** `whatever:new1`: named 'Condition (discovered): before a whole clause (subject + verb), right before a pronoun'
-- r0 [learner] **name_sense** `when:new1`: named 'Means (discovered): followed by an -ing verb, right before an -ing verb'
-- r0 [learner] **name_sense** `when:new2`: named 'Wish (discovered): right after 'and', right after a conjunction'
-- r0 [learner] **name_sense** `when:new3`: named 'Ensemble (discovered): before a pronoun then a present-tense verb, it acts as a wh-adverb'
-- r0 [learner] **name_sense** `when:new4`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `via:new2`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `via:new3`: named 'content use: it is capitalised like a name, capitalised mid-sentence'
+- r0 [learner] **name_sense** `was:new1`: named 'Copula (discovered): it acts as a past verb, right after a pronoun'
+- r0 [learner] **name_sense** `we:new1`: named 'new use: it acts as a pronoun, right before a modal verb'
+- r0 [learner] **name_sense** `we:new2`: named 'ThirdPerson (discovered): it acts as a pronoun, right after a preposition'
+- r0 [learner] **name_sense** `we:new3`: named 'Expletive (discovered): right after '"', right after punctuation'
+- r0 [learner] **name_sense** `were:new1`: named 'Existential (discovered): it acts as a past verb, attached to a noun'
+- r0 [learner] **name_sense** `whatever:new1`: named 'Affirmative (discovered): before a whole clause (subject + verb), with 'it' after it'
+- r0 [learner] **name_sense** `when:new1`: named 'Progressive (discovered): followed by an -ing verb, right before an -ing verb'
+- r0 [learner] **name_sense** `when:new2`: named 'Relative (discovered): attached to a noun, it acts as a wh-adverb'
+- r0 [learner] **name_sense** `when:new3`: named 'Reformulation (discovered): right after 'and', right after a conjunction'
+- r0 [learner] **name_sense** `when:new4`: named 'Explanation (discovered): before a pronoun then a present-tense verb, it acts as a wh-adverb'
+- r0 [learner] **name_sense** `when:new5`: named 'whenever / if - variant: followed by a noun, right before a noun'
 - r0 [learner] **name_sense** `whenever:new1`: named 'Discourse (discovered): at the start of the sentence, before a whole clause (subject + verb)'
-- r0 [learner] **name_sense** `where:new1`: named 'Result (discovered): right after ',', right after punctuation'
-- r0 [learner] **name_sense** `wherein:new1`: named 'content use: right after punctuation, right after ',''
+- r0 [learner] **name_sense** `where:new1`: named 'relative where - variant: in varied contexts'
+- r0 [learner] **name_sense** `where:new2`: named 'Circumstance (discovered): it acts as a wh-adverb, right after punctuation'
+- r0 [learner] **name_sense** `where:new3`: named 'Result (discovered): right after ',', right after punctuation'
+- r0 [learner] **name_sense** `where:new4`: named 'relative where - variant: in varied contexts'
+- r0 [learner] **name_sense** `whereas:new1`: named 'content use: before a pronoun then a past-tense verb, with 'thou' after it'
+- r0 [learner] **name_sense** `whereas:new2`: named 'content use: right before ',', at the end of a clause'
+- r0 [learner] **name_sense** `whereas:new3`: named 'while on the other hand - variant: in varied contexts'
+- r0 [learner] **name_sense** `wherein:new1`: named 'content use: right after ',', followed by a pronoun'
 - r0 [learner] **name_sense** `wherein:new2`: named 'content use: attached to a noun, right after a noun'
-- r0 [learner] **name_sense** `whether:new1`: named 'embedded yes/no question - variant: it acts as a preposition/subordinator, before a whole clause (subject + verb)'
-- r0 [learner] **name_sense** `whether:new2`: named 'new use: in varied contexts'
+- r0 [learner] **name_sense** `whether:new1`: named 'embedded yes/no question - variant: it acts as a preposition/subordinator, followed by a noun'
+- r0 [learner] **name_sense** `whether:new2`: named 'FreeRelative (discovered): it acts as a preposition/subordinator, before a whole clause (subject + verb)'
 - r0 [learner] **name_sense** `whether:new3`: named 'Obligation (discovered): before 'to' then a base-form verb, right before 'to''
-- r0 [learner] **name_sense** `whether:new4`: named 'Request (discovered): it is capitalised like a name, right after a conjunction'
-- r0 [learner] **name_sense** `whether:new5`: named 'embedded yes/no question - variant: in varied contexts'
-- r0 [learner] **name_sense** `whether:new6`: named 'FreeRelative (discovered): it acts as a preposition/subordinator, before a whole clause (subject + verb)'
+- r0 [learner] **name_sense** `whether:new4`: named 'Discourse (discovered): it is capitalised like a name, right after a conjunction'
+- r0 [learner] **name_sense** `whether:new5`: named 'Obligation (discovered): after 'decide', attached to a thinking verb'
+- r0 [learner] **name_sense** `while:new1`: named 'during the time that - variant: followed by an -ing verb, right before an -ing verb'
 - r0 [learner] **name_sense** `whilst:new1`: named 'Concession (discovered): right after 'and', it acts as a preposition/subordinator'
 - r0 [learner] **name_sense** `who:new1`: named 'Relative (discovered): it acts as a wh-pronoun, right after a noun'
-- r0 [learner] **name_sense** `whom:new1`: named 'Ensemble (discovered): it acts as a wh-pronoun, before a whole clause (subject + verb)'
-- r0 [learner] **name_sense** `whom:new2`: named 'Question (discovered): before an adverb then a name, right before 'thus''
-- r0 [learner] **name_sense** `whom:new3`: named 'Vocative (discovered): right after ',', right after punctuation'
-- r0 [learner] **name_sense** `whom:new4`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `whom:new5`: named 'Concessive (discovered): right before a pronoun, followed by a pronoun'
-- r0 [learner] **name_sense** `whom:new6`: named 'relative whom - variant: right before a past-tense verb, right after 'of''
-- r0 [learner] **name_sense** `whose:new1`: named 'Result (discovered): right after ',', right after punctuation'
-- r0 [learner] **name_sense** `whose:new2`: named 'Topic (discovered): tagged WP$, followed by a noun'
+- r0 [learner] **name_sense** `whom:new1`: named 'Vocative (discovered): right after punctuation, right after ',''
+- r0 [learner] **name_sense** `whom:new2`: named 'Role (discovered): right before an adverb, right after 'to''
+- r0 [learner] **name_sense** `whom:new3`: named 'Dual (discovered): it acts as a wh-pronoun, right after a preposition'
+- r0 [learner] **name_sense** `whose:new1`: named 'Result (discovered): tagged WP$, right after punctuation'
+- r0 [learner] **name_sense** `whose:new2`: named 'Condition (discovered): followed by a noun, tagged WP$'
 - r0 [learner] **name_sense** `why:new1`: named 'Contrast (discovered): right after ',', right after punctuation'
 - r0 [learner] **name_sense** `why:new2`: named 'Question (discovered): right before a modal verb, right before 'should''
-- r0 [learner] **name_sense** `why:new3`: named 'embedded why - variant: attached to a thinking verb, right after 'know''
-- r0 [learner] **name_sense** `why:new4`: named 'asking for a reason - variant: right after ':', before a present-tense verb then a pronoun'
-- r0 [learner] **name_sense** `why:new5`: named 'the reason why - variant: right after a present-tense verb, attached to a present-tense verb'
-- r0 [learner] **name_sense** `will:new1`: named 'Necessity (discovered): it acts as a modal, attached to a noun'
+- r0 [learner] **name_sense** `why:new3`: named 'Condition (discovered): it acts as a wh-adverb, right after punctuation'
+- r0 [learner] **name_sense** `why:new4`: named 'Why, ...! - variant: right before ',', at the end of a clause'
+- r0 [learner] **name_sense** `why:new5`: named 'asking for a reason - variant: right after ':', before a present-tense verb then a pronoun'
+- r0 [learner] **name_sense** `why:new6`: named 'embedded why - variant: attached to a thinking verb, right after 'know''
+- r0 [learner] **name_sense** `why:new7`: named 'the reason why - variant: right after a present-tense verb, attached to a present-tense verb'
+- r0 [learner] **name_sense** `will:new1`: named 'new use: in varied contexts'
 - r0 [learner] **name_sense** `within:new1`: named 'in less than a period - variant: before a time word, at the start of the sentence'
-- r0 [learner] **name_sense** `without:new1`: named 'new use: in varied contexts'
-- r0 [learner] **name_sense** `without:new2`: named 'Progressive (discovered): followed by an -ing verb, it acts as a preposition/subordinator'
 - r0 [learner] **name_sense** `worth:new1`: named 'deserving, justifying - variant: in varied contexts'
-- r0 [learner] **name_sense** `worth:new2`: named 'deserving, justifying - variant: in varied contexts'
-- r0 [learner] **name_sense** `worth:new3`: named 'content use: right before a number, before a number then a noun'
-- r0 [learner] **name_sense** `worth:new4`: named 'content use: right before 'of', after 'dlrs''
-- r0 [learner] **name_sense** `worth:new5`: named 'having a value of - variant: in varied contexts'
-- r0 [learner] **name_sense** `worth:new6`: named 'deserving, justifying - variant: in varied contexts'
+- r0 [learner] **name_sense** `worth:new2`: named 'content use: right before a number, before a number then a noun'
+- r0 [learner] **name_sense** `worth:new3`: named 'content use: right before 'of', after 'dlrs''
+- r0 [learner] **name_sense** `worth:new4`: named 'having a value of - variant: in varied contexts'
 - r0 [learner] **name_sense** `would:new1`: named 'Necessity (discovered): it acts as a modal, attached to a noun'
-- r0 [learner] **name_sense** `would:new2`: named 'hypothetical result - variant: in varied contexts'
-- r0 [learner] **name_sense** `would:new3`: named 'polite request / wish - variant: in varied contexts'
+- r0 [learner] **name_sense** `would:new2`: named 'Deduction (discovered): right before 'have', it acts as a modal'
 - r0 [learner] **name_sense** `yes:new1`: named 'discourse yes - variant: right after '"', it is capitalised like a name'
-- r0 [learner] **name_sense** `yes:new2`: named 'discourse yes - variant: right after ',', it acts as an interjection'
-- r0 [learner] **name_sense** `yet:new1`: named 'Habitual (discovered): it acts as an adverb, after 'be''
+- r0 [learner] **name_sense** `yes:new2`: named 'Contrast (discovered): right after ':', it acts as a noun'
+- r0 [learner] **name_sense** `yes:new3`: named 'new use: right after '.', it acts as an interjection'
+- r0 [learner] **name_sense** `yet:new1`: named 'Role (discovered): it acts as an adverb, attached to a being/state verb'
 - r0 [learner] **name_sense** `yet:new2`: named 'Contrast (discovered): right after punctuation, it acts as a conjunction'
 - r0 [learner] **name_sense** `yet:new3`: named 'Expletive (discovered): at the start of the sentence, it acts as an adverb'
 - r0 [learner] **name_sense** `yet:new4`: named 'but still - variant: right after a conjunction, right after 'and''
-- r0 [learner] **name_sense** `yet:new5`: named 'up to now - variant: at the end of a clause, right before punctuation'
-- r0 [learner] **name_sense** `you:new1`: named 'Ever (discovered): it acts as a pronoun, right before a modal verb'
+- r0 [learner] **name_sense** `yet:new5`: named 'up to now - variant: in varied contexts'
+- r0 [learner] **name_sense** `you:new1`: named 'Infinitive (discovered): it acts as a pronoun, right before a base-form verb'
 - r0 [learner] **name_sense** `yours:new1`: named 'Reflexive (discovered): attached to a base-form verb, right after a base-form verb'
-- r0 [learner] **name_sense** `yours:new2`: named 'Classifying (discovered): after 'be', attached to a being/state verb'
+- r0 [learner] **name_sense** `yours:new2`: named 'Completion (discovered): after 'be', attached to a being/state verb'
 - r0 [learner] **refit** `kb`: re-formed meanings of 349 words from memory

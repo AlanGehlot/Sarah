@@ -76,13 +76,24 @@ def test_fit_word_discovers_a_meaning_the_base_lacked():
     assert len(res["keys"]) == 2 and res["events"][0]["kind"] == "split"
 
 
-def test_fit_word_merges_base_meanings_the_data_does_not_support():
+def test_base_meanings_merge_only_when_the_data_says_they_are_one():
     rng = np.random.default_rng(1)
     d = 32
     c = unit(rng.normal(size=d))
     X = unit(c + 0.3 * rng.normal(size=(120, d)))
     feats = [{"obj=noun.time"}] * 120
-    p1, p2 = unit(c + 0.2 * rng.normal(size=d)), unit(c + 0.2 * rng.normal(size=d))
+    # two base meanings whose prototypes coincide on one blob of uses -> merged
+    p1 = unit(c + 0.05 * rng.normal(size=d))
+    p2 = unit(c + 0.05 * rng.normal(size=d))
     res = fit_word(X, feats, ["s1", "s2"], [p1, p2], [p1, p2], DEFAULT_POLICY)
     assert any(e["kind"] == "merge" for e in res["events"])
     assert len(set(res["labels"].tolist())) == 1
+
+
+def test_base_meanings_stay_apart_when_vectors_separate_them():
+    # no readable feature tells them apart, but the vectors do: base meanings keep the benefit of the doubt
+    X, _, a, b = _blobs(seed=3)
+    feats = [{"obj=noun.time"}] * len(X)
+    res = fit_word(X, feats, ["s1", "s2"], [a, b], [a, b], DEFAULT_POLICY)
+    assert not any(e["kind"] == "merge" for e in res["events"])
+    assert len(set(res["labels"].tolist())) == 2
