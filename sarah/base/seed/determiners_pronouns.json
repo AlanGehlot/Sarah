@@ -1,0 +1,4955 @@
+{
+  "group": "determiners_pronouns",
+  "entries": [
+    {
+      "word": "a",
+      "forms": [
+        "a"
+      ],
+      "categories": [
+        "article",
+        "content_use"
+      ],
+      "senses": [
+        {
+          "key": "indefinite",
+          "label": "Indefinite",
+          "name": "introduces a new single thing",
+          "category": "article",
+          "gloss": "Introduces one person or thing that the reader has not met before.",
+          "examples": [
+            "Yesterday [a] stranger knocked on our door asking for directions.",
+            "Scientists have discovered [a] new species of frog in the Andes.",
+            "She opened the box and found [a] letter from her grandmother.",
+            "During the night, [a] fire broke out in the old warehouse."
+          ]
+        },
+        {
+          "key": "generic",
+          "label": "Generic",
+          "name": "any typical member of a class",
+          "category": "article",
+          "gloss": "Refers to any typical member of a class, so the statement holds for all of them.",
+          "examples": [
+            "[A] triangle has three sides and three angles.",
+            "[A] good teacher listens carefully to every student.",
+            "In those days, [a] soldier was expected to obey without question."
+          ]
+        },
+        {
+          "key": "classifying",
+          "label": "Classifying",
+          "name": "says what kind of thing something is",
+          "category": "article",
+          "gloss": "Used after be or as to say what kind or class a person or thing belongs to.",
+          "examples": [
+            "Her father worked as [a] carpenter for forty years.",
+            "My neighbour is [a] retired police officer from Glasgow.",
+            "Lincoln was [a] lawyer before he entered politics."
+          ]
+        },
+        {
+          "key": "rate",
+          "label": "RateUnit",
+          "name": "per, for each",
+          "category": "article",
+          "gloss": "Means 'per' or 'for each' in expressions of rate, price or frequency.",
+          "examples": [
+            "Take two tablets three times [a] day after meals.",
+            "Petrol now costs nearly two dollars [a] litre.",
+            "The workers were paid ten shillings [a] week."
+          ]
+        },
+        {
+          "key": "numeral_one",
+          "label": "Cardinal",
+          "name": "one, with numbers and measures",
+          "category": "article",
+          "gloss": "Means 'one' before numbers, measures and amounts.",
+          "examples": [
+            "The cathedral took more than [a] hundred years to build.",
+            "The village lies about [a] mile from the coast.",
+            "He bought [a] dozen eggs and some flour."
+          ]
+        },
+        {
+          "key": "quantity_phrase",
+          "label": "Quantity",
+          "name": "part of a quantity phrase",
+          "category": "article",
+          "gloss": "Forms part of quantity expressions such as a few, a lot, a little and a great deal.",
+          "examples": [
+            "There were [a] lot of complaints about the noise.",
+            "We stayed in Venice for [a] few days.",
+            "The reform will cost [a] great deal of money."
+          ]
+        },
+        {
+          "key": "letter_label",
+          "label": "ContentUse",
+          "name": "the letter A as a name or grade",
+          "category": "content_use",
+          "gloss": "The letter A used as a label, grade, class or name.",
+          "examples": [
+            "The company issued five million new Class [A] shares.",
+            "Carrots are an excellent source of vitamin [A].",
+            "He finally got an [A] in his chemistry exam."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "an",
+      "forms": [
+        "an"
+      ],
+      "categories": [
+        "article"
+      ],
+      "senses": [
+        {
+          "key": "indefinite",
+          "label": "Indefinite",
+          "name": "introduces a new single thing",
+          "category": "article",
+          "gloss": "Introduces one person or thing not met before, used before a vowel sound.",
+          "examples": [
+            "[An] old woman was feeding pigeons in the square.",
+            "Police received [an] anonymous call shortly after midnight.",
+            "He pulled [an] envelope from his coat pocket."
+          ]
+        },
+        {
+          "key": "generic",
+          "label": "Generic",
+          "name": "any typical member of a class",
+          "category": "article",
+          "gloss": "Refers to any typical member of a class, so the statement holds for all of them.",
+          "examples": [
+            "[An] elephant can live for more than sixty years.",
+            "[An] honest man keeps his promises, whatever the cost.",
+            "[An] octopus has three hearts and blue blood."
+          ]
+        },
+        {
+          "key": "classifying",
+          "label": "Classifying",
+          "name": "says what kind of thing something is",
+          "category": "article",
+          "gloss": "Used after be or as to say what kind or class a person or thing belongs to.",
+          "examples": [
+            "Her brother is [an] engineer at the power plant.",
+            "My grandfather was [an] officer in the merchant navy.",
+            "The book is regarded as [an] important work of early science fiction."
+          ]
+        },
+        {
+          "key": "rate",
+          "label": "RateUnit",
+          "name": "per, for each",
+          "category": "article",
+          "gloss": "Means 'per' or 'for each' in expressions of rate, price or frequency.",
+          "examples": [
+            "The storm brought winds of ninety miles [an] hour.",
+            "The nurse checked his pulse twice [an] hour.",
+            "Parking costs three pounds [an] hour in the city centre."
+          ]
+        },
+        {
+          "key": "numeral_one",
+          "label": "Cardinal",
+          "name": "one, with measures",
+          "category": "article",
+          "gloss": "Means 'one' before a unit of measure such as hour.",
+          "examples": [
+            "The flight was delayed by [an] hour and twenty minutes.",
+            "The concert lasted about [an] hour and a half.",
+            "Simmer the sauce for half [an] hour, stirring occasionally."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "the",
+      "forms": [
+        "the"
+      ],
+      "categories": [
+        "article",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "anaphoric",
+          "label": "Anaphoric",
+          "name": "the one already mentioned",
+          "category": "article",
+          "gloss": "Marks a noun whose referent was already mentioned or is linked to something mentioned.",
+          "examples": [
+            "I bought a shirt and a tie, but [the] shirt was too small.",
+            "A car pulled up outside, and [the] driver got out.",
+            "Police arrested a suspect on Friday; [the] suspect has since been released."
+          ]
+        },
+        {
+          "key": "unique",
+          "label": "Unique",
+          "name": "the only one of its kind",
+          "category": "article",
+          "gloss": "Marks something that is unique in the world or in the context, including many names.",
+          "examples": [
+            "[The] sun rose at six o'clock this morning.",
+            "Astronauts first walked on [the] moon in 1969.",
+            "Thousands gathered to hear [the] Pope speak in Rome.",
+            "[The] Atlantic Ocean separates Europe from North America."
+          ]
+        },
+        {
+          "key": "situational",
+          "label": "Definite",
+          "name": "the one obvious in the situation",
+          "category": "article",
+          "gloss": "Marks something the hearer can identify from the immediate situation.",
+          "examples": [
+            "Could you please close [the] window before you go?",
+            "Please turn off [the] oven before you leave.",
+            "Somebody has left [the] lights on all night again."
+          ]
+        },
+        {
+          "key": "cataphoric",
+          "label": "Cataphoric",
+          "name": "the one defined by what follows",
+          "category": "article",
+          "gloss": "Marks a noun that is identified by a phrase or clause coming after it.",
+          "examples": [
+            "[The] woman who lives next door is a pilot.",
+            "He could not remember [the] name of his first teacher.",
+            "[The] book that I borrowed from you was fascinating."
+          ]
+        },
+        {
+          "key": "generic",
+          "label": "Generic",
+          "name": "a whole species or kind",
+          "category": "article",
+          "gloss": "With a singular noun, refers to a whole species, kind or invention in general.",
+          "examples": [
+            "[The] tiger is now an endangered species in much of Asia.",
+            "[The] telephone was patented by Bell in 1876.",
+            "[The] human brain contains billions of nerve cells."
+          ]
+        },
+        {
+          "key": "adjective_group",
+          "label": "Generic",
+          "name": "a class of people named by an adjective",
+          "category": "article",
+          "gloss": "With an adjective, refers to all the people who have that quality.",
+          "examples": [
+            "Her charity provides hot meals for [the] homeless every winter.",
+            "Schools for [the] blind were founded across Europe in that century.",
+            "Taxes on [the] wealthy were raised sharply after 1945."
+          ]
+        },
+        {
+          "key": "superlative",
+          "label": "Superlative",
+          "name": "with superlatives",
+          "category": "article",
+          "gloss": "Used before superlatives to pick out the one with the most of a quality.",
+          "examples": [
+            "Everest is [the] highest mountain on Earth.",
+            "It was [the] worst storm in living memory.",
+            "He is easily [the] most talented player on our team."
+          ]
+        },
+        {
+          "key": "degree",
+          "label": "Degree",
+          "name": "by that much, with comparatives",
+          "category": "adverb",
+          "gloss": "With a comparative, means 'by that much' or 'to that extent'.",
+          "examples": [
+            "After a short rest, she felt all [the] better for it.",
+            "He seemed none [the] worse for his long ordeal at sea.",
+            "Knowing his past makes his success all [the] more remarkable."
+          ]
+        },
+        {
+          "key": "rate",
+          "label": "RateUnit",
+          "name": "per unit, in by the",
+          "category": "article",
+          "gloss": "After by, names the unit by which something is sold or paid.",
+          "examples": [
+            "Apples are sold by [the] kilo at this market.",
+            "Most of these workers are paid by [the] hour.",
+            "Cloth was once sold by [the] yard in village shops."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "this",
+      "forms": [
+        "this"
+      ],
+      "categories": [
+        "determiner",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "proximal_determiner",
+          "label": "Demonstrative",
+          "name": "this one here (before a noun)",
+          "category": "determiner",
+          "gloss": "Points to a thing near the speaker in space.",
+          "examples": [
+            "[This] chair is much more comfortable than that one.",
+            "Hold [this] rope while I tie the knot.",
+            "Could you sign [this] form at the bottom, please?"
+          ]
+        },
+        {
+          "key": "proximal_pronoun",
+          "label": "Demonstrative",
+          "name": "this thing here (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for a thing or person near the speaker.",
+          "examples": [
+            "Is [this] your coat hanging by the door?",
+            "Try [this]; it is my grandmother's recipe.",
+            "[This] is my brother Tom, who just arrived from Dublin."
+          ]
+        },
+        {
+          "key": "anaphoric_determiner",
+          "label": "Anaphoric",
+          "name": "this just-mentioned (before a noun)",
+          "category": "determiner",
+          "gloss": "With a noun, refers back to something just mentioned in the text.",
+          "examples": [
+            "Researchers tested a new vaccine, and [this] approach proved highly effective.",
+            "The council proposed closing the library, but [this] plan met fierce resistance.",
+            "Many birds migrate south; [this] behaviour is triggered by shorter days."
+          ]
+        },
+        {
+          "key": "anaphoric_pronoun",
+          "label": "Anaphoric",
+          "name": "this fact just mentioned",
+          "category": "pronoun",
+          "gloss": "Stands for a fact, event or idea just described.",
+          "examples": [
+            "He lost his job last spring, and [this] upset his family deeply.",
+            "Prices rose sharply in March; [this] was largely due to fuel costs.",
+            "The river flooded twice, and [this] forced the villagers to move."
+          ]
+        },
+        {
+          "key": "cataphoric",
+          "label": "Cataphoric",
+          "name": "what I am about to say",
+          "category": "pronoun",
+          "gloss": "Points forward to something about to be said.",
+          "examples": [
+            "Listen to [this]: the factory is closing next month.",
+            "The problem is [this]: we have no money left.",
+            "Remember [this] above all else: never trust a smiling banker."
+          ]
+        },
+        {
+          "key": "temporal",
+          "label": "Deictic",
+          "name": "the present or current period",
+          "category": "determiner",
+          "gloss": "Refers to the present or nearest period of time.",
+          "examples": [
+            "[This] year the harvest was unusually poor.",
+            "I have a dentist appointment [this] afternoon.",
+            "Sales fell sharply [this] quarter, the company said on Thursday."
+          ]
+        },
+        {
+          "key": "degree",
+          "label": "Degree",
+          "name": "to this extent",
+          "category": "adverb",
+          "gloss": "Means 'so' or 'to this extent' before an adjective or adverb.",
+          "examples": [
+            "I did not expect the exam to be [this] difficult.",
+            "Nobody has ever travelled [this] far into the jungle.",
+            "The fish was about [this] long, from my wrist to my elbow."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "these",
+      "forms": [
+        "these"
+      ],
+      "categories": [
+        "determiner",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "proximal_determiner",
+          "label": "Demonstrative",
+          "name": "these ones here (before a noun)",
+          "category": "determiner",
+          "gloss": "Points to plural things near the speaker.",
+          "examples": [
+            "[These] shoes are far too tight for me.",
+            "Where did you buy [these] lovely flowers?",
+            "Please carry [these] boxes up to the attic."
+          ]
+        },
+        {
+          "key": "proximal_pronoun",
+          "label": "Demonstrative",
+          "name": "these things here (on their own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for plural things or people near the speaker.",
+          "examples": [
+            "[These] are the letters my grandfather wrote from France.",
+            "Are [these] the keys you were looking for?",
+            "Try one of [these]; they are freshly baked."
+          ]
+        },
+        {
+          "key": "anaphoric",
+          "label": "Anaphoric",
+          "name": "these just-mentioned things",
+          "category": "determiner",
+          "gloss": "With a plural noun, refers back to things just mentioned in the text.",
+          "examples": [
+            "The survey found widespread poverty, and [these] findings shocked the government.",
+            "Several ancient coins were unearthed; [these] coins date from Roman times.",
+            "The rebels made three demands, but [these] terms were rejected outright."
+          ]
+        },
+        {
+          "key": "temporal",
+          "label": "Deictic",
+          "name": "the present time",
+          "category": "determiner",
+          "gloss": "Refers to the present period, as in these days.",
+          "examples": [
+            "[These] days few people write letters by hand.",
+            "Planning ahead is hard in [these] uncertain times.",
+            "Young people [these] days rarely buy newspapers."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "those",
+      "forms": [
+        "those"
+      ],
+      "categories": [
+        "determiner",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "distal_determiner",
+          "label": "Demonstrative",
+          "name": "those ones there (before a noun)",
+          "category": "determiner",
+          "gloss": "Points to plural things farther away from the speaker.",
+          "examples": [
+            "Can you pass me [those] scissors on the shelf?",
+            "Look at [those] clouds gathering over the mountains.",
+            "Who are [those] men standing by the gate?"
+          ]
+        },
+        {
+          "key": "distal_pronoun",
+          "label": "Demonstrative",
+          "name": "those things there (on their own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for plural things or people farther away.",
+          "examples": [
+            "[Those] are not my boots; mine are brown.",
+            "Are [those] your children playing in the garden?",
+            "I like these apples better than [those]."
+          ]
+        },
+        {
+          "key": "those_who",
+          "label": "Cataphoric",
+          "name": "the people who",
+          "category": "pronoun",
+          "gloss": "Means 'the people who' or 'the ones that', followed by a describing phrase.",
+          "examples": [
+            "[Those] who arrive late will not be admitted.",
+            "The fund helps [those] affected by the floods.",
+            "Heaven helps [those] who help themselves."
+          ]
+        },
+        {
+          "key": "substitute",
+          "label": "Anaphoric",
+          "name": "the ones (replacing a plural noun)",
+          "category": "pronoun",
+          "gloss": "Replaces a plural noun already mentioned, usually before of or a phrase.",
+          "examples": [
+            "This year's results were better than [those] of last year.",
+            "Her paintings resemble [those] of the early Impressionists.",
+            "Prices in the capital are higher than [those] in the provinces."
+          ]
+        },
+        {
+          "key": "past_time",
+          "label": "Deictic",
+          "name": "that past period",
+          "category": "determiner",
+          "gloss": "Refers to a period in the past, as in those days.",
+          "examples": [
+            "In [those] days, crossing the ocean took several weeks.",
+            "Times were hard during [those] long winters of the war.",
+            "She often thought back to [those] summers by the lake."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "my",
+      "forms": [
+        "my"
+      ],
+      "categories": [
+        "possessive_determiner",
+        "interjection"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "belonging to me",
+          "category": "possessive_determiner",
+          "gloss": "Shows that something belongs to or is related to the speaker.",
+          "examples": [
+            "[My] sister lives in Toronto with her two dogs.",
+            "I left [my] wallet on the bus this morning.",
+            "The doctor examined [my] knee and ordered an X-ray."
+          ]
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "name": "done by me",
+          "category": "possessive_determiner",
+          "gloss": "Marks the speaker as the doer of an action named by a noun.",
+          "examples": [
+            "Since [my] arrival in the city, it has rained every day.",
+            "The committee rejected [my] proposal without discussion.",
+            "Nobody noticed [my] departure from the party."
+          ]
+        },
+        {
+          "key": "vocative",
+          "label": "Vocative",
+          "name": "in forms of address",
+          "category": "possessive_determiner",
+          "gloss": "Used in affectionate or respectful ways of addressing someone.",
+          "examples": [
+            "Come and sit by the fire, [my] dear.",
+            "Yes, [my] lord, the horses are ready.",
+            "You have done well, [my] son, and I am proud."
+          ]
+        },
+        {
+          "key": "exclamation",
+          "label": "Exclamation",
+          "name": "expresses surprise",
+          "category": "interjection",
+          "gloss": "Used on its own or in oh my to express surprise.",
+          "examples": [
+            "[My], how you have grown since last summer!",
+            "Oh [my], what a mess the children have made!",
+            "[My], what a beautiful garden you have!"
+          ]
+        }
+      ]
+    },
+    {
+      "word": "your",
+      "forms": [
+        "your"
+      ],
+      "categories": [
+        "possessive_determiner"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "belonging to you",
+          "category": "possessive_determiner",
+          "gloss": "Shows that something belongs to or is related to the person addressed.",
+          "examples": [
+            "Please leave [your] shoes at the front door.",
+            "Is this [your] first visit to Japan?",
+            "Remember to bring [your] passport to the interview."
+          ]
+        },
+        {
+          "key": "generic",
+          "label": "Generic",
+          "name": "belonging to anyone",
+          "category": "possessive_determiner",
+          "gloss": "Refers to people in general rather than a particular listener.",
+          "examples": [
+            "Regular exercise is good for [your] heart.",
+            "Smoking can take years off [your] life.",
+            "In [your] average city, rents have doubled in a decade."
+          ]
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "name": "done by you",
+          "category": "possessive_determiner",
+          "gloss": "Marks the person addressed as the doer of an action named by a noun.",
+          "examples": [
+            "Thank you very much for [your] help with the move.",
+            "We appreciate [your] patience during the repairs.",
+            "[Your] refusal to cooperate has made matters worse."
+          ]
+        },
+        {
+          "key": "honorific",
+          "label": "Honorific",
+          "name": "in titles of address",
+          "category": "possessive_determiner",
+          "gloss": "Part of a respectful title used when speaking to royalty, judges or officials.",
+          "examples": [
+            "[Your] Majesty, the ambassador has arrived.",
+            "[Your] Honour, the defence rests its case.",
+            "Thank you, [Your] Excellency, for receiving us today."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "his",
+      "forms": [
+        "his"
+      ],
+      "categories": [
+        "possessive_determiner",
+        "possessive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "belonging to him",
+          "category": "possessive_determiner",
+          "gloss": "Shows that something belongs to or is related to a male person already known.",
+          "examples": [
+            "He left [his] keys on the kitchen table.",
+            "The boy showed us [his] collection of stamps.",
+            "Every morning the farmer walked [his] dog along the river."
+          ]
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "name": "done by him",
+          "category": "possessive_determiner",
+          "gloss": "Marks a man as the doer of an action named by a noun.",
+          "examples": [
+            "[His] resignation took the entire board by surprise.",
+            "Crowds lined the streets to watch [his] arrival.",
+            "Critics praised [his] performance as Hamlet."
+          ]
+        },
+        {
+          "key": "theme",
+          "label": "Theme",
+          "name": "done to him",
+          "category": "possessive_determiner",
+          "gloss": "Marks a man as the one affected by an action named by a noun.",
+          "examples": [
+            "Police confirmed [his] arrest late on Friday night.",
+            "The newspaper printed [his] portrait on the front page.",
+            "Friends campaigned for [his] release from prison for years."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Possessor",
+          "name": "the one belonging to him",
+          "category": "possessive_pronoun",
+          "gloss": "Stands alone for something belonging to him.",
+          "examples": [
+            "The final decision was entirely [his].",
+            "Is this umbrella yours or [his]?",
+            "She borrowed a pen of [his] and never returned it."
+          ]
+        },
+        {
+          "key": "honorific",
+          "label": "Honorific",
+          "name": "in royal or official titles",
+          "category": "possessive_determiner",
+          "gloss": "Part of a respectful title for a king, bishop or official.",
+          "examples": [
+            "[His] Majesty the King opened Parliament on Tuesday.",
+            "The treaty was signed by [His] Excellency the Ambassador.",
+            "[His] Holiness the Pope will visit Brazil next spring."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "her",
+      "forms": [
+        "her"
+      ],
+      "categories": [
+        "pronoun",
+        "possessive_determiner"
+      ],
+      "senses": [
+        {
+          "key": "object",
+          "label": "ThirdPerson",
+          "name": "her as object",
+          "category": "pronoun",
+          "gloss": "Object form referring to a female person already known.",
+          "examples": [
+            "We saw [her] at the station yesterday afternoon.",
+            "The judge asked [her] to describe the attacker.",
+            "Nobody had told [her] about the change of plan."
+          ]
+        },
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "belonging to her",
+          "category": "possessive_determiner",
+          "gloss": "Shows that something belongs to or is related to a female person.",
+          "examples": [
+            "She sold [her] car and bought a bicycle.",
+            "Maria spent [her] childhood in a small fishing village.",
+            "The queen placed [her] hand on the Bible."
+          ]
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "name": "done by her",
+          "category": "possessive_determiner",
+          "gloss": "Marks a woman as the doer of an action named by a noun.",
+          "examples": [
+            "[Her] departure left the team without a captain.",
+            "The audience rose to applaud [her] performance.",
+            "Fans celebrated [her] victory in the final round."
+          ]
+        },
+        {
+          "key": "theme",
+          "label": "Theme",
+          "name": "done to her",
+          "category": "possessive_determiner",
+          "gloss": "Marks a woman as the one affected by an action named by a noun.",
+          "examples": [
+            "The board approved [her] promotion to vice president.",
+            "Officials ordered [her] release after three days in custody.",
+            "[Her] kidnapping shocked the whole nation."
+          ]
+        },
+        {
+          "key": "personified",
+          "label": "ThirdPerson",
+          "name": "of a ship or country",
+          "category": "possessive_determiner",
+          "gloss": "Refers to a ship, nation or similar thing treated as female.",
+          "examples": [
+            "The liner was launched in 1911, and [her] maiden voyage ended in disaster.",
+            "France has always guarded [her] cultural heritage jealously.",
+            "The frigate lost [her] main mast in the storm."
+          ]
+        },
+        {
+          "key": "honorific",
+          "label": "Honorific",
+          "name": "in royal titles",
+          "category": "possessive_determiner",
+          "gloss": "Part of a respectful title for a queen or noblewoman.",
+          "examples": [
+            "[Her] Majesty the Queen opened the new bridge.",
+            "The hospital wing was named in honour of [Her] Royal Highness.",
+            "[Her] Ladyship will receive visitors after lunch."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "its",
+      "forms": [
+        "its"
+      ],
+      "categories": [
+        "possessive_determiner"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "belonging to it",
+          "category": "possessive_determiner",
+          "gloss": "Shows that something belongs to or is part of a thing, animal or organisation.",
+          "examples": [
+            "The company raised [its] prices again this year.",
+            "The tree lost all [its] leaves in October.",
+            "Every country has [its] own customs and traditions."
+          ]
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "name": "done by it",
+          "category": "possessive_determiner",
+          "gloss": "Marks an organisation or thing as the doer of an action named by a noun.",
+          "examples": [
+            "The army began [its] retreat at dawn.",
+            "The committee will publish [its] findings next week.",
+            "The government defended [its] decision to raise taxes."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "our",
+      "forms": [
+        "our"
+      ],
+      "categories": [
+        "possessive_determiner"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "belonging to us",
+          "category": "possessive_determiner",
+          "gloss": "Shows that something belongs to or is related to the speaker's group.",
+          "examples": [
+            "[Our] house is the one with the green door.",
+            "We spent [our] holiday hiking in the Alps.",
+            "Thieves broke into [our] garage last night.",
+            "Give us this day [our] daily bread."
+          ]
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "name": "done by us",
+          "category": "possessive_determiner",
+          "gloss": "Marks the speaker's group as the doer of an action named by a noun.",
+          "examples": [
+            "[Our] decision to move abroad surprised everyone.",
+            "The landlord ignored [our] repeated complaints about the heating.",
+            "Since [our] return from Africa, we have barely unpacked."
+          ]
+        },
+        {
+          "key": "inclusive_generic",
+          "label": "Generic",
+          "name": "belonging to people in general",
+          "category": "possessive_determiner",
+          "gloss": "Refers to humanity or society as a whole, including the speaker.",
+          "examples": [
+            "Climate change is the greatest threat to [our] planet.",
+            "Smartphones have transformed [our] daily lives.",
+            "Music has been part of [our] culture since prehistoric times."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "their",
+      "forms": [
+        "their"
+      ],
+      "categories": [
+        "possessive_determiner"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "belonging to them",
+          "category": "possessive_determiner",
+          "gloss": "Shows that something belongs to or is related to people or things already mentioned.",
+          "examples": [
+            "The children packed [their] bags for summer camp.",
+            "Farmers are worried about [their] crops after the drought.",
+            "The neighbours painted [their] fence bright yellow."
+          ]
+        },
+        {
+          "key": "singular_antecedent",
+          "label": "Possessor",
+          "name": "belonging to one unspecified person",
+          "category": "possessive_determiner",
+          "gloss": "Refers to one person whose gender is unknown or not stated.",
+          "examples": [
+            "Someone left [their] umbrella in the hallway.",
+            "Each student must bring [their] own lunch.",
+            "If a customer loses [their] receipt, we cannot offer a refund."
+          ]
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "name": "done by them",
+          "category": "possessive_determiner",
+          "gloss": "Marks a group as the doer of an action named by a noun.",
+          "examples": [
+            "[Their] arrival was delayed by thick fog.",
+            "The coach praised [their] performance in the second half.",
+            "The union announced [their] decision to strike on Monday."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "thy",
+      "forms": [
+        "thy"
+      ],
+      "categories": [
+        "possessive_determiner"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "your (archaic, one person)",
+          "category": "possessive_determiner",
+          "gloss": "Archaic form of your, used when addressing one person or God.",
+          "examples": [
+            "Our Father which art in heaven, hallowed be [thy] name.",
+            "Thou shalt love [thy] neighbour as thyself.",
+            "[Thy] word is a lamp unto my feet.",
+            "Rise, take up [thy] bed, and walk."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "every",
+      "forms": [
+        "every"
+      ],
+      "categories": [
+        "quantifier"
+      ],
+      "senses": [
+        {
+          "key": "distributive",
+          "label": "Distributive",
+          "name": "each and all, one by one",
+          "category": "quantifier",
+          "gloss": "Refers to all members of a group, considered one at a time.",
+          "examples": [
+            "[Every] student must submit an essay by Friday.",
+            "She knows the name of [every] child in the school.",
+            "Almost [every] house on the street was damaged in the storm."
+          ]
+        },
+        {
+          "key": "interval",
+          "label": "RateUnit",
+          "name": "at regular intervals",
+          "category": "quantifier",
+          "gloss": "With a number and a time unit, says how often something happens.",
+          "examples": [
+            "The buses run [every] twenty minutes until midnight.",
+            "The Olympic Games are held [every] four years.",
+            "Take one tablet [every] six hours with water."
+          ]
+        },
+        {
+          "key": "maximal",
+          "label": "Universal",
+          "name": "all possible, complete",
+          "category": "quantifier",
+          "gloss": "With abstract nouns, means all possible or complete.",
+          "examples": [
+            "She has [every] reason to be angry with him.",
+            "We have [every] confidence in the new manager.",
+            "Doctors made [every] effort to save the patient's life."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "each",
+      "forms": [
+        "each"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "determiner",
+          "label": "Distributive",
+          "name": "each one separately (before a noun)",
+          "category": "quantifier",
+          "gloss": "Refers to every member of a group considered separately.",
+          "examples": [
+            "[Each] player receives five cards at the start.",
+            "The teacher spoke to [each] pupil individually.",
+            "Guests at [each] table were served a different wine."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Distributive",
+          "name": "each one (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for every member of a group considered separately.",
+          "examples": [
+            "[Each] of the rooms has its own bathroom.",
+            "The three brothers inherited land, and [each] built a house on it.",
+            "She bought three novels and read [each] in a single day."
+          ]
+        },
+        {
+          "key": "floating",
+          "label": "Distributive",
+          "name": "each, after the subject",
+          "category": "quantifier",
+          "gloss": "Placed after the subject or auxiliary to say the action applies to every member separately.",
+          "examples": [
+            "The candidates were [each] given ten minutes to speak.",
+            "The boys [each] carried a heavy pack up the mountain.",
+            "The three judges [each] gave the dancers a perfect score."
+          ]
+        },
+        {
+          "key": "per_item",
+          "label": "Distributive",
+          "name": "apiece, per item",
+          "category": "adverb",
+          "gloss": "After an amount, means for every one or apiece.",
+          "examples": [
+            "The tickets cost twenty dollars [each].",
+            "The winners received a thousand pounds [each].",
+            "The apples are sold at fifty cents [each]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "some",
+      "forms": [
+        "some"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "existential",
+          "label": "Existential",
+          "name": "an unspecified amount or number",
+          "category": "quantifier",
+          "gloss": "Refers to an unspecified amount or number that exists, without saying how much.",
+          "examples": [
+            "Would you like [some] tea before you go?",
+            "We bought [some] apples at the farmers' market.",
+            "There is [some] evidence that the drug reduces pain."
+          ]
+        },
+        {
+          "key": "partitive",
+          "label": "Partitive",
+          "name": "part of a group or amount",
+          "category": "pronoun",
+          "gloss": "Refers to part of a group or amount, often with of.",
+          "examples": [
+            "[Some] of the guests left before dessert.",
+            "I baked cookies; would you like [some]?",
+            "[Some] of the oldest trees in Europe grow here."
+          ]
+        },
+        {
+          "key": "contrastive",
+          "label": "Partitive",
+          "name": "certain ones, not others",
+          "category": "quantifier",
+          "gloss": "Means certain members of a group as opposed to others.",
+          "examples": [
+            "[Some] people prefer tea, while others prefer coffee.",
+            "[Some] critics loved the film; others found it dull.",
+            "In [some] countries, voting is compulsory."
+          ]
+        },
+        {
+          "key": "unspecified_singular",
+          "label": "Indefinite",
+          "name": "a particular unknown one",
+          "category": "quantifier",
+          "gloss": "With a singular noun, refers to a particular person or thing that is unknown or not named.",
+          "examples": [
+            "[Some] man at the door wants to speak to you.",
+            "For [some] reason, the alarm did not go off.",
+            "She ran off with [some] sailor she met in Lisbon."
+          ]
+        },
+        {
+          "key": "approximator",
+          "label": "Approximator",
+          "name": "about, roughly",
+          "category": "adverb",
+          "gloss": "Before a number, means about or approximately.",
+          "examples": [
+            "[Some] forty thousand troops crossed the border.",
+            "The castle was built [some] six hundred years ago.",
+            "The fire destroyed [some] 300 homes in the valley."
+          ]
+        },
+        {
+          "key": "considerable",
+          "label": "Quantity",
+          "name": "a fair amount of",
+          "category": "quantifier",
+          "gloss": "Means a fairly large or considerable amount.",
+          "examples": [
+            "The village lies [some] distance from the main road.",
+            "She has been ill for [some] time now.",
+            "The question has caused [some] controversy among historians."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "any",
+      "forms": [
+        "any"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "existential",
+          "label": "Existential",
+          "name": "any at all (questions, negatives)",
+          "category": "quantifier",
+          "gloss": "In questions, negatives and conditions, refers to an unspecified amount or number, however small.",
+          "examples": [
+            "We did not see [any] birds on the lake.",
+            "Do you have [any] questions about the contract?",
+            "If you find [any] mistakes, please let me know."
+          ]
+        },
+        {
+          "key": "free_choice",
+          "label": "FreeChoice",
+          "name": "no matter which",
+          "category": "quantifier",
+          "gloss": "Means whichever one you choose, without restriction.",
+          "examples": [
+            "[Any] child could tell you the answer to that.",
+            "Take [any] seat you like; the hall is empty.",
+            "The pass can be used on [any] bus in the city."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Partitive",
+          "name": "any of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for an unspecified part of a group or amount.",
+          "examples": [
+            "Have [any] of you seen my glasses?",
+            "We needed bread, but there was not [any] left.",
+            "If [any] of the samples are contaminated, the test is invalid."
+          ]
+        },
+        {
+          "key": "degree",
+          "label": "Degree",
+          "name": "at all, with comparatives",
+          "category": "adverb",
+          "gloss": "Before a comparative, means at all or to any degree.",
+          "examples": [
+            "I cannot walk [any] further today.",
+            "Is your mother feeling [any] better this morning?",
+            "He refused to wait [any] longer for the train."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "no",
+      "forms": [
+        "no"
+      ],
+      "categories": [
+        "quantifier",
+        "interjection",
+        "adverb",
+        "content_use"
+      ],
+      "senses": [
+        {
+          "key": "negative_determiner",
+          "label": "Negative",
+          "name": "not any",
+          "category": "quantifier",
+          "gloss": "Before a noun, means not any or not one.",
+          "examples": [
+            "There is [no] milk left in the fridge.",
+            "[No] evidence of fraud was found by the auditors.",
+            "The village had [no] doctor for nearly ten years."
+          ]
+        },
+        {
+          "key": "emphatic_denial",
+          "label": "Negative",
+          "name": "definitely not a",
+          "category": "quantifier",
+          "gloss": "Says emphatically that someone or something is the opposite of what the noun suggests.",
+          "examples": [
+            "He is [no] fool; he knows exactly what he is doing.",
+            "She is [no] stranger to controversy.",
+            "Climbing that peak in winter is [no] easy task."
+          ]
+        },
+        {
+          "key": "answer",
+          "label": "Negative",
+          "name": "negative answer",
+          "category": "interjection",
+          "gloss": "Used as a negative reply or to deny or refuse.",
+          "examples": [
+            "[No], I have never been to Spain.",
+            "[No], thank you, I have already eaten.",
+            "[No], the meeting is on Tuesday, not Monday."
+          ]
+        },
+        {
+          "key": "comparative_adverb",
+          "label": "Negative",
+          "name": "not at all, with comparatives",
+          "category": "adverb",
+          "gloss": "Before a comparative or longer, means not at all.",
+          "examples": [
+            "He is [no] longer the manager of the club.",
+            "The patient is [no] better than he was yesterday.",
+            "The new model costs [no] more than the old one."
+          ]
+        },
+        {
+          "key": "noun_refusal",
+          "label": "ContentUse",
+          "name": "a refusal or no vote",
+          "category": "content_use",
+          "gloss": "A noun meaning a negative answer, refusal or vote against.",
+          "examples": [
+            "Her answer to the proposal was a firm [no].",
+            "She would not take [no] for an answer.",
+            "Voters delivered a resounding [no] to the proposed tax."
+          ]
+        },
+        {
+          "key": "number_abbreviation",
+          "label": "ContentUse",
+          "name": "No. meaning number",
+          "category": "content_use",
+          "gloss": "The abbreviation No. meaning 'number', before a numeral.",
+          "examples": [
+            "Beethoven's Symphony [No]. 9 was first performed in 1824.",
+            "The prime minister lives at [No]. 10 Downing Street.",
+            "The single reached [No]. 1 in the British charts."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "all",
+      "forms": [
+        "all"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "universal_determiner",
+          "label": "Universal",
+          "name": "every one of a kind",
+          "category": "quantifier",
+          "gloss": "Before a plural noun, refers to every member of a group or kind.",
+          "examples": [
+            "[All] children need love and attention.",
+            "Nearly [all] species of whale are protected by law.",
+            "[All] passengers must show a valid ticket."
+          ]
+        },
+        {
+          "key": "whole_extent",
+          "label": "Universal",
+          "name": "the whole of",
+          "category": "quantifier",
+          "gloss": "Refers to the whole of a period, amount or thing.",
+          "examples": [
+            "She worked [all] day without a break.",
+            "Somebody has eaten [all] the cake.",
+            "It rained [all] week during our holiday in Wales."
+          ]
+        },
+        {
+          "key": "partitive",
+          "label": "Universal",
+          "name": "all of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone or with of for every member of a group.",
+          "examples": [
+            "[All] of the passengers survived the crash.",
+            "Of the twelve jurors, [all] agreed on the verdict.",
+            "I spent [all] of my savings on the trip."
+          ]
+        },
+        {
+          "key": "everything",
+          "label": "Universal",
+          "name": "everything",
+          "category": "pronoun",
+          "gloss": "Stands alone meaning everything or the whole situation.",
+          "examples": [
+            "[All] was quiet in the village that night.",
+            "In the fire, the family lost [all] they owned.",
+            "[All] is not lost; we still have one chance."
+          ]
+        },
+        {
+          "key": "floating",
+          "label": "Universal",
+          "name": "all, after the subject",
+          "category": "quantifier",
+          "gloss": "Placed after the subject or auxiliary to say the action applies to every member.",
+          "examples": [
+            "We [all] agreed to meet again next year.",
+            "The guests had [all] gone home by midnight.",
+            "The students [all] passed the final exam."
+          ]
+        },
+        {
+          "key": "only_thing",
+          "label": "Universal",
+          "name": "the only thing",
+          "category": "pronoun",
+          "gloss": "Before a clause, means the only thing or everything that.",
+          "examples": [
+            "[All] I want is a quiet cup of tea.",
+            "That is [all] we know about the suspect so far.",
+            "[All] you need is a pencil and some paper."
+          ]
+        },
+        {
+          "key": "degree",
+          "label": "Degree",
+          "name": "completely",
+          "category": "adverb",
+          "gloss": "Before an adjective, adverb or preposition, means completely or entirely.",
+          "examples": [
+            "She sat [all] alone in the empty theatre.",
+            "By evening his shirt was [all] covered in mud.",
+            "The papers were scattered [all] over the floor."
+          ]
+        },
+        {
+          "key": "at_all",
+          "label": "Degree",
+          "name": "in any way (at all)",
+          "category": "adverb",
+          "gloss": "In at all, strengthens a negative or question: in any way.",
+          "examples": [
+            "He was not tired at [all] after the long walk.",
+            "Did you sleep at [all] on the overnight flight?",
+            "The new drug had no effect at [all]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "both",
+      "forms": [
+        "both"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "determiner",
+          "label": "Dual",
+          "name": "the two together (before a noun)",
+          "category": "quantifier",
+          "gloss": "Before a plural noun, refers to two things or people together.",
+          "examples": [
+            "[Both] parents attended the graduation ceremony.",
+            "There were shops on [both] sides of the street.",
+            "She grew up speaking [both] languages at home."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Dual",
+          "name": "the two (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone or with of for two people or things together.",
+          "examples": [
+            "[Both] of my brothers live abroad.",
+            "I could not choose between the two dresses, so I bought [both].",
+            "Two climbers were injured, and [both] were flown to hospital."
+          ]
+        },
+        {
+          "key": "floating",
+          "label": "Dual",
+          "name": "both, after the subject",
+          "category": "quantifier",
+          "gloss": "Placed after the subject or auxiliary to say the action applies to each of two.",
+          "examples": [
+            "We [both] enjoy jazz and old films.",
+            "The two sisters were [both] born in Kenya.",
+            "They have [both] signed the agreement."
+          ]
+        },
+        {
+          "key": "correlative",
+          "label": "Dual",
+          "name": "both ... and",
+          "category": "adverb",
+          "gloss": "Paired with and to mean not only one but also the other.",
+          "examples": [
+            "The film was [both] funny and deeply moving.",
+            "The scheme benefits [both] employers and workers.",
+            "The drug is used to treat [both] adults and children."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "half",
+      "forms": [
+        "half"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb",
+        "content_use"
+      ],
+      "senses": [
+        {
+          "key": "proportion",
+          "label": "Proportion",
+          "name": "one of two equal parts (before a noun)",
+          "category": "quantifier",
+          "gloss": "Before a noun phrase, means one of two equal parts of it.",
+          "examples": [
+            "[Half] the class was absent with flu.",
+            "The journey took [half] an hour by bus.",
+            "He sold [half] his land to pay the debts."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Proportion",
+          "name": "half of a group or amount",
+          "category": "pronoun",
+          "gloss": "Stands alone or with of for fifty percent of something.",
+          "examples": [
+            "Nearly [half] of the votes had been counted by midnight.",
+            "The cake was huge, so we saved [half] for later.",
+            "More than [half] of the population lives in cities."
+          ]
+        },
+        {
+          "key": "degree",
+          "label": "Degree",
+          "name": "partly",
+          "category": "adverb",
+          "gloss": "Before an adjective or verb, means partly or incompletely.",
+          "examples": [
+            "The glass was [half] empty when I returned.",
+            "He lay [half] asleep on the sofa.",
+            "The building was [half] finished when the money ran out."
+          ]
+        },
+        {
+          "key": "noun",
+          "label": "ContentUse",
+          "name": "a half of a match or object",
+          "category": "content_use",
+          "gloss": "A noun for either of two equal parts, such as a period of a match.",
+          "examples": [
+            "Liverpool scored twice in the second [half].",
+            "Cut the melon in [half] and remove the seeds.",
+            "The first [half] of the book is much better than the ending."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "several",
+      "forms": [
+        "several"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "determiner",
+          "label": "Quantity",
+          "name": "more than two but not many",
+          "category": "quantifier",
+          "gloss": "Before a plural noun, means more than two but not a great many.",
+          "examples": [
+            "[Several] witnesses reported hearing a loud bang.",
+            "The flight was delayed for [several] hours.",
+            "She has written [several] books on Roman history."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Partitive",
+          "name": "several of a group",
+          "category": "pronoun",
+          "gloss": "Stands alone or with of for more than two members of a group.",
+          "examples": [
+            "[Several] of the paintings were damaged in the fire.",
+            "We tried a few restaurants, and [several] were excellent.",
+            "Police questioned [several] of the neighbours."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "many",
+      "forms": [
+        "many"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "determiner",
+          "label": "Quantity",
+          "name": "a large number of",
+          "category": "quantifier",
+          "gloss": "Before a plural noun, means a large number of.",
+          "examples": [
+            "[Many] people believe the rumour is true.",
+            "How [many] languages do you speak?",
+            "There are too [many] cars on the roads today."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Partitive",
+          "name": "many of a group",
+          "category": "pronoun",
+          "gloss": "Stands alone or with of for a large number of a group.",
+          "examples": [
+            "[Many] of the soldiers never returned home.",
+            "The museum owns hundreds of paintings, but [many] are in storage.",
+            "Thousands applied, but not [many] were chosen."
+          ]
+        },
+        {
+          "key": "many_a",
+          "label": "Quantity",
+          "name": "many a (literary)",
+          "category": "quantifier",
+          "gloss": "In many a with a singular noun, means a large number of.",
+          "examples": [
+            "[Many] a sailor has drowned off this rocky coast.",
+            "I have spent [many] a happy hour in that library.",
+            "[Many] a true word is spoken in jest."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "much",
+      "forms": [
+        "much"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "determiner",
+          "label": "Quantity",
+          "name": "a large amount of",
+          "category": "quantifier",
+          "gloss": "Before an uncountable noun, means a large amount of, mostly in questions and negatives.",
+          "examples": [
+            "We do not have [much] time before the train leaves.",
+            "How [much] money did you spend in Paris?",
+            "There was too [much] salt in the soup."
+          ]
+        },
+        {
+          "key": "partitive",
+          "label": "Partitive",
+          "name": "a large part of",
+          "category": "pronoun",
+          "gloss": "With of, means a large part of something.",
+          "examples": [
+            "[Much] of the city was destroyed in the earthquake.",
+            "He spent [much] of his life in exile.",
+            "[Much] of the evidence was later found to be false."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Quantity",
+          "name": "a great deal",
+          "category": "pronoun",
+          "gloss": "Stands alone for a large amount or a great deal.",
+          "examples": [
+            "[Much] has been written about the causes of the war.",
+            "I was not hungry and did not eat [much].",
+            "There is not [much] we can do now."
+          ]
+        },
+        {
+          "key": "comparative_intensifier",
+          "label": "Degree",
+          "name": "far, with comparatives",
+          "category": "adverb",
+          "gloss": "Before a comparative, means far or a great deal.",
+          "examples": [
+            "She feels [much] better after the operation.",
+            "The new bridge is [much] longer than the old one.",
+            "Prices have risen [much] faster than wages."
+          ]
+        },
+        {
+          "key": "verbal_degree",
+          "label": "Degree",
+          "name": "greatly or often, with verbs",
+          "category": "adverb",
+          "gloss": "With a verb, means to a great extent or often.",
+          "examples": [
+            "Thank you very [much] for the lovely flowers.",
+            "I do not [much] care what the neighbours think.",
+            "Do you go out [much] these days?"
+          ]
+        },
+        {
+          "key": "approximately",
+          "label": "Approximator",
+          "name": "nearly, more or less",
+          "category": "adverb",
+          "gloss": "Before the same, like or as, means nearly or more or less.",
+          "examples": [
+            "The town looks [much] the same as it did fifty years ago.",
+            "The two proposals are [much] alike in their aims.",
+            "The patient's condition remains [much] as it was yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "more",
+      "forms": [
+        "more"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "comparative_determiner",
+          "label": "Comparative",
+          "name": "a greater amount of",
+          "category": "quantifier",
+          "gloss": "Before a noun, means a greater amount or number of, often with than.",
+          "examples": [
+            "Women now earn [more] degrees than men in many countries.",
+            "The new engine uses [more] fuel than the old one.",
+            "[More] people voted in this election than ever before."
+          ]
+        },
+        {
+          "key": "additional",
+          "label": "Additional",
+          "name": "extra, in addition",
+          "category": "quantifier",
+          "gloss": "Before a noun, means an extra amount or number in addition to what there is.",
+          "examples": [
+            "Could I have one [more] cup of coffee, please?",
+            "We need a few [more] days to finish the report.",
+            "Would you like some [more] soup?"
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Comparative",
+          "name": "a greater amount (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for a greater amount or number.",
+          "examples": [
+            "He earns [more] than his older brother does.",
+            "The repairs cost [more] than the car was worth.",
+            "She knew [more] about the case than she admitted."
+          ]
+        },
+        {
+          "key": "periphrastic",
+          "label": "Comparative",
+          "name": "forms comparatives of adjectives",
+          "category": "adverb",
+          "gloss": "Before an adjective or adverb, forms its comparative.",
+          "examples": [
+            "This chair is [more] comfortable than the old one.",
+            "Please drive [more] slowly near the school.",
+            "The second exam was [more] difficult than the first."
+          ]
+        },
+        {
+          "key": "verbal_comparative",
+          "label": "Comparative",
+          "name": "to a greater extent, with verbs",
+          "category": "adverb",
+          "gloss": "With a verb, means to a greater extent or more often.",
+          "examples": [
+            "I enjoyed the second film [more] than the first.",
+            "She travels [more] now that the children have grown up.",
+            "Nothing worried him [more] than the thought of failure."
+          ]
+        },
+        {
+          "key": "again",
+          "label": "Additional",
+          "name": "again; any longer",
+          "category": "adverb",
+          "gloss": "In once more means again; in no more or any more means any longer.",
+          "examples": [
+            "The bells rang out once [more] over the valley.",
+            "The old house would echo with laughter no [more].",
+            "Let me explain the rules once [more]."
+          ]
+        },
+        {
+          "key": "more_or_less",
+          "label": "Approximator",
+          "name": "more or less, roughly",
+          "category": "adverb",
+          "gloss": "In more or less, means roughly or almost.",
+          "examples": [
+            "The work was [more] or less finished by June.",
+            "The two figures are [more] or less the same.",
+            "Everyone arrived [more] or less on time."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "most",
+      "forms": [
+        "most"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "majority",
+          "label": "Proportion",
+          "name": "the majority of",
+          "category": "quantifier",
+          "gloss": "Before a noun, means the greater part or majority of.",
+          "examples": [
+            "[Most] people enjoy a day at the beach.",
+            "In [most] countries, schooling is free.",
+            "[Most] birds build their nests in spring."
+          ]
+        },
+        {
+          "key": "partitive",
+          "label": "Partitive",
+          "name": "the greater part of a group",
+          "category": "pronoun",
+          "gloss": "Stands alone or with of for the greater part of something.",
+          "examples": [
+            "[Most] of the damage was caused by flooding.",
+            "He spent [most] of his career in Washington.",
+            "The tickets went on sale at noon, and [most] were gone within an hour."
+          ]
+        },
+        {
+          "key": "superlative_quantity",
+          "label": "Superlative",
+          "name": "the greatest amount of",
+          "category": "quantifier",
+          "gloss": "After the, means the greatest amount or number.",
+          "examples": [
+            "The candidate with the [most] votes wins the seat.",
+            "Which team has won the [most] titles?",
+            "The country that produces the [most] coffee is Brazil."
+          ]
+        },
+        {
+          "key": "superlative_adverb",
+          "label": "Superlative",
+          "name": "forms superlatives of adjectives",
+          "category": "adverb",
+          "gloss": "Before an adjective or adverb, forms its superlative.",
+          "examples": [
+            "It was the [most] beautiful garden in the county.",
+            "She is the [most] experienced pilot in the fleet.",
+            "This is one of the [most] widely spoken languages."
+          ]
+        },
+        {
+          "key": "verbal_superlative",
+          "label": "Superlative",
+          "name": "to the greatest extent, with verbs",
+          "category": "adverb",
+          "gloss": "With a verb, means to the greatest extent.",
+          "examples": [
+            "What I miss [most] is the sea air.",
+            "The poor suffered [most] during the famine.",
+            "Which subject did you enjoy [most] at school?"
+          ]
+        },
+        {
+          "key": "intensifier",
+          "label": "Degree",
+          "name": "very, extremely",
+          "category": "adverb",
+          "gloss": "Before an adjective, especially after a, means very or extremely.",
+          "examples": [
+            "It was a [most] remarkable performance by the young pianist.",
+            "Thank you, that is [most] kind of you.",
+            "I found the lecture [most] interesting."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "few",
+      "forms": [
+        "few"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "a_few",
+          "label": "Quantity",
+          "name": "a small number, some",
+          "category": "quantifier",
+          "gloss": "In a few, means a small but positive number of.",
+          "examples": [
+            "We spent a [few] days in Lisbon last summer.",
+            "Can I ask you a [few] questions?",
+            "Only a [few] houses survived the earthquake."
+          ]
+        },
+        {
+          "key": "not_many",
+          "label": "Quantity",
+          "name": "not many, hardly any",
+          "category": "quantifier",
+          "gloss": "Without a, means not many, stressing how small the number is.",
+          "examples": [
+            "[Few] people survived the long winter.",
+            "Very [few] students passed the entrance exam.",
+            "The town has [few] attractions for tourists."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Partitive",
+          "name": "a small number of a group",
+          "category": "pronoun",
+          "gloss": "Stands alone or with of for a small number of a group.",
+          "examples": [
+            "[Few] of the original buildings survive today.",
+            "For many are called, but [few] are chosen.",
+            "Thousands applied for the job, but only a [few] were interviewed."
+          ]
+        },
+        {
+          "key": "quite_a_few",
+          "label": "Quantity",
+          "name": "quite a few, a fair number",
+          "category": "quantifier",
+          "gloss": "In quite a few or a good few, means a fairly large number.",
+          "examples": [
+            "Quite a [few] people complained about the noise.",
+            "He has had quite a [few] jobs since leaving school.",
+            "There were quite a [few] mistakes in the report."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "fewer",
+      "forms": [
+        "fewer"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "determiner",
+          "label": "Comparative",
+          "name": "a smaller number of",
+          "category": "quantifier",
+          "gloss": "Before a plural noun, means a smaller number of.",
+          "examples": [
+            "[Fewer] students enrolled this year than last year.",
+            "The new model has [fewer] moving parts.",
+            "Cities with [fewer] cars tend to have cleaner air."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Comparative",
+          "name": "a smaller number (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for a smaller number of people or things.",
+          "examples": [
+            "Many applied, but [fewer] were accepted than in 2019.",
+            "Bird numbers are falling, and [fewer] are seen each spring.",
+            "We expected forty guests, but far [fewer] came."
+          ]
+        },
+        {
+          "key": "with_numeral",
+          "label": "Approximator",
+          "name": "fewer than a number",
+          "category": "quantifier",
+          "gloss": "In fewer than or no fewer than, sets a limit on a number.",
+          "examples": [
+            "[Fewer] than ten applicants were accepted.",
+            "No [fewer] than three hundred people attended the meeting.",
+            "The disease killed [fewer] than a dozen people."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "less",
+      "forms": [
+        "less"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "determiner",
+          "label": "Comparative",
+          "name": "a smaller amount of",
+          "category": "quantifier",
+          "gloss": "Before an uncountable noun, means a smaller amount of.",
+          "examples": [
+            "You should eat [less] sugar and more fibre.",
+            "The new washing machine uses [less] water.",
+            "There is [less] traffic on Sundays."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Comparative",
+          "name": "a smaller amount (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for a smaller amount.",
+          "examples": [
+            "He earns [less] than his wife does.",
+            "I expected to pay a fortune, but it cost [less].",
+            "She was given [less] than she had been promised."
+          ]
+        },
+        {
+          "key": "adverb",
+          "label": "Comparative",
+          "name": "to a smaller degree",
+          "category": "adverb",
+          "gloss": "With an adjective, adverb or verb, means to a smaller degree.",
+          "examples": [
+            "The second film was [less] exciting than the first.",
+            "I worry [less] about money these days.",
+            "The island is [less] crowded in winter."
+          ]
+        },
+        {
+          "key": "with_numeral",
+          "label": "Approximator",
+          "name": "less than an amount",
+          "category": "adverb",
+          "gloss": "In less than or no less than, sets a limit on an amount.",
+          "examples": [
+            "The journey took [less] than two hours.",
+            "The vaccine was developed in [less] than a year.",
+            "The house sold for no [less] than two million dollars."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "least",
+      "forms": [
+        "least"
+      ],
+      "categories": [
+        "adverb",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "superlative_adverb",
+          "label": "Superlative",
+          "name": "to the smallest degree",
+          "category": "adverb",
+          "gloss": "Before an adjective or with a verb, means to the smallest degree.",
+          "examples": [
+            "It was the [least] expensive hotel in town.",
+            "She is the [least] experienced member of the team.",
+            "Help often comes when you [least] expect it."
+          ]
+        },
+        {
+          "key": "superlative_pronoun",
+          "label": "Superlative",
+          "name": "the smallest amount",
+          "category": "pronoun",
+          "gloss": "After the, stands for the smallest amount.",
+          "examples": [
+            "It is the [least] I can do after all your help.",
+            "Of all the workers, the cleaners earn the [least].",
+            "Those who have the [least] often give the most."
+          ]
+        },
+        {
+          "key": "minimum",
+          "label": "Approximator",
+          "name": "at least, not less than",
+          "category": "adverb",
+          "gloss": "In at least, means not less than a stated amount.",
+          "examples": [
+            "At [least] forty people were injured in the blast.",
+            "You should drink at [least] two litres of water a day.",
+            "The castle is at [least] eight hundred years old."
+          ]
+        },
+        {
+          "key": "concessive",
+          "label": "Concessive",
+          "name": "at least, anyway",
+          "category": "adverb",
+          "gloss": "In at least, introduces a positive point despite a bad situation.",
+          "examples": [
+            "We lost the match, but at [least] nobody was hurt.",
+            "The hotel was noisy; at [least] the food was good.",
+            "The weather was awful, but at [least] it did not snow."
+          ]
+        },
+        {
+          "key": "not_at_all",
+          "label": "Degree",
+          "name": "not in the least, not at all",
+          "category": "adverb",
+          "gloss": "In not in the least, means not at all.",
+          "examples": [
+            "She was not in the [least] surprised by the news.",
+            "I am not the [least] bit tired.",
+            "He did not seem in the [least] embarrassed."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "little",
+      "forms": [
+        "little"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb",
+        "content_use"
+      ],
+      "senses": [
+        {
+          "key": "a_little",
+          "label": "Quantity",
+          "name": "a small amount, some",
+          "category": "quantifier",
+          "gloss": "In a little, means a small but positive amount of.",
+          "examples": [
+            "Add a [little] salt to the boiling water.",
+            "With a [little] patience, you will master the guitar.",
+            "She speaks a [little] French and some German."
+          ]
+        },
+        {
+          "key": "not_much",
+          "label": "Quantity",
+          "name": "not much, hardly any",
+          "category": "quantifier",
+          "gloss": "Without a, means not much, stressing how small the amount is.",
+          "examples": [
+            "There is [little] hope of finding more survivors.",
+            "The new law made [little] difference to farmers.",
+            "He showed [little] interest in his studies."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Quantity",
+          "name": "not much (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for a small amount, or not much.",
+          "examples": [
+            "[Little] is known about his early life.",
+            "She ate very [little] at dinner.",
+            "There was [little] they could do to stop the fire."
+          ]
+        },
+        {
+          "key": "degree_adverb",
+          "label": "Degree",
+          "name": "slightly",
+          "category": "adverb",
+          "gloss": "In a little before an adjective or adverb, means slightly.",
+          "examples": [
+            "I am feeling a [little] tired after the journey.",
+            "The train arrived a [little] after nine o'clock.",
+            "Could you speak a [little] more slowly, please?"
+          ]
+        },
+        {
+          "key": "hardly_adverb",
+          "label": "Degree",
+          "name": "hardly, not at all",
+          "category": "adverb",
+          "gloss": "As an adverb without a, means hardly or not at all.",
+          "examples": [
+            "[Little] did they know that the bridge was unsafe.",
+            "She slept [little] during her first week in the city.",
+            "These old customs are [little] understood today."
+          ]
+        },
+        {
+          "key": "small",
+          "label": "ContentUse",
+          "name": "small or young",
+          "category": "content_use",
+          "gloss": "An adjective meaning small in size, or young.",
+          "examples": [
+            "A [little] girl was playing in the sand.",
+            "They lived in a [little] cottage by the sea.",
+            "My [little] brother starts school in September."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "enough",
+      "forms": [
+        "enough"
+      ],
+      "categories": [
+        "quantifier",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "determiner",
+          "label": "Quantity",
+          "name": "as much or as many as needed",
+          "category": "quantifier",
+          "gloss": "Before a noun, means as much or as many as is needed.",
+          "examples": [
+            "We do not have [enough] chairs for everyone.",
+            "Is there [enough] petrol to get us home?",
+            "Make sure the plants get [enough] sunlight."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Quantity",
+          "name": "a sufficient amount",
+          "category": "pronoun",
+          "gloss": "Stands alone for as much as is needed or wanted.",
+          "examples": [
+            "I have had [enough] of his complaints.",
+            "Thank you, I have eaten [enough].",
+            "[Enough] has been said about the scandal already."
+          ]
+        },
+        {
+          "key": "adverb",
+          "label": "Degree",
+          "name": "sufficiently",
+          "category": "adverb",
+          "gloss": "After an adjective or adverb, means to the necessary degree.",
+          "examples": [
+            "The water is not warm [enough] for swimming.",
+            "She is old [enough] to make her own decisions.",
+            "He did not run fast [enough] to catch the bus."
+          ]
+        },
+        {
+          "key": "stance",
+          "label": "Emphatic",
+          "name": "oddly enough, sure enough",
+          "category": "adverb",
+          "gloss": "After adverbs like sure, oddly or strangely, comments on the whole statement.",
+          "examples": [
+            "Sure [enough], the train arrived late again.",
+            "Strangely [enough], nobody heard the shot.",
+            "Funnily [enough], I was just thinking about you."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "such",
+      "forms": [
+        "such"
+      ],
+      "categories": [
+        "determiner",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "name": "of this or that kind",
+          "category": "determiner",
+          "gloss": "Means of the kind already mentioned or understood.",
+          "examples": [
+            "[Such] behaviour will not be tolerated in this school.",
+            "I have never heard of [such] a place.",
+            "In [such] cases, the police must be informed at once."
+          ]
+        },
+        {
+          "key": "intensifier",
+          "label": "Degree",
+          "name": "so great, so very",
+          "category": "determiner",
+          "gloss": "Before a noun phrase, adds emphasis meaning so great or so very.",
+          "examples": [
+            "It was [such] a beautiful morning that we walked to work.",
+            "She has [such] a lovely voice.",
+            "They are [such] good friends that they share everything."
+          ]
+        },
+        {
+          "key": "such_as",
+          "label": "Kind",
+          "name": "such as, for example",
+          "category": "determiner",
+          "gloss": "With as, introduces examples of a kind.",
+          "examples": [
+            "Citrus fruits [such] as lemons are rich in vitamin C.",
+            "Social media sites, [such] as Facebook, have changed politics.",
+            "Diseases [such] as malaria still kill hundreds of thousands each year."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Anaphoric",
+          "name": "that kind of thing",
+          "category": "pronoun",
+          "gloss": "Stands alone for a thing or kind already mentioned, as in as such.",
+          "examples": [
+            "He is a guest, and should be treated as [such].",
+            "The building is a public monument and is protected as [such].",
+            "[Such] is life in a small town."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "another",
+      "forms": [
+        "another"
+      ],
+      "categories": [
+        "determiner",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "additional",
+          "label": "Additional",
+          "name": "one more",
+          "category": "determiner",
+          "gloss": "Means one more of the same kind.",
+          "examples": [
+            "Would you like [another] cup of tea?",
+            "The team scored [another] goal in the final minute.",
+            "Unemployment rose by [another] two percent last year."
+          ]
+        },
+        {
+          "key": "alternative",
+          "label": "Alternative",
+          "name": "a different one",
+          "category": "determiner",
+          "gloss": "Means a different one from the one mentioned.",
+          "examples": [
+            "Let us discuss this at [another] time.",
+            "She left her husband for [another] man.",
+            "Whether he can pay is [another] matter entirely."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Alternative",
+          "name": "another one (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for one more or a different one.",
+          "examples": [
+            "If this key does not fit, try [another].",
+            "One mistake led to [another], and soon the company was bankrupt.",
+            "The prisoners were moved from one camp to [another]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "other",
+      "forms": [
+        "other"
+      ],
+      "categories": [
+        "determiner",
+        "pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "different",
+          "label": "Alternative",
+          "name": "different or additional",
+          "category": "determiner",
+          "gloss": "Before a noun, means different from or additional to the one mentioned.",
+          "examples": [
+            "Are there any [other] questions before we finish?",
+            "She prefers [other] methods of teaching reading.",
+            "Doctors are looking for [other] ways to treat the disease."
+          ]
+        },
+        {
+          "key": "the_remaining",
+          "label": "Alternative",
+          "name": "the remaining one(s)",
+          "category": "determiner",
+          "gloss": "After the, refers to the remaining one or ones of a set.",
+          "examples": [
+            "The ferry took us to the [other] side of the river.",
+            "Most of the [other] guests had already left.",
+            "Two of the boys were injured, but the [other] three escaped."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Alternative",
+          "name": "the other one (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone for the second or remaining one of two.",
+          "examples": [
+            "He held a pen in one hand and a cup in the [other].",
+            "One twin is shy; the [other] is very outgoing.",
+            "Neither candidate in the debate trusted the [other]."
+          ]
+        },
+        {
+          "key": "alternate",
+          "label": "RateUnit",
+          "name": "every other, every second",
+          "category": "determiner",
+          "gloss": "In every other, means every second one, skipping one each time.",
+          "examples": [
+            "Take the tablets every [other] day.",
+            "The magazine is published every [other] month.",
+            "She visits her mother every [other] weekend."
+          ]
+        },
+        {
+          "key": "recent_past",
+          "label": "Deictic",
+          "name": "the other day, recently",
+          "category": "determiner",
+          "gloss": "In the other day or night, means a few days ago.",
+          "examples": [
+            "I saw your brother in town the [other] day.",
+            "We were talking about you just the [other] day.",
+            "The [other] night a fox got into the garden."
+          ]
+        },
+        {
+          "key": "other_than",
+          "label": "Alternative",
+          "name": "other than, except",
+          "category": "adverb",
+          "gloss": "In other than, means except or apart from.",
+          "examples": [
+            "There was nobody in the house [other] than the cat.",
+            "[Other] than a few scratches, the driver was unhurt.",
+            "The suspect refused to give any details [other] than his name."
+          ]
+        },
+        {
+          "key": "or_other",
+          "label": "Indefinite",
+          "name": "some ... or other",
+          "category": "pronoun",
+          "gloss": "After some or something plus or, stresses that the identity is unknown or unimportant.",
+          "examples": [
+            "Some fool or [other] left the gate open.",
+            "He is always complaining about something or [other].",
+            "We will find the money somehow or [other]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "others",
+      "forms": [
+        "others"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "other_people",
+          "label": "Alternative",
+          "name": "other people",
+          "category": "pronoun",
+          "gloss": "Means other people in general.",
+          "examples": [
+            "She always puts the needs of [others] before her own.",
+            "Treat [others] as you would like to be treated.",
+            "He was quick to blame [others] for his mistakes."
+          ]
+        },
+        {
+          "key": "the_rest",
+          "label": "Alternative",
+          "name": "the remaining ones",
+          "category": "pronoun",
+          "gloss": "After the, means the remaining people or things of a group.",
+          "examples": [
+            "Two boys stayed behind while the [others] went swimming.",
+            "Wait here while I go and find the [others].",
+            "This painting is far better than the [others] in the exhibition."
+          ]
+        },
+        {
+          "key": "contrastive",
+          "label": "Alternative",
+          "name": "some ... others",
+          "category": "pronoun",
+          "gloss": "Contrasts one part of a group with another part.",
+          "examples": [
+            "Some birds migrate south, while [others] stay all winter.",
+            "Some critics praised the novel; [others] dismissed it as shallow.",
+            "A few paintings were sold, and [others] were given away."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "i",
+      "forms": [
+        "i"
+      ],
+      "categories": [
+        "pronoun",
+        "content_use"
+      ],
+      "senses": [
+        {
+          "key": "speaker",
+          "label": "Speaker",
+          "name": "the speaker as subject",
+          "category": "pronoun",
+          "gloss": "Subject pronoun referring to the person speaking or writing.",
+          "examples": [
+            "[I] have lived in this town for twenty years.",
+            "When [I] was a child, we kept chickens.",
+            "After the meeting, [I] walked home alone in the rain.",
+            "To be honest, [I] do not trust him."
+          ]
+        },
+        {
+          "key": "roman_numeral",
+          "label": "ContentUse",
+          "name": "Roman numeral one",
+          "category": "content_use",
+          "gloss": "The Roman numeral for one, in the names of rulers, wars and volumes.",
+          "examples": [
+            "Millions of soldiers died during World War [I].",
+            "James [I] of England commissioned a new translation of the Bible.",
+            "Elizabeth [I] never married and left no heir."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "me",
+      "forms": [
+        "me"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "object",
+          "label": "Speaker",
+          "name": "the speaker as object",
+          "category": "pronoun",
+          "gloss": "Object pronoun referring to the person speaking or writing.",
+          "examples": [
+            "Could you pass [me] the salt, please?",
+            "My grandmother taught [me] how to bake bread.",
+            "The dog followed [me] all the way home."
+          ]
+        },
+        {
+          "key": "standalone",
+          "label": "Speaker",
+          "name": "me after be or than, or alone",
+          "category": "pronoun",
+          "gloss": "Used after be or than, or on its own, to identify the speaker.",
+          "examples": [
+            "It was not [me] who broke the vase.",
+            "My brother is much taller than [me].",
+            "Open the door, it is only [me]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "myself",
+      "forms": [
+        "myself"
+      ],
+      "categories": [
+        "reflexive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reflexive",
+          "label": "Reflexive",
+          "name": "the same person as the subject",
+          "category": "reflexive_pronoun",
+          "gloss": "Object referring back to the speaker, the subject of the same clause.",
+          "examples": [
+            "I cut [myself] while chopping onions.",
+            "I bought [myself] a new pair of boots.",
+            "I could not forgive [myself] for missing her wedding."
+          ]
+        },
+        {
+          "key": "emphatic",
+          "label": "Emphatic",
+          "name": "personally, in person",
+          "category": "reflexive_pronoun",
+          "gloss": "Adds emphasis: the speaker and nobody else, or personally.",
+          "examples": [
+            "I painted the whole house [myself].",
+            "I [myself] have never seen a ghost.",
+            "I saw the accident [myself], so I know what happened."
+          ]
+        },
+        {
+          "key": "by_oneself",
+          "label": "Alone",
+          "name": "by myself: alone or unaided",
+          "category": "reflexive_pronoun",
+          "gloss": "In by myself, means alone or without help.",
+          "examples": [
+            "I live by [myself] in a small flat.",
+            "I spent the whole evening by [myself].",
+            "I prefer to travel by [myself] in the off season."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "mine",
+      "forms": [
+        "mine"
+      ],
+      "categories": [
+        "possessive_pronoun",
+        "possessive_determiner",
+        "content_use"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "the one belonging to me",
+          "category": "possessive_pronoun",
+          "gloss": "Stands alone for something belonging to the speaker.",
+          "examples": [
+            "That umbrella is [mine], not yours.",
+            "Your car is much faster than [mine].",
+            "The choice was [mine], and I regret it."
+          ]
+        },
+        {
+          "key": "of_mine",
+          "label": "Possessor",
+          "name": "of mine",
+          "category": "possessive_pronoun",
+          "gloss": "After of, marks one of the speaker's friends, possessions or relations.",
+          "examples": [
+            "A friend of [mine] runs a bakery in Leeds.",
+            "That old song was a favourite of [mine].",
+            "He is no relation of [mine]."
+          ]
+        },
+        {
+          "key": "archaic_determiner",
+          "label": "Possessor",
+          "name": "my (archaic, before a vowel)",
+          "category": "possessive_determiner",
+          "gloss": "Archaic form of my, used before a vowel or h.",
+          "examples": [
+            "[Mine] eyes have seen the glory of the coming of the Lord.",
+            "Thou preparest a table before me in the presence of [mine] enemies.",
+            "I will lift up [mine] eyes unto the hills."
+          ]
+        },
+        {
+          "key": "excavation",
+          "label": "ContentUse",
+          "name": "a pit for digging minerals",
+          "category": "content_use",
+          "gloss": "A noun for a place where coal, metal or stone is dug from the ground.",
+          "examples": [
+            "The coal [mine] closed in 1985, leaving hundreds unemployed.",
+            "Twelve workers were trapped when the gold [mine] flooded.",
+            "The copper [mine] is the largest employer in the region."
+          ]
+        },
+        {
+          "key": "explosive",
+          "label": "ContentUse",
+          "name": "a hidden explosive",
+          "category": "content_use",
+          "gloss": "A noun for a bomb hidden in the ground or in the sea.",
+          "examples": [
+            "A soldier lost his leg when he stepped on a [mine].",
+            "The ship struck a [mine] and sank within minutes.",
+            "The truck hit a land [mine] near the border."
+          ]
+        },
+        {
+          "key": "verb",
+          "label": "ContentUse",
+          "name": "to dig out minerals or data",
+          "category": "content_use",
+          "gloss": "A verb meaning to dig minerals from the ground, or to extract information.",
+          "examples": [
+            "Companies [mine] copper and lithium in the northern desert.",
+            "The Romans were the first to [mine] silver in these hills.",
+            "Researchers [mine] large datasets for hidden patterns."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "you",
+      "forms": [
+        "you"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "subject",
+          "label": "Addressee",
+          "name": "the listener as subject",
+          "category": "pronoun",
+          "gloss": "Subject pronoun referring to the person or people being addressed.",
+          "examples": [
+            "[You] should see a doctor about that cough.",
+            "Did [you] remember to lock the back door?",
+            "[You] were right about the weather after all."
+          ]
+        },
+        {
+          "key": "object",
+          "label": "Addressee",
+          "name": "the listener as object",
+          "category": "pronoun",
+          "gloss": "Object pronoun referring to the person or people being addressed.",
+          "examples": [
+            "I will call [you] tomorrow morning.",
+            "Can I get [you] something to drink?",
+            "The children have missed [you] terribly."
+          ]
+        },
+        {
+          "key": "generic",
+          "label": "Generic",
+          "name": "people in general",
+          "category": "pronoun",
+          "gloss": "Refers to people in general rather than the listener.",
+          "examples": [
+            "[You] can never be too careful with electricity.",
+            "In this job, [you] learn something new every day.",
+            "From the summit [you] can see three countries."
+          ]
+        },
+        {
+          "key": "vocative",
+          "label": "Vocative",
+          "name": "calling out to someone",
+          "category": "pronoun",
+          "gloss": "Used to call out to or address someone directly, often with a noun.",
+          "examples": [
+            "Hey, [you] there, come back here!",
+            "Get out of my house, [you] scoundrel!",
+            "Well done, [you] clever girl, that was brilliant!"
+          ]
+        }
+      ]
+    },
+    {
+      "word": "yourself",
+      "forms": [
+        "yourself"
+      ],
+      "categories": [
+        "reflexive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reflexive",
+          "label": "Reflexive",
+          "name": "the same person as the subject",
+          "category": "reflexive_pronoun",
+          "gloss": "Object referring back to the person addressed, the subject of the same clause.",
+          "examples": [
+            "Did you hurt [yourself] when you fell?",
+            "Please help [yourself] to coffee and biscuits.",
+            "Take care of [yourself] while I am away."
+          ]
+        },
+        {
+          "key": "emphatic",
+          "label": "Emphatic",
+          "name": "personally, in person",
+          "category": "reflexive_pronoun",
+          "gloss": "Adds emphasis: the person addressed and nobody else, or personally.",
+          "examples": [
+            "You must see the view [yourself] to believe it.",
+            "You [yourself] said the plan would never work.",
+            "Did you make this dress [yourself]?"
+          ]
+        },
+        {
+          "key": "by_oneself",
+          "label": "Alone",
+          "name": "by yourself: alone or unaided",
+          "category": "reflexive_pronoun",
+          "gloss": "In by yourself, means alone or without help.",
+          "examples": [
+            "Did you build that shed all by [yourself]?",
+            "You should not walk home by [yourself] at night.",
+            "Can you manage the stairs by [yourself]?"
+          ]
+        }
+      ]
+    },
+    {
+      "word": "yourselves",
+      "forms": [
+        "yourselves"
+      ],
+      "categories": [
+        "reflexive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reflexive",
+          "label": "Reflexive",
+          "name": "the same person as the subject",
+          "category": "reflexive_pronoun",
+          "gloss": "Object referring back to the people addressed, the subject of the same clause.",
+          "examples": [
+            "Children, please behave [yourselves] while I am out.",
+            "Help [yourselves] to anything in the fridge.",
+            "Ladies and gentlemen, please make [yourselves] comfortable."
+          ]
+        },
+        {
+          "key": "emphatic",
+          "label": "Emphatic",
+          "name": "personally, in person",
+          "category": "reflexive_pronoun",
+          "gloss": "Adds emphasis: the people addressed and nobody else, or personally.",
+          "examples": [
+            "You will have to carry the boxes [yourselves].",
+            "You [yourselves] voted for this policy last year.",
+            "Go and see the damage [yourselves]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "yours",
+      "forms": [
+        "yours"
+      ],
+      "categories": [
+        "possessive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "the one belonging to you",
+          "category": "possessive_pronoun",
+          "gloss": "Stands alone for something belonging to the person addressed.",
+          "examples": [
+            "Is this coat [yours] or your brother's?",
+            "My phone is much older than [yours].",
+            "The decision is [yours] alone to make."
+          ]
+        },
+        {
+          "key": "of_yours",
+          "label": "Possessor",
+          "name": "of yours",
+          "category": "possessive_pronoun",
+          "gloss": "After of, marks one of the listener's friends, possessions or habits.",
+          "examples": [
+            "Is he a friend of [yours]?",
+            "That habit of [yours] will get you into trouble.",
+            "I found an old letter of [yours] in the drawer."
+          ]
+        },
+        {
+          "key": "letter_closing",
+          "label": "Formula",
+          "name": "closing formula of a letter",
+          "category": "possessive_pronoun",
+          "gloss": "Used in the polite formula that ends a letter, such as yours sincerely.",
+          "examples": [
+            "She ended every letter with '[Yours] affectionately, Emma.'",
+            "Believe me, my dear friend, ever [yours], Charles.",
+            "He signed the letter simply '[Yours] truly, a friend.'"
+          ]
+        }
+      ]
+    },
+    {
+      "word": "he",
+      "forms": [
+        "he"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "anaphoric",
+          "label": "ThirdPerson",
+          "name": "a male person already mentioned",
+          "category": "pronoun",
+          "gloss": "Subject pronoun for a man, boy or male animal already mentioned or known.",
+          "examples": [
+            "My father retired last year, and [he] now spends his days fishing.",
+            "When the inspector arrived, [he] asked to see the accounts.",
+            "Darwin was only twenty-two when [he] sailed on the Beagle.",
+            "Does [he] know about the surprise party?"
+          ]
+        },
+        {
+          "key": "generic",
+          "label": "Generic",
+          "name": "anyone (traditional usage)",
+          "category": "pronoun",
+          "gloss": "Refers to any person at all, especially in proverbs and older formal writing.",
+          "examples": [
+            "As the proverb says, [he] who hesitates is lost.",
+            "[He] that is without sin among you, let him first cast a stone.",
+            "Every citizen must vote unless [he] is ill or abroad."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "him",
+      "forms": [
+        "him"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "object",
+          "label": "ThirdPerson",
+          "name": "a male person as object",
+          "category": "pronoun",
+          "gloss": "Object pronoun for a man, boy or male animal already mentioned or known.",
+          "examples": [
+            "I saw [him] at the market this morning.",
+            "The police questioned [him] for several hours.",
+            "Please give [him] my best wishes."
+          ]
+        },
+        {
+          "key": "generic",
+          "label": "Generic",
+          "name": "anyone (traditional usage)",
+          "category": "pronoun",
+          "gloss": "Refers to any person at all, especially before who or that in proverbs.",
+          "examples": [
+            "And to [him] that knocketh it shall be opened.",
+            "Let [him] who is without sin cast the first stone.",
+            "All things come to [him] who waits."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "himself",
+      "forms": [
+        "himself"
+      ],
+      "categories": [
+        "reflexive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reflexive",
+          "label": "Reflexive",
+          "name": "the same person as the subject",
+          "category": "reflexive_pronoun",
+          "gloss": "Object referring back to a male subject, the subject of the same clause.",
+          "examples": [
+            "He taught [himself] to play the guitar.",
+            "The goalkeeper injured [himself] during the warm-up.",
+            "He looked at [himself] in the mirror and sighed."
+          ]
+        },
+        {
+          "key": "emphatic",
+          "label": "Emphatic",
+          "name": "personally, in person",
+          "category": "reflexive_pronoun",
+          "gloss": "Adds emphasis: a male subject and nobody else, or personally.",
+          "examples": [
+            "The president [himself] answered the letter.",
+            "The architect designed and built the house [himself].",
+            "Even Shakespeare [himself] borrowed plots from older writers."
+          ]
+        },
+        {
+          "key": "by_oneself",
+          "label": "Alone",
+          "name": "by himself: alone or unaided",
+          "category": "reflexive_pronoun",
+          "gloss": "In by himself, means alone or without help.",
+          "examples": [
+            "The old man lived by [himself] on the hill.",
+            "He sat by [himself] at the back of the class.",
+            "The boy found his way home by [himself]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "she",
+      "forms": [
+        "she"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "anaphoric",
+          "label": "ThirdPerson",
+          "name": "a female person already mentioned",
+          "category": "pronoun",
+          "gloss": "Subject pronoun for a woman, girl or female animal already mentioned or known.",
+          "examples": [
+            "My aunt is a nurse, and [she] works night shifts.",
+            "Marie Curie was forty-four when [she] won her second Nobel Prize.",
+            "Has [she] finished her homework yet?"
+          ]
+        },
+        {
+          "key": "personified",
+          "label": "ThirdPerson",
+          "name": "a ship or country",
+          "category": "pronoun",
+          "gloss": "Refers to a ship, nation or similar thing treated as female.",
+          "examples": [
+            "The ship sank before [she] could reach the harbour.",
+            "The old schooner was fast, and [she] could outrun any warship.",
+            "Britain stood alone in 1940, but [she] did not surrender."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "herself",
+      "forms": [
+        "herself"
+      ],
+      "categories": [
+        "reflexive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reflexive",
+          "label": "Reflexive",
+          "name": "the same person as the subject",
+          "category": "reflexive_pronoun",
+          "gloss": "Object referring back to a female subject, the subject of the same clause.",
+          "examples": [
+            "She taught [herself] to speak Italian.",
+            "The actress described [herself] as shy and private.",
+            "She burned [herself] on the hot iron."
+          ]
+        },
+        {
+          "key": "emphatic",
+          "label": "Emphatic",
+          "name": "personally, in person",
+          "category": "reflexive_pronoun",
+          "gloss": "Adds emphasis: a female subject and nobody else, or personally.",
+          "examples": [
+            "The queen [herself] attended the opening ceremony.",
+            "My grandmother made the wedding dress [herself].",
+            "She [herself] admitted that the plan was risky."
+          ]
+        },
+        {
+          "key": "by_oneself",
+          "label": "Alone",
+          "name": "by herself: alone or unaided",
+          "category": "reflexive_pronoun",
+          "gloss": "In by herself, means alone or without help.",
+          "examples": [
+            "She lived by [herself] in a cottage near the sea.",
+            "The little girl walked to school by [herself].",
+            "She sat by [herself] in the corner, reading."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "hers",
+      "forms": [
+        "hers"
+      ],
+      "categories": [
+        "possessive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "the one belonging to her",
+          "category": "possessive_pronoun",
+          "gloss": "Stands alone for something belonging to a female person.",
+          "examples": [
+            "The blue bicycle by the gate is [hers].",
+            "My essay was long, but [hers] was much better.",
+            "The victory was [hers], and nobody could take it away."
+          ]
+        },
+        {
+          "key": "of_hers",
+          "label": "Possessor",
+          "name": "of hers",
+          "category": "possessive_pronoun",
+          "gloss": "After of, marks one of her friends, possessions or relations.",
+          "examples": [
+            "A cousin of [hers] works at the embassy.",
+            "That novel is a favourite of [hers].",
+            "He was an old friend of [hers] from college."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "it",
+      "forms": [
+        "it"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "referential",
+          "label": "Anaphoric",
+          "name": "a thing already mentioned",
+          "category": "pronoun",
+          "gloss": "Stands for a thing, animal or idea already mentioned.",
+          "examples": [
+            "I bought a new lamp, but [it] does not work.",
+            "The bridge was built in 1890, and [it] is still in use.",
+            "She picked up the letter and read [it] twice.",
+            "I cannot find the map anywhere; did you move [it]?"
+          ]
+        },
+        {
+          "key": "ambient",
+          "label": "Expletive",
+          "name": "dummy subject for weather, time, distance",
+          "category": "pronoun",
+          "gloss": "Empty subject in statements about weather, time or distance.",
+          "examples": [
+            "[It] is raining heavily in the hills.",
+            "[It] was nearly midnight when the guests left.",
+            "[It] is a long way from here to the coast."
+          ]
+        },
+        {
+          "key": "extraposition",
+          "label": "Extraposition",
+          "name": "anticipates a later clause",
+          "category": "pronoun",
+          "gloss": "Fills the subject or object slot for a clause that comes later in the sentence.",
+          "examples": [
+            "[It] is clear that the plan has failed.",
+            "[It] is difficult to find a good plumber these days.",
+            "I find [it] strange that nobody called the police.",
+            "[It] seems that the rumours were true."
+          ]
+        },
+        {
+          "key": "cleft",
+          "label": "Cleft",
+          "name": "it was X who/that",
+          "category": "pronoun",
+          "gloss": "Begins a cleft sentence that puts focus on one part, as in it was X who.",
+          "examples": [
+            "[It] was John who broke the window.",
+            "[It] was in Paris that they first met.",
+            "[It] is the children who suffer most in a war."
+          ]
+        },
+        {
+          "key": "situational",
+          "label": "Deictic",
+          "name": "the general situation or an unknown person",
+          "category": "pronoun",
+          "gloss": "Refers to the situation in general, or to a person not yet identified.",
+          "examples": [
+            "Who is [it] at the door at this hour?",
+            "How is [it] going at your new job?",
+            "We finally made [it] to the summit before sunset."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "itself",
+      "forms": [
+        "itself"
+      ],
+      "categories": [
+        "reflexive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reflexive",
+          "label": "Reflexive",
+          "name": "the same thing as the subject",
+          "category": "reflexive_pronoun",
+          "gloss": "Object referring back to a thing or animal that is the subject of the same clause.",
+          "examples": [
+            "The cat was cleaning [itself] by the fire.",
+            "History has a way of repeating [itself].",
+            "The company describes [itself] as a family business."
+          ]
+        },
+        {
+          "key": "emphatic",
+          "label": "Emphatic",
+          "name": "the thing itself, and nothing else",
+          "category": "reflexive_pronoun",
+          "gloss": "Adds emphasis: that very thing and nothing else, or that quality in its purest form.",
+          "examples": [
+            "The village [itself] is small, but the hills around it are beautiful.",
+            "The idea is not bad in [itself].",
+            "She was kindness [itself] to every stranger."
+          ]
+        },
+        {
+          "key": "by_itself",
+          "label": "Alone",
+          "name": "by itself: on its own",
+          "category": "reflexive_pronoun",
+          "gloss": "In by itself, means without anyone causing it, or on its own.",
+          "examples": [
+            "The door swung open by [itself].",
+            "The machine switches off by [itself] after an hour.",
+            "Will the wound heal by [itself], doctor?"
+          ]
+        }
+      ]
+    },
+    {
+      "word": "we",
+      "forms": [
+        "we"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "speaker",
+          "label": "Speaker",
+          "name": "the speaker and others",
+          "category": "pronoun",
+          "gloss": "Subject pronoun for the speaker together with one or more other people.",
+          "examples": [
+            "[We] moved to Canada when I was six.",
+            "Shall [we] go for a walk after lunch?",
+            "[We] lost the match by two goals."
+          ]
+        },
+        {
+          "key": "generic",
+          "label": "Generic",
+          "name": "people in general",
+          "category": "pronoun",
+          "gloss": "Refers to people or humanity in general, including the speaker.",
+          "examples": [
+            "As [we] grow older, our bones become weaker.",
+            "[We] spend about a third of our lives asleep.",
+            "Nowadays [we] take electricity for granted."
+          ]
+        },
+        {
+          "key": "authorial",
+          "label": "Speaker",
+          "name": "the author (with the reader)",
+          "category": "pronoun",
+          "gloss": "Used by a writer to refer to themselves, often including the reader.",
+          "examples": [
+            "In this chapter [we] examine the causes of the war.",
+            "As [we] saw in the previous section, prices fell.",
+            "Here [we] report the results of a five-year study."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "us",
+      "forms": [
+        "us"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "object",
+          "label": "Speaker",
+          "name": "the speaker and others as object",
+          "category": "pronoun",
+          "gloss": "Object pronoun for the speaker together with one or more other people.",
+          "examples": [
+            "Our neighbours invited [us] to dinner on Saturday.",
+            "The guide showed [us] the way to the castle.",
+            "Nobody told [us] the train was cancelled."
+          ]
+        },
+        {
+          "key": "hortative",
+          "label": "Speaker",
+          "name": "let us",
+          "category": "pronoun",
+          "gloss": "After let, makes a suggestion or appeal that includes the speaker.",
+          "examples": [
+            "Let [us] pray for those who are sick.",
+            "Let [us] now praise famous men.",
+            "Let [us] not forget the sacrifices of the past."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "ourselves",
+      "forms": [
+        "ourselves"
+      ],
+      "categories": [
+        "reflexive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reflexive",
+          "label": "Reflexive",
+          "name": "the same person as the subject",
+          "category": "reflexive_pronoun",
+          "gloss": "Object referring back to the speaker's group, the subject of the same clause.",
+          "examples": [
+            "We introduced [ourselves] to the new neighbours.",
+            "We must prepare [ourselves] for a long winter.",
+            "We enjoyed [ourselves] enormously at the festival."
+          ]
+        },
+        {
+          "key": "emphatic",
+          "label": "Emphatic",
+          "name": "personally, in person",
+          "category": "reflexive_pronoun",
+          "gloss": "Adds emphasis: the speaker's group and nobody else, or personally.",
+          "examples": [
+            "We built the boat [ourselves] from old timber.",
+            "We [ourselves] were surprised by the result.",
+            "We decided to investigate the matter [ourselves]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "ours",
+      "forms": [
+        "ours"
+      ],
+      "categories": [
+        "possessive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "the one belonging to us",
+          "category": "possessive_pronoun",
+          "gloss": "Stands alone for something belonging to the speaker's group.",
+          "examples": [
+            "The house on the corner is [ours].",
+            "Their garden is much bigger than [ours].",
+            "After a long struggle, the victory was [ours]."
+          ]
+        },
+        {
+          "key": "of_ours",
+          "label": "Possessor",
+          "name": "of ours",
+          "category": "possessive_pronoun",
+          "gloss": "After of, marks one of the group's friends, possessions or relations.",
+          "examples": [
+            "A neighbour of [ours] grows prize-winning roses.",
+            "This dog is no friend of [ours].",
+            "Some old friends of [ours] are visiting next week."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "they",
+      "forms": [
+        "they"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "anaphoric",
+          "label": "ThirdPerson",
+          "name": "people or things already mentioned",
+          "category": "pronoun",
+          "gloss": "Subject pronoun for people or things already mentioned.",
+          "examples": [
+            "The workers went on strike because [they] wanted higher pay.",
+            "When the soldiers reached the river, [they] found the bridge destroyed.",
+            "My parents say [they] will visit us in June."
+          ]
+        },
+        {
+          "key": "generic",
+          "label": "Generic",
+          "name": "people in general, the authorities",
+          "category": "pronoun",
+          "gloss": "Refers to people in general or to unnamed authorities.",
+          "examples": [
+            "[They] say the winter will be harsh this year.",
+            "[They] are building a new hospital on the edge of town.",
+            "In Spain [they] eat dinner very late."
+          ]
+        },
+        {
+          "key": "singular",
+          "label": "ThirdPerson",
+          "name": "one person of unstated gender",
+          "category": "pronoun",
+          "gloss": "Refers to one person whose gender is unknown or not specified.",
+          "examples": [
+            "Someone left a message, but [they] did not give a name.",
+            "If a student is ill, [they] should stay at home.",
+            "Each applicant must show that [they] can speak French."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "them",
+      "forms": [
+        "them"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "object",
+          "label": "ThirdPerson",
+          "name": "people or things as object",
+          "category": "pronoun",
+          "gloss": "Object pronoun for people or things already mentioned.",
+          "examples": [
+            "I lent [them] my car for the weekend.",
+            "The farmer fattened the pigs and then sold [them] at market.",
+            "We met [them] at a wedding in Rome."
+          ]
+        },
+        {
+          "key": "singular",
+          "label": "ThirdPerson",
+          "name": "one person of unstated gender",
+          "category": "pronoun",
+          "gloss": "Object pronoun for one person whose gender is unknown or not specified.",
+          "examples": [
+            "If a customer complains, offer [them] a refund.",
+            "Someone called earlier; I told [them] you were out.",
+            "Every patient should have a nurse assigned to [them]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "themselves",
+      "forms": [
+        "themselves"
+      ],
+      "categories": [
+        "reflexive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reflexive",
+          "label": "Reflexive",
+          "name": "the same person as the subject",
+          "category": "reflexive_pronoun",
+          "gloss": "Object referring back to the people or things that are the subject, the subject of the same clause.",
+          "examples": [
+            "The children dressed [themselves] for school.",
+            "The settlers called [themselves] free men.",
+            "Survivors protected [themselves] from the cold with blankets."
+          ]
+        },
+        {
+          "key": "emphatic",
+          "label": "Emphatic",
+          "name": "personally, in person",
+          "category": "reflexive_pronoun",
+          "gloss": "Adds emphasis: the people or things that are the subject and nobody else, or personally.",
+          "examples": [
+            "The students organised the conference [themselves].",
+            "The pilots [themselves] were unaware of the fault.",
+            "The results [themselves] are less important than the method."
+          ]
+        },
+        {
+          "key": "by_oneself",
+          "label": "Alone",
+          "name": "by themselves: alone or unaided",
+          "category": "reflexive_pronoun",
+          "gloss": "In by themselves, means alone or without help.",
+          "examples": [
+            "The children built the treehouse by [themselves].",
+            "The twins spent the afternoon by [themselves] in the garden.",
+            "Elderly people who live by [themselves] often feel lonely."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "theirs",
+      "forms": [
+        "theirs"
+      ],
+      "categories": [
+        "possessive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "possessor",
+          "label": "Possessor",
+          "name": "the one belonging to them",
+          "category": "possessive_pronoun",
+          "gloss": "Stands alone for something belonging to people already mentioned.",
+          "examples": [
+            "The house next door is [theirs].",
+            "Our team played well, but the victory was [theirs].",
+            "We gave them our address, and they gave us [theirs]."
+          ]
+        },
+        {
+          "key": "of_theirs",
+          "label": "Possessor",
+          "name": "of theirs",
+          "category": "possessive_pronoun",
+          "gloss": "After of, marks one of their friends, possessions or relations.",
+          "examples": [
+            "A relative of [theirs] owns a vineyard in France.",
+            "That old habit of [theirs] annoys the neighbours.",
+            "The boy is a nephew of [theirs]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "one",
+      "forms": [
+        "one"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun",
+        "determiner"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 1",
+          "category": "numeral",
+          "gloss": "The number 1, before a noun or as a count.",
+          "examples": [
+            "The film lasted [one] hour and forty minutes.",
+            "Only [one] passenger survived the crash.",
+            "The company cut prices by [one] percent in March."
+          ]
+        },
+        {
+          "key": "substitute",
+          "label": "Anaphoric",
+          "name": "replaces a noun already mentioned",
+          "category": "pronoun",
+          "gloss": "Stands in place of a countable noun already mentioned or understood.",
+          "examples": [
+            "I lost my umbrella, so I bought a new [one].",
+            "Which [one] of these coats is yours?",
+            "The old bridge was replaced by a wider [one] in 1960.",
+            "You are the [one] who called the police."
+          ]
+        },
+        {
+          "key": "generic",
+          "label": "Generic",
+          "name": "any person, people in general",
+          "category": "pronoun",
+          "gloss": "Formal pronoun meaning any person or people in general.",
+          "examples": [
+            "[One] never knows what the future holds.",
+            "[One] must be careful when crossing the border at night.",
+            "From the tower [one] can see the whole city."
+          ]
+        },
+        {
+          "key": "indefinite",
+          "label": "Indefinite",
+          "name": "a certain, on some occasion",
+          "category": "determiner",
+          "gloss": "Means a certain or some, especially with times or names.",
+          "examples": [
+            "[One] morning, a stranger arrived at the inn.",
+            "[One] day I hope to visit Japan.",
+            "The letter was signed by [one] Captain Morgan."
+          ]
+        },
+        {
+          "key": "partitive",
+          "label": "Partitive",
+          "name": "one of a group",
+          "category": "pronoun",
+          "gloss": "With of, picks out a single member of a group.",
+          "examples": [
+            "She is [one] of the best players in the league.",
+            "[One] of the windows had been broken.",
+            "Paris is [one] of the most visited cities in the world."
+          ]
+        },
+        {
+          "key": "contrastive",
+          "label": "Alternative",
+          "name": "one ... the other",
+          "category": "pronoun",
+          "gloss": "Contrasts one person or thing with another or the other.",
+          "examples": [
+            "Two men entered; [one] carried a gun, the other a bag.",
+            "From [one] moment to the next, the sky turned black.",
+            "The brothers ran in opposite directions, [one] east and the other west."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "oneself",
+      "forms": [
+        "oneself"
+      ],
+      "categories": [
+        "reflexive_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reflexive",
+          "label": "Reflexive",
+          "name": "the same person as the subject",
+          "category": "reflexive_pronoun",
+          "gloss": "Object referring back to the generic subject one, the subject of the same clause.",
+          "examples": [
+            "It is important to protect [oneself] from the sun.",
+            "Talking to [oneself] is not always a sign of madness.",
+            "It is hard to forgive [oneself] for such mistakes."
+          ]
+        },
+        {
+          "key": "emphatic",
+          "label": "Emphatic",
+          "name": "personally, in person",
+          "category": "reflexive_pronoun",
+          "gloss": "Adds emphasis: the generic subject one and nobody else, or personally.",
+          "examples": [
+            "Some things are best done [oneself].",
+            "It is better to see the place for [oneself].",
+            "Nothing beats checking the facts [oneself]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "thou",
+      "forms": [
+        "thou"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "addressee",
+          "label": "Addressee",
+          "name": "you (archaic, one person, subject)",
+          "category": "pronoun",
+          "gloss": "Archaic subject form of you, addressing one person or God.",
+          "examples": [
+            "[Thou] shalt not bear false witness against thy neighbour.",
+            "O Romeo, Romeo, wherefore art [thou] Romeo?",
+            "Lord, [thou] hast been our dwelling place in all generations.",
+            "Art [thou] the King of the Jews?"
+          ]
+        }
+      ]
+    },
+    {
+      "word": "thee",
+      "forms": [
+        "thee"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "addressee",
+          "label": "Addressee",
+          "name": "you (archaic, one person, object)",
+          "category": "pronoun",
+          "gloss": "Archaic object form of you, addressing one person or God.",
+          "examples": [
+            "Shall I compare [thee] to a summer's day?",
+            "I will not let [thee] go, except thou bless me.",
+            "He turned and said unto Peter, Get [thee] behind me, Satan.",
+            "Yea, I have loved [thee] with an everlasting love."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "thine",
+      "forms": [
+        "thine"
+      ],
+      "categories": [
+        "possessive_pronoun",
+        "possessive_determiner"
+      ],
+      "senses": [
+        {
+          "key": "pronoun",
+          "label": "Possessor",
+          "name": "yours (archaic)",
+          "category": "possessive_pronoun",
+          "gloss": "Archaic form of yours, standing alone.",
+          "examples": [
+            "For [thine] is the kingdom, and the power, and the glory.",
+            "Nevertheless not my will, but [thine], be done.",
+            "What is mine is [thine], my dearest friend."
+          ]
+        },
+        {
+          "key": "determiner",
+          "label": "Possessor",
+          "name": "your (archaic, before a vowel)",
+          "category": "possessive_determiner",
+          "gloss": "Archaic form of your, used before a vowel or h.",
+          "examples": [
+            "This above all: to [thine] own self be true.",
+            "Drink to me only with [thine] eyes.",
+            "Wash [thine] hands before thou eatest bread."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "ye",
+      "forms": [
+        "ye"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "addressee",
+          "label": "Addressee",
+          "name": "you (archaic, plural)",
+          "category": "pronoun",
+          "gloss": "Archaic form of you used when addressing more than one person.",
+          "examples": [
+            "Ask, and it shall be given you; seek, and [ye] shall find.",
+            "[Ye] are the salt of the earth.",
+            "Repent [ye], for the kingdom of heaven is at hand."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "someone",
+      "forms": [
+        "someone"
+      ],
+      "categories": [
+        "indefinite_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "existential",
+          "label": "Existential",
+          "name": "a person not named",
+          "category": "indefinite_pronoun",
+          "gloss": "Refers to a person who exists but is not known or not named.",
+          "examples": [
+            "[Someone] left the front door wide open.",
+            "I heard [someone] calling my name in the dark.",
+            "We need [someone] who can speak Arabic.",
+            "Is there [someone] you would like us to contact?"
+          ]
+        }
+      ]
+    },
+    {
+      "word": "somebody",
+      "forms": [
+        "somebody"
+      ],
+      "categories": [
+        "indefinite_pronoun",
+        "content_use"
+      ],
+      "senses": [
+        {
+          "key": "existential",
+          "label": "Existential",
+          "name": "a person not named",
+          "category": "indefinite_pronoun",
+          "gloss": "Refers to a person who exists but is not known or not named.",
+          "examples": [
+            "[Somebody] must have taken my bicycle.",
+            "Will [somebody] please answer that phone?",
+            "There was [somebody] hiding behind the curtain."
+          ]
+        },
+        {
+          "key": "important_person",
+          "label": "ContentUse",
+          "name": "an important person",
+          "category": "content_use",
+          "gloss": "A noun meaning a person of importance or fame.",
+          "examples": [
+            "He was determined to become [somebody] in Hollywood.",
+            "In her village she was [somebody], respected by all.",
+            "Winning the prize finally made him feel like [somebody]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "something",
+      "forms": [
+        "something"
+      ],
+      "categories": [
+        "indefinite_pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "existential",
+          "label": "Existential",
+          "name": "a thing not named",
+          "category": "indefinite_pronoun",
+          "gloss": "Refers to a thing that exists but is not known or not named.",
+          "examples": [
+            "[Something] moved in the bushes behind the house.",
+            "I have [something] important to tell you.",
+            "Would you like [something] to drink?"
+          ]
+        },
+        {
+          "key": "approximator",
+          "label": "Approximator",
+          "name": "something like: about",
+          "category": "adverb",
+          "gloss": "In something like before a number, means about or roughly.",
+          "examples": [
+            "The rally attracted [something] like ten thousand people.",
+            "The repairs will cost [something] like two million pounds.",
+            "The stone weighs [something] like forty kilograms."
+          ]
+        },
+        {
+          "key": "something_of",
+          "label": "Degree",
+          "name": "something of a: to some degree",
+          "category": "indefinite_pronoun",
+          "gloss": "In something of a, means to some degree or rather.",
+          "examples": [
+            "Her husband is [something] of an expert on Roman coins.",
+            "The result came as [something] of a surprise.",
+            "The town has become [something] of a tourist trap."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "anyone",
+      "forms": [
+        "anyone"
+      ],
+      "categories": [
+        "indefinite_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "existential",
+          "label": "Existential",
+          "name": "any person at all (questions, negatives)",
+          "category": "indefinite_pronoun",
+          "gloss": "In questions, negatives and conditions, means any person at all.",
+          "examples": [
+            "Did [anyone] see what happened to the car?",
+            "I have not told [anyone] about the plan.",
+            "If [anyone] calls, say I am out."
+          ]
+        },
+        {
+          "key": "free_choice",
+          "label": "FreeChoice",
+          "name": "no matter who",
+          "category": "indefinite_pronoun",
+          "gloss": "Means any person whatever, no matter who.",
+          "examples": [
+            "[Anyone] can learn to swim with practice.",
+            "The museum is open to [anyone] who is interested.",
+            "Ask [anyone] in the village, and they will tell you."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "anybody",
+      "forms": [
+        "anybody"
+      ],
+      "categories": [
+        "indefinite_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "existential",
+          "label": "Existential",
+          "name": "any person at all (questions, negatives)",
+          "category": "indefinite_pronoun",
+          "gloss": "In questions, negatives and conditions, means any person at all.",
+          "examples": [
+            "Is [anybody] at home, or should we come back later?",
+            "She did not know [anybody] at the party.",
+            "Has [anybody] seen my reading glasses?"
+          ]
+        },
+        {
+          "key": "free_choice",
+          "label": "FreeChoice",
+          "name": "no matter who",
+          "category": "indefinite_pronoun",
+          "gloss": "Means any person whatever, no matter who.",
+          "examples": [
+            "[Anybody] could have made that mistake.",
+            "He will talk to [anybody] who will listen.",
+            "The competition is open to [anybody] over eighteen."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "anything",
+      "forms": [
+        "anything"
+      ],
+      "categories": [
+        "indefinite_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "existential",
+          "label": "Existential",
+          "name": "any thing at all (questions, negatives)",
+          "category": "indefinite_pronoun",
+          "gloss": "In questions, negatives and conditions, means any thing at all.",
+          "examples": [
+            "Did you hear [anything] strange last night?",
+            "There was hardly [anything] left in the cupboard.",
+            "If [anything] goes wrong, call me immediately."
+          ]
+        },
+        {
+          "key": "free_choice",
+          "label": "FreeChoice",
+          "name": "no matter what",
+          "category": "indefinite_pronoun",
+          "gloss": "Means any thing whatever, no matter what.",
+          "examples": [
+            "I would give [anything] to see her again.",
+            "The dog will eat [anything] you put in front of it.",
+            "You can wear [anything] you like to the party."
+          ]
+        },
+        {
+          "key": "anything_but",
+          "label": "Negative",
+          "name": "anything but: far from",
+          "category": "indefinite_pronoun",
+          "gloss": "In anything but, means not at all or far from.",
+          "examples": [
+            "The journey was [anything] but comfortable.",
+            "His explanation was [anything] but convincing.",
+            "The early years of the marriage were [anything] but easy."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "everyone",
+      "forms": [
+        "everyone"
+      ],
+      "categories": [
+        "indefinite_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "universal",
+          "label": "Universal",
+          "name": "every person",
+          "category": "indefinite_pronoun",
+          "gloss": "Means every person in a group or in general.",
+          "examples": [
+            "[Everyone] in the room stood up when the judge entered.",
+            "The new tax will affect almost [everyone].",
+            "Not [everyone] agreed with the decision.",
+            "[Everyone] knows that smoking is harmful."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "everybody",
+      "forms": [
+        "everybody"
+      ],
+      "categories": [
+        "indefinite_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "universal",
+          "label": "Universal",
+          "name": "every person",
+          "category": "indefinite_pronoun",
+          "gloss": "Means every person in a group or in general.",
+          "examples": [
+            "[Everybody] was talking about the election.",
+            "She was kind to [everybody] she met.",
+            "The rules apply to [everybody], including the manager."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "everything",
+      "forms": [
+        "everything"
+      ],
+      "categories": [
+        "indefinite_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "universal",
+          "label": "Universal",
+          "name": "all things",
+          "category": "indefinite_pronoun",
+          "gloss": "Means all things, or all the things in a situation.",
+          "examples": [
+            "[Everything] in the shop is half price today.",
+            "The fire destroyed [everything] they owned.",
+            "She told the police [everything] she knew."
+          ]
+        },
+        {
+          "key": "all_important",
+          "label": "Universal",
+          "name": "the most important thing",
+          "category": "indefinite_pronoun",
+          "gloss": "Means the thing that matters most.",
+          "examples": [
+            "Money is not [everything], my father used to say.",
+            "In comedy, as in politics, timing is [everything].",
+            "Her children meant [everything] to her."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "no one",
+      "forms": [
+        "no one",
+        "no-one"
+      ],
+      "categories": [
+        "indefinite_pronoun"
+      ],
+      "senses": [
+        {
+          "key": "negative",
+          "label": "Negative",
+          "name": "no person",
+          "category": "indefinite_pronoun",
+          "gloss": "Means not a single person.",
+          "examples": [
+            "[No one] answered the phone at the office.",
+            "There was [no one] on the beach that morning.",
+            "[No one] knows exactly how the fire started.",
+            "She trusted [no one] after the betrayal."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "nobody",
+      "forms": [
+        "nobody"
+      ],
+      "categories": [
+        "indefinite_pronoun",
+        "content_use"
+      ],
+      "senses": [
+        {
+          "key": "negative",
+          "label": "Negative",
+          "name": "no person",
+          "category": "indefinite_pronoun",
+          "gloss": "Means not a single person.",
+          "examples": [
+            "[Nobody] knows exactly where the treasure is buried.",
+            "There was [nobody] at home when we called.",
+            "I spoke to [nobody] about the plan."
+          ]
+        },
+        {
+          "key": "unimportant_person",
+          "label": "ContentUse",
+          "name": "an unimportant person",
+          "category": "content_use",
+          "gloss": "A noun meaning a person of no importance or fame.",
+          "examples": [
+            "Before the election she was a political [nobody].",
+            "He was just a [nobody] from a small mining town.",
+            "The film made a star of a complete [nobody]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "nothing",
+      "forms": [
+        "nothing"
+      ],
+      "categories": [
+        "indefinite_pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "negative",
+          "label": "Negative",
+          "name": "not anything",
+          "category": "indefinite_pronoun",
+          "gloss": "Means not a single thing.",
+          "examples": [
+            "There is [nothing] in the box but old letters.",
+            "[Nothing] could be done to save the building.",
+            "He said [nothing] during the entire meeting."
+          ]
+        },
+        {
+          "key": "degree",
+          "label": "Degree",
+          "name": "not at all (nothing like, nothing short of)",
+          "category": "adverb",
+          "gloss": "In nothing like or nothing short of, means not at all or completely.",
+          "examples": [
+            "The town is [nothing] like it was in my childhood.",
+            "The rescue was [nothing] short of a miracle.",
+            "The real castle looks [nothing] like the pictures."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "none",
+      "forms": [
+        "none"
+      ],
+      "categories": [
+        "indefinite_pronoun",
+        "adverb"
+      ],
+      "senses": [
+        {
+          "key": "negative",
+          "label": "Negative",
+          "name": "not any, not one",
+          "category": "indefinite_pronoun",
+          "gloss": "Stands alone or with of meaning not any or not one.",
+          "examples": [
+            "[None] of the passengers was injured in the accident.",
+            "I looked for bread, but there was [none] left.",
+            "Of all his novels, [none] sold well during his lifetime."
+          ]
+        },
+        {
+          "key": "degree",
+          "label": "Degree",
+          "name": "not at all (none the, none too)",
+          "category": "adverb",
+          "gloss": "In none the or none too, means not at all.",
+          "examples": [
+            "He was [none] too pleased about the delay.",
+            "She seemed [none] the worse for her fall.",
+            "The patient is [none] the better for the treatment."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "each other",
+      "forms": [
+        "each other"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reciprocal",
+          "label": "Reciprocal",
+          "name": "each to the other",
+          "category": "pronoun",
+          "gloss": "Shows that each of two or more people does the action to the other or others.",
+          "examples": [
+            "The two sisters write to [each other] every week.",
+            "The players shook hands and congratulated [each other].",
+            "The rival gangs had been fighting [each other] for years.",
+            "We have known [each other] since primary school."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "one another",
+      "forms": [
+        "one another"
+      ],
+      "categories": [
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "reciprocal",
+          "label": "Reciprocal",
+          "name": "each to the others",
+          "category": "pronoun",
+          "gloss": "Shows that each member of a group does the action to the others.",
+          "examples": [
+            "The villagers helped [one another] rebuild after the flood.",
+            "Members of the club greet [one another] with a bow.",
+            "The early Christians were told to love [one another]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "two",
+      "forms": [
+        "two"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 2 (before a noun)",
+          "category": "numeral",
+          "gloss": "The number 2, counting the things named by the following noun.",
+          "examples": [
+            "[Two] men were arrested after the robbery.",
+            "The castle has [two] towers and a moat.",
+            "She has lived here for [two] years."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Cardinal",
+          "name": "2 of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone, or with of, for 2 people or things.",
+          "examples": [
+            "[Two] of the hostages were released on Monday.",
+            "I ordered three pizzas, but only [two] arrived.",
+            "The partners split up, and the [two] never spoke again."
+          ]
+        },
+        {
+          "key": "time_age",
+          "label": "Cardinal",
+          "name": "2 o'clock or 2 years old",
+          "category": "numeral",
+          "gloss": "Names the hour of 2 o'clock or an age of 2 years.",
+          "examples": [
+            "The meeting starts at [two] o'clock sharp.",
+            "Our son learned to walk before he was [two].",
+            "The shop closes at half past [two] on Saturdays."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "three",
+      "forms": [
+        "three"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 3 (before a noun)",
+          "category": "numeral",
+          "gloss": "The number 3, counting the things named by the following noun.",
+          "examples": [
+            "The novel is divided into [three] parts.",
+            "[Three] people were injured in the explosion.",
+            "The war lasted [three] years and cost thousands of lives."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Cardinal",
+          "name": "3 of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone, or with of, for 3 people or things.",
+          "examples": [
+            "[Three] of the stolen paintings were later recovered.",
+            "Of the five candidates, only [three] passed the test.",
+            "The [three] sat together in silence."
+          ]
+        },
+        {
+          "key": "time_age",
+          "label": "Cardinal",
+          "name": "3 o'clock or 3 years old",
+          "category": "numeral",
+          "gloss": "Names the hour of 3 o'clock or an age of 3 years.",
+          "examples": [
+            "The train leaves at [three] in the afternoon.",
+            "She could read by the time she was [three].",
+            "We waited until [three] in the morning for news."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "four",
+      "forms": [
+        "four"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 4 (before a noun)",
+          "category": "numeral",
+          "gloss": "The number 4, counting the things named by the following noun.",
+          "examples": [
+            "A square has [four] equal sides.",
+            "The band released [four] albums in six years.",
+            "[Four] firefighters were treated for smoke inhalation."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Cardinal",
+          "name": "4 of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone, or with of, for 4 people or things.",
+          "examples": [
+            "[Four] of the crew were rescued by helicopter.",
+            "The children were divided into groups of [four].",
+            "All [four] were later charged with fraud."
+          ]
+        },
+        {
+          "key": "time_age",
+          "label": "Cardinal",
+          "name": "4 o'clock or 4 years old",
+          "category": "numeral",
+          "gloss": "Names the hour of 4 o'clock or an age of 4 years.",
+          "examples": [
+            "The museum closes at [four] on weekdays.",
+            "He started playing the violin at the age of [four].",
+            "By [four] o'clock the streets were empty."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "five",
+      "forms": [
+        "five"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 5 (before a noun)",
+          "category": "numeral",
+          "gloss": "The number 5, counting the things named by the following noun.",
+          "examples": [
+            "The miners' strike lasted [five] long weeks.",
+            "She speaks [five] languages, including Russian and Arabic.",
+            "Shares fell by [five] percent on Monday."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Cardinal",
+          "name": "5 of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone, or with of, for 5 people or things.",
+          "examples": [
+            "[Five] of the victims were children.",
+            "We needed six volunteers but found only [five].",
+            "The [five] were found guilty of conspiracy."
+          ]
+        },
+        {
+          "key": "time_age",
+          "label": "Cardinal",
+          "name": "5 o'clock or 5 years old",
+          "category": "numeral",
+          "gloss": "Names the hour of 5 o'clock or an age of 5 years.",
+          "examples": [
+            "Dinner will be served at [five] sharp.",
+            "He lost his mother when he was [five].",
+            "I woke at [five] and could not get back to sleep."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "six",
+      "forms": [
+        "six"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 6 (before a noun)",
+          "category": "numeral",
+          "gloss": "The number 6, counting the things named by the following noun.",
+          "examples": [
+            "The house has [six] bedrooms and a large garden.",
+            "The election is in [six] weeks' time.",
+            "[Six] climbers were killed by the avalanche."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Cardinal",
+          "name": "6 of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone, or with of, for 6 people or things.",
+          "examples": [
+            "[Six] of the ten finalists are from Europe.",
+            "The eggs come in boxes of [six].",
+            "The [six] met secretly in a London pub."
+          ]
+        },
+        {
+          "key": "time_age",
+          "label": "Cardinal",
+          "name": "6 o'clock or 6 years old",
+          "category": "numeral",
+          "gloss": "Names the hour of 6 o'clock or an age of 6 years.",
+          "examples": [
+            "The alarm went off at [six] this morning.",
+            "My daughter is [six] and loves dinosaurs.",
+            "Breakfast is served from [six] until ten."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "seven",
+      "forms": [
+        "seven"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 7 (before a noun)",
+          "category": "numeral",
+          "gloss": "The number 7, counting the things named by the following noun.",
+          "examples": [
+            "The Romans built their city on [seven] hills.",
+            "The project took [seven] years to complete.",
+            "There are [seven] days in a week."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Cardinal",
+          "name": "7 of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone, or with of, for 7 people or things.",
+          "examples": [
+            "[Seven] of the miners were brought out alive.",
+            "Of the twelve jurors, [seven] voted for acquittal.",
+            "The [seven] were sentenced to life in prison."
+          ]
+        },
+        {
+          "key": "time_age",
+          "label": "Cardinal",
+          "name": "7 o'clock or 7 years old",
+          "category": "numeral",
+          "gloss": "Names the hour of 7 o'clock or an age of 7 years.",
+          "examples": [
+            "The concert begins at [seven] tonight.",
+            "He moved to England when he was [seven].",
+            "We usually have dinner at around [seven]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "eight",
+      "forms": [
+        "eight"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 8 (before a noun)",
+          "category": "numeral",
+          "gloss": "The number 8, counting the things named by the following noun.",
+          "examples": [
+            "A spider has [eight] legs and several eyes.",
+            "The company employs [eight] thousand people worldwide.",
+            "She was sentenced to [eight] years in prison."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Cardinal",
+          "name": "8 of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone, or with of, for 8 people or things.",
+          "examples": [
+            "[Eight] of the crew were rescued.",
+            "We invited ten guests, but only [eight] came.",
+            "Places are limited, so the tour takes groups of [eight]."
+          ]
+        },
+        {
+          "key": "time_age",
+          "label": "Cardinal",
+          "name": "8 o'clock or 8 years old",
+          "category": "numeral",
+          "gloss": "Names the hour of 8 o'clock or an age of 8 years.",
+          "examples": [
+            "School starts at [eight] every morning.",
+            "She began dancing when she was [eight].",
+            "The shop opens at [eight] o'clock."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "nine",
+      "forms": [
+        "nine"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 9 (before a noun)",
+          "category": "numeral",
+          "gloss": "The number 9, counting the things named by the following noun.",
+          "examples": [
+            "The siege of the city lasted [nine] months.",
+            "Baseball teams field [nine] players at a time.",
+            "The storm left [nine] people dead."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Cardinal",
+          "name": "9 of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone, or with of, for 9 people or things.",
+          "examples": [
+            "[Nine] of the passengers were foreign tourists.",
+            "Ten were invited, but only [nine] attended.",
+            "Of the [nine] who started the climb, only four reached the top."
+          ]
+        },
+        {
+          "key": "time_age",
+          "label": "Cardinal",
+          "name": "9 o'clock or 9 years old",
+          "category": "numeral",
+          "gloss": "Names the hour of 9 o'clock or an age of 9 years.",
+          "examples": [
+            "The meeting was postponed until [nine] tomorrow.",
+            "He left school when he was [nine] to work on a farm.",
+            "I go to bed at [nine] on weeknights."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "ten",
+      "forms": [
+        "ten"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 10 (before a noun)",
+          "category": "numeral",
+          "gloss": "The number 10, counting the things named by the following noun.",
+          "examples": [
+            "The bridge is [ten] miles from the city.",
+            "Prices have doubled in [ten] years.",
+            "Over [ten] thousand fans attended the concert."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Cardinal",
+          "name": "10 of a group (on its own)",
+          "category": "pronoun",
+          "gloss": "Stands alone, or with of, for 10 people or things.",
+          "examples": [
+            "[Ten] of the twenty prisoners escaped.",
+            "Nine out of [ten] voters supported the plan.",
+            "The [ten] were released after questioning by police."
+          ]
+        },
+        {
+          "key": "time_age",
+          "label": "Cardinal",
+          "name": "10 o'clock or 10 years old",
+          "category": "numeral",
+          "gloss": "Names the hour of 10 o'clock or an age of 10 years.",
+          "examples": [
+            "The museum opens at [ten] in the morning.",
+            "He was only [ten] when his father died.",
+            "The children must be in bed by [ten]."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "hundred",
+      "forms": [
+        "hundred",
+        "hundreds"
+      ],
+      "categories": [
+        "numeral"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 100",
+          "category": "numeral",
+          "gloss": "The number 100, usually after another number or a.",
+          "examples": [
+            "About two [hundred] people attended the funeral.",
+            "The cathedral is nine [hundred] years old.",
+            "The company cut five [hundred] jobs last year.",
+            "The [Hundred] Years' War lasted more than a century."
+          ]
+        },
+        {
+          "key": "large_indefinite",
+          "label": "Quantity",
+          "name": "hundreds of: a great many",
+          "category": "numeral",
+          "gloss": "Used loosely, often in the plural or in exaggeration, for a very large number.",
+          "examples": [
+            "[Hundreds] of protesters gathered outside parliament.",
+            "The archive contains [hundreds] of old photographs.",
+            "I have told you a [hundred] times to shut the door."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "thousand",
+      "forms": [
+        "thousand",
+        "thousands"
+      ],
+      "categories": [
+        "numeral"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 1,000",
+          "category": "numeral",
+          "gloss": "The number 1,000, usually after another number or a.",
+          "examples": [
+            "The castle was built over a [thousand] years ago.",
+            "Ten [thousand] runners took part in the marathon.",
+            "The car cost about twenty [thousand] dollars."
+          ]
+        },
+        {
+          "key": "large_indefinite",
+          "label": "Quantity",
+          "name": "thousands of: a great many",
+          "category": "numeral",
+          "gloss": "Used loosely, often in the plural or in exaggeration, for a very large number.",
+          "examples": [
+            "[Thousands] of refugees crossed the border overnight.",
+            "The fire destroyed [thousands] of acres of forest.",
+            "A [thousand] thanks for your kind help."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "million",
+      "forms": [
+        "million",
+        "millions"
+      ],
+      "categories": [
+        "numeral"
+      ],
+      "senses": [
+        {
+          "key": "cardinal",
+          "label": "Cardinal",
+          "name": "the number 1,000,000",
+          "category": "numeral",
+          "gloss": "The number 1,000,000, usually after another number or a.",
+          "examples": [
+            "The city has a population of three [million].",
+            "The company reported a net profit of $40 [million] for the quarter.",
+            "Dinosaurs died out about sixty-six [million] years ago."
+          ]
+        },
+        {
+          "key": "large_indefinite",
+          "label": "Quantity",
+          "name": "millions of: a great many",
+          "category": "numeral",
+          "gloss": "Used loosely, often in the plural or in exaggeration, for a very large number.",
+          "examples": [
+            "[Millions] of people watched the final on television.",
+            "The disease has killed [millions] across Africa.",
+            "Thanks a [million] for all your help."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "first",
+      "forms": [
+        "first"
+      ],
+      "categories": [
+        "numeral",
+        "pronoun",
+        "adverb",
+        "content_use"
+      ],
+      "senses": [
+        {
+          "key": "ordinal",
+          "label": "Ordinal",
+          "name": "number one in order",
+          "category": "numeral",
+          "gloss": "Before a noun, means coming before all others in order or time.",
+          "examples": [
+            "Neil Armstrong was the [first] person to walk on the Moon.",
+            "She won the race on her [first] attempt.",
+            "The museum is on the [first] floor of the building."
+          ]
+        },
+        {
+          "key": "pronoun",
+          "label": "Ordinal",
+          "name": "the first one; first day of a month",
+          "category": "pronoun",
+          "gloss": "Stands alone for the first person or thing, or the first day of a month.",
+          "examples": [
+            "He was the [first] to arrive at the party.",
+            "The rent is due on the [first] of every month.",
+            "This is the [first] I have heard of it."
+          ]
+        },
+        {
+          "key": "adverb",
+          "label": "Ordinal",
+          "name": "before anything else; for the first time",
+          "category": "adverb",
+          "gloss": "As an adverb, means before anything else, in first place, or for the first time.",
+          "examples": [
+            "When did you [first] notice the symptoms?",
+            "Wash your hands [first], then start cooking.",
+            "The Kenyan runner finished [first], ahead of two Ethiopians."
+          ]
+        },
+        {
+          "key": "enumeration",
+          "label": "Ordinal",
+          "name": "firstly, in a list of points",
+          "category": "adverb",
+          "gloss": "At the start of a clause, introduces the first point in a list.",
+          "examples": [
+            "[First], preheat the oven to two hundred degrees.",
+            "[First], we must secure funding; second, we must hire staff.",
+            "There are two problems: [first], the cost, and second, the time."
+          ]
+        },
+        {
+          "key": "at_first",
+          "label": "Ordinal",
+          "name": "at first: initially",
+          "category": "adverb",
+          "gloss": "In at first, means at the beginning, in contrast with later.",
+          "examples": [
+            "At [first] the villagers distrusted the newcomers.",
+            "The work seemed easy at [first], but it soon became tedious.",
+            "At [first] I did not recognise her voice."
+          ]
+        },
+        {
+          "key": "noun",
+          "label": "ContentUse",
+          "name": "an achievement never done before; top degree",
+          "category": "content_use",
+          "gloss": "A noun for something done for the first time, or a top-class university degree.",
+          "examples": [
+            "The deal marks a [first] for the Chinese carmaker.",
+            "She graduated from Oxford with a [first] in mathematics.",
+            "Landing a probe on a comet was a [first] for space exploration."
+          ]
+        }
+      ]
+    },
+    {
+      "word": "twice",
+      "forms": [
+        "twice"
+      ],
+      "categories": [
+        "numeral"
+      ],
+      "senses": [
+        {
+          "key": "two_times",
+          "label": "Cardinal",
+          "name": "two times, on two occasions",
+          "category": "numeral",
+          "gloss": "Means two times or on two occasions.",
+          "examples": [
+            "I have visited Rome [twice] in the past year.",
+            "Take the medicine [twice] a day after meals.",
+            "Think [twice] before you sign the contract."
+          ]
+        },
+        {
+          "key": "multiplicative",
+          "label": "Proportion",
+          "name": "double the amount",
+          "category": "numeral",
+          "gloss": "In twice as or twice the, means double the amount or degree.",
+          "examples": [
+            "Her new house is [twice] as big as the old one.",
+            "The bridge cost [twice] the original estimate.",
+            "Prices in the capital are almost [twice] those in the provinces."
+          ]
+        }
+      ]
+    }
+  ]
+}

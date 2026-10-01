@@ -1,0 +1,205 @@
+{
+  "preposition": {
+    "pattern": "PREPOSITION + noun phrase",
+    "doc": "links a noun phrase (its object) to a verb, noun or adjective before it",
+    "right": ["DET", "NOUN", "PROPN", "PRON", "POSS", "NUM", "ADJ", "VERB_ing", "WH", "ADV"],
+    "self_tags": ["IN", "TO"],
+    "relation": "link"
+  },
+  "multiword_preposition": {
+    "pattern": "MULTIWORD PREPOSITION + noun phrase",
+    "doc": "works like a single preposition",
+    "right": ["DET", "NOUN", "PROPN", "PRON", "POSS", "NUM", "ADJ", "VERB_ing", "WH", "ADV"],
+    "self_tags": ["IN", "TO", "RB", "JJ", "NN", "VBG"],
+    "relation": "link"
+  },
+  "particle": {
+    "pattern": "VERB + PARTICLE",
+    "doc": "completes a phrasal verb (give up, find out)",
+    "right": ["PUNCT", "DET", "PRON", "ADP", "TO", "CONJ", "NOUN", "POSS", "ADV"],
+    "self_tags": ["RP", "RB", "IN"],
+    "relation": "verb_part"
+  },
+  "subordinator": {
+    "pattern": "SUBORDINATOR + clause",
+    "doc": "joins a whole clause to the main clause and says how they relate (time, cause, condition...)",
+    "right": ["PRON", "DET", "NOUN", "PROPN", "EX", "ADJ", "NUM", "POSS", "ADV", "VERB_ing", "VERB_pp"],
+    "self_tags": ["IN", "WRB", "RB"],
+    "relation": "clause_link"
+  },
+  "conjunction": {
+    "pattern": "X + CONJUNCTION + X",
+    "doc": "joins two things of the same kind",
+    "right": ["PRON", "DET", "NOUN", "PROPN", "ADJ", "ADV", "VERB_base", "VERB_past", "VERB_pres", "VERB_ing", "VERB_pp", "NUM", "POSS", "ADP", "EX", "MODAL", "TO"],
+    "self_tags": ["CC", "IN"],
+    "relation": "coordinate"
+  },
+  "coordinator": {
+    "pattern": "X + COORDINATOR + X",
+    "doc": "joins two things of the same kind (and, but, or)",
+    "right": ["PRON", "DET", "NOUN", "PROPN", "ADJ", "ADV", "VERB_base", "VERB_past", "VERB_pres", "VERB_ing", "VERB_pp", "NUM", "POSS", "ADP", "EX", "MODAL", "TO", "WH"],
+    "self_tags": ["CC", "RB", "DT"],
+    "relation": "coordinate"
+  },
+  "complementizer": {
+    "pattern": "VERB/NOUN + COMPLEMENTIZER + clause",
+    "doc": "introduces a clause that is the content of a verb or noun (said that...)",
+    "right": ["PRON", "DET", "NOUN", "PROPN", "EX", "ADJ", "NUM", "POSS", "ADV"],
+    "self_tags": ["IN", "WDT", "DT"],
+    "relation": "clause_link"
+  },
+  "relative": {
+    "pattern": "NOUN + RELATIVE + clause with a gap",
+    "doc": "starts a clause that describes the noun before it",
+    "right": ["PRON", "DET", "NOUN", "PROPN", "VERB_past", "VERB_pres", "MODAL", "ADV", "POSS", "VERB_pp", "ADJ"],
+    "self_tags": ["WDT", "WP", "WP$", "WRB", "IN"],
+    "relation": "describe"
+  },
+  "interrogative": {
+    "pattern": "WH-WORD + question",
+    "doc": "asks for missing information",
+    "right": ["VERB_past", "VERB_pres", "MODAL", "NOUN", "ADJ", "ADV", "PRON", "DET", "TO"],
+    "self_tags": ["WP", "WDT", "WRB", "WP$"],
+    "relation": "question"
+  },
+  "article": {
+    "pattern": "ARTICLE + (adjectives) + noun",
+    "doc": "marks a noun phrase as known (definite) or new (indefinite)",
+    "right": ["NOUN", "ADJ", "PROPN", "NUM", "ADV", "VERB_ing", "VERB_pp"],
+    "self_tags": ["DT"],
+    "relation": "mark_np"
+  },
+  "determiner": {
+    "pattern": "DETERMINER + (adjectives) + noun",
+    "doc": "picks out which or how many of a noun",
+    "right": ["NOUN", "ADJ", "PROPN", "NUM", "ADV", "VERB_ing", "VERB_pp", "DET", "ADP"],
+    "self_tags": ["DT", "PDT", "WDT", "JJ", "PRP$"],
+    "relation": "mark_np"
+  },
+  "quantifier": {
+    "pattern": "QUANTIFIER + noun / of + noun phrase",
+    "doc": "says how many or how much",
+    "right": ["NOUN", "ADJ", "ADP", "PROPN", "NUM", "DET", "PUNCT", "VERB_past", "VERB_pres", "MODAL"],
+    "self_tags": ["DT", "JJ", "PDT", "RB", "CD", "JJR", "JJS", "RBR", "RBS"],
+    "relation": "mark_np"
+  },
+  "possessive_determiner": {
+    "pattern": "POSSESSIVE + noun",
+    "doc": "says whose the noun is",
+    "right": ["NOUN", "ADJ", "PROPN", "NUM", "ADV", "VERB_ing"],
+    "self_tags": ["PRP$"],
+    "relation": "mark_np"
+  },
+  "numeral": {
+    "pattern": "NUMBER + noun",
+    "doc": "counts or orders a noun",
+    "right": ["NOUN", "ADJ", "ADP", "PUNCT", "NUM", "PROPN", "CONJ"],
+    "self_tags": ["CD", "JJ", "RB", "NN"],
+    "relation": "mark_np"
+  },
+  "pronoun": {
+    "pattern": "stands in place of a noun phrase",
+    "doc": "refers to a person or thing without naming it",
+    "right": ["VERB_past", "VERB_pres", "MODAL", "PUNCT", "ADP", "ADV", "TO", "CONJ", "VERB_base", "DET", "NOUN", "ADJ", "VERB_ing", "VERB_pp"],
+    "self_tags": ["PRP", "NN", "DT", "WP"],
+    "relation": "refer"
+  },
+  "possessive_pronoun": {
+    "pattern": "stands for a possessed noun phrase (mine, yours)",
+    "doc": "refers to something owned by someone",
+    "right": ["PUNCT", "VERB_past", "VERB_pres", "MODAL", "ADP", "CONJ", "ADV"],
+    "self_tags": ["PRP", "NNS", "NN", "JJ"],
+    "relation": "refer"
+  },
+  "reflexive_pronoun": {
+    "pattern": "VERB + REFLEXIVE (same person as the subject)",
+    "doc": "refers back to the subject or emphasises it",
+    "right": ["PUNCT", "ADP", "TO", "CONJ", "ADV", "VERB_past", "VERB_pres", "DET"],
+    "self_tags": ["PRP"],
+    "relation": "refer"
+  },
+  "indefinite_pronoun": {
+    "pattern": "stands for an unspecified person or thing",
+    "doc": "someone, nothing, everything...",
+    "right": ["VERB_past", "VERB_pres", "MODAL", "PUNCT", "ADP", "ADJ", "TO", "ADV", "CONJ", "WH", "DET"],
+    "self_tags": ["NN", "PRP"],
+    "relation": "refer"
+  },
+  "auxiliary": {
+    "pattern": "AUXILIARY + verb",
+    "doc": "marks tense, aspect, voice or forms questions and negation",
+    "right": ["VERB_pp", "VERB_ing", "VERB_base", "ADV", "PRON", "NOUN", "DET", "VERB_past", "PROPN"],
+    "self_tags": ["VB", "VBD", "VBZ", "VBP", "VBN", "VBG", "MD"],
+    "relation": "mark_vp"
+  },
+  "copula": {
+    "pattern": "subject + COPULA + description",
+    "doc": "links a subject to what it is or how it is",
+    "right": ["ADJ", "DET", "ADP", "ADV", "NOUN", "PROPN", "NUM", "POSS", "PRON", "VERB_pp", "VERB_ing"],
+    "self_tags": ["VB", "VBD", "VBZ", "VBP", "VBN", "VBG"],
+    "relation": "link_subject"
+  },
+  "modal": {
+    "pattern": "MODAL + base verb",
+    "doc": "adds possibility, necessity, ability, permission or future",
+    "right": ["VERB_base", "ADV", "PRON", "NOUN", "DET", "PROPN"],
+    "self_tags": ["MD"],
+    "relation": "mark_vp"
+  },
+  "main_verb": {
+    "pattern": "subject + VERB + object",
+    "doc": "a full verb meaning (have = own, do = perform)",
+    "right": ["DET", "NOUN", "PRON", "POSS", "ADJ", "ADP", "NUM", "PROPN", "PUNCT", "ADV", "TO"],
+    "self_tags": ["VB", "VBD", "VBZ", "VBP", "VBN", "VBG"],
+    "relation": "predicate"
+  },
+  "infinitive_marker": {
+    "pattern": "to + base verb",
+    "doc": "marks an infinitive verb",
+    "right": ["VERB_base", "ADV"],
+    "self_tags": ["TO"],
+    "relation": "mark_vp"
+  },
+  "negation": {
+    "pattern": "NOT + what it negates",
+    "doc": "reverses the truth of a verb phrase or a word",
+    "right": ["VERB_base", "ADJ", "DET", "ADV", "ADP", "VERB_pp", "VERB_ing", "TO", "PRON", "NOUN", "NUM", "PUNCT"],
+    "self_tags": ["RB"],
+    "relation": "negate"
+  },
+  "adverb": {
+    "pattern": "ADVERB modifies a verb, adjective, adverb or clause",
+    "doc": "adds degree, time, frequency, focus or attitude",
+    "right": ["ADJ", "ADV", "VERB_base", "VERB_past", "VERB_pres", "VERB_pp", "VERB_ing", "DET", "PUNCT", "ADP", "PRON", "NUM", "NOUN", "PROPN", "CONJ", "TO", "MODAL"],
+    "self_tags": ["RB", "RBR", "RBS", "JJ", "IN", "RP", "WRB"],
+    "relation": "modify"
+  },
+  "discourse_connective": {
+    "pattern": "CONNECTIVE, + clause",
+    "doc": "relates this sentence to the previous one (however, therefore)",
+    "right": ["PUNCT", "PRON", "DET", "NOUN", "PROPN", "ADV", "EX", "ADJ", "VERB_past", "VERB_pres", "MODAL"],
+    "self_tags": ["RB", "IN", "CC", "WRB"],
+    "relation": "clause_link"
+  },
+  "existential": {
+    "pattern": "THERE + be + noun phrase",
+    "doc": "states that something exists",
+    "right": ["VERB_pres", "VERB_past", "MODAL", "ADV", "VERB_base"],
+    "self_tags": ["EX"],
+    "relation": "exist"
+  },
+  "interjection": {
+    "pattern": "stands alone",
+    "doc": "a reaction or answer (yes, no)",
+    "right": ["PUNCT", "CONJ", "PRON", "DET"],
+    "self_tags": ["UH", "RB", "DT"],
+    "relation": "none"
+  },
+  "content_use": {
+    "pattern": "used as an ordinary noun, verb or adjective",
+    "doc": "not a function-word use at all (May the month, a tin can)",
+    "right": [],
+    "self_tags": ["NN", "NNS", "NNP", "VB", "VBD", "VBZ", "VBP", "VBN", "VBG", "JJ"],
+    "relation": "none"
+  }
+}
